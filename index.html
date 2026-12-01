@@ -748,6 +748,83 @@ html[data-lang="kn"] .s-words span{font-family:'Baloo Tamma 2',sans-serif; font-
 @media (max-width:860px){.k-mapwrap{display:flex; justify-content:center}}
 @media (max-width:640px){.k-mapt{height:140px}}
 
+
+/* ── Kammata refinements: ticket · where · reach ── */
+.kcard{padding:clamp(24px,4.6vw,58px); gap:clamp(28px,5.5vw,72px)}
+.kcard::after{content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:linear-gradient(118deg,rgba(255,226,170,.12),transparent 40%), radial-gradient(ellipse 46% 40% at 88% 104%,rgba(139,108,255,.26),transparent 70%)}
+.k-poster::before{content:""; position:absolute; left:-10%; right:-10%; bottom:-30px; height:56px; z-index:-1; pointer-events:none;
+  background:radial-gradient(ellipse at center,rgba(255,200,120,.42),transparent 70%); filter:blur(6px)}
+
+/* the three words, as on the poster: Poetry ~ Theatre ~ Cinema */
+.k-words,.s-words{display:inline-flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:2px 14px; padding:8px 24px; border-radius:99px; background:#FFF6E3; box-shadow:0 12px 22px -14px rgba(0,0,0,.7)}
+.k-words{margin-top:16px}
+.k-words span,.s-words span{padding:0; border-radius:0; background:none; box-shadow:none; font-size:19px}
+html[data-lang="kn"] .k-words span, html[data-lang="kn"] .s-words span{font-size:21px}
+.k-words span + span::before,.s-words span + span::before{content:"~"; color:#A08566; font-weight:600; margin-right:14px}
+
+.k-orn{display:flex; align-items:center; gap:12px; margin:20px 0 0; max-width:300px; color:var(--kgold)}
+.k-orn i{flex:1; height:1px; background:linear-gradient(90deg,transparent,rgba(255,214,150,.75))}
+.k-orn i:last-child{background:linear-gradient(270deg,transparent,rgba(255,214,150,.75))}
+.k-orn b{font-size:10px; letter-spacing:0}
+
+/* ticket: dates on the stub, countdown below the perforation */
+.k-ticket{margin-top:20px; max-width:480px}
+.k-tk-top,.k-tk-bot{border:1px solid rgba(255,214,150,.45); background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,.06))}
+.k-tk-top{display:flex; flex-direction:column; align-items:center; gap:0; text-align:center; padding:16px 26px 20px; border-radius:22px 22px 0 0; border-bottom:2px dashed rgba(255,214,150,.5);
+  -webkit-mask:radial-gradient(circle 11px at 0 100%,#0000 96%,#000) left/51% 100% no-repeat, radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 11px at 0 100%,#0000 96%,#000) left/51% 100% no-repeat, radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) right/51% 100% no-repeat}
+.k-tk-top .k-dates{font-size:clamp(26px,3.8vw,38px); line-height:1.25; text-shadow:0 4px 26px rgba(255,190,80,.35)}
+.k-tk-bot{border-top:0; border-radius:0 0 22px 22px; padding:16px 14px 16px;
+  -webkit-mask:radial-gradient(circle 11px at 0 0,#0000 96%,#000) left/51% 100% no-repeat, radial-gradient(circle 11px at 100% 0,#0000 96%,#000) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 11px at 0 0,#0000 96%,#000) left/51% 100% no-repeat, radial-gradient(circle 11px at 100% 0,#0000 96%,#000) right/51% 100% no-repeat}
+.k-tk-bot:empty{display:none}
+.k-tk-bot .cd{display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin:0}
+.k-tk-bot .cd div{min-width:0; padding:2px 6px; border:0; border-radius:0; background:none}
+.k-tk-bot .cd div + div{border-left:1px solid rgba(255,214,150,.28)}
+.k-tk-bot .cd b{font-size:clamp(26px,3.4vw,34px)}
+.k-tk-bot .cd.is-live{display:flex; justify-content:center}
+.k-tk-bot .cd .nowpill{background:none; border:0; padding:2px 0}
+
+/* where */
+.k-where{display:grid; grid-template-columns:auto 1fr; align-items:center; gap:18px 20px; margin-top:22px; max-width:480px}
+.k-where:has(.k-mapwrap:empty){grid-template-columns:1fr}
+.k-where .k-mapwrap{margin:0}
+.k-where .k-mapt{width:196px; height:128px; border-radius:18px}
+.k-where .k-mapt::after{border-radius:18px}
+.k-where .k-mapchip{display:none}
+.k-wtxt{display:flex; flex-direction:column; align-items:flex-start; gap:6px; min-width:0}
+.k-wl{font-size:12.5px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:rgba(255,226,170,.72)}
+html[data-lang="kn"] .k-wl{letter-spacing:.03em; text-transform:none; font-size:14px}
+.k-wtxt .k-venue{display:flex; flex-direction:column; align-items:flex-start; gap:10px; margin:0; font-size:22px; line-height:1.25}
+.k-vrow{display:inline-flex; align-items:center; gap:10px}
+html[data-lang="kn"] .k-vn{font-family:'Baloo Tamma 2',sans-serif; font-weight:700}
+html[data-lang="en"] .k-vn{font-family:'Fraunces',serif; font-weight:700}
+.k-wtxt .k-map{margin:0}
+
+/* reach */
+.k-reach{margin-top:24px; padding-top:18px; max-width:480px; border-top:1px solid rgba(255,214,150,.22)}
+.k-reach .k-contact{margin-top:10px}
+.k-reach .k-soc{margin-left:0}
+
+@media (max-width:860px){
+  .k-ticket,.k-where,.k-reach,.k-orn{margin-inline:auto}
+  .k-where{grid-template-columns:1fr; justify-items:stretch}
+  .k-where .k-mapwrap{display:block; width:100%}
+  .k-where .k-mapt{width:min(100%,430px); height:140px; margin-inline:auto}
+  .k-wtxt{align-items:center; text-align:center}
+  .k-wtxt .k-venue{align-items:center}
+  .k-reach{text-align:center}
+  .k-reach .k-contact{justify-content:center}
+}
+@media (max-width:420px){
+  .k-words,.s-words{padding:8px 18px; gap:2px 10px}
+  .k-words span,.s-words span{font-size:17px}
+  html[data-lang="kn"] .k-words span, html[data-lang="kn"] .s-words span{font-size:19px}
+  .k-tk-top{padding:14px 16px 18px}
+  .k-tk-bot .cd div{padding:2px 2px}
+}
+
 @media (prefers-reduced-motion:reduce){
   .kring::before,.k-ring::before,.kstrip::before,.livedot,.k-new,.kdust i,.s-pin::before,.s-pin::after{animation:none}
   .slide .rv{opacity:1; animation:none!important}
@@ -933,11 +1010,19 @@ html[data-lang="kn"] .s-words span{font-family:'Baloo Tamma 2',sans-serif; font-
         <h2 class="display k-title" id="kTitle"></h2>
         <div class="k-words" id="kWords"></div>
         <p class="k-about" id="kAbout"></p>
-        <div class="k-plaque"><span class="k-dl" id="kDl"></span><b class="k-dates" id="kDates"></b></div>
-        <div class="cdwrap" id="kCd"></div>
-        <div class="k-venue" id="kVenue"></div>
-        <div class="k-mapwrap" id="kMapBox"></div>
-        <div class="k-contact" id="kContact"></div>
+        <div class="k-orn" aria-hidden="true"><i></i><b>◆</b><i></i></div>
+        <div class="k-ticket">
+          <div class="k-tk-top"><span class="k-dl" id="kDl"></span><b class="k-dates" id="kDates"></b></div>
+          <div class="k-tk-bot cdwrap" id="kCd"></div>
+        </div>
+        <div class="k-where" id="kWhere">
+          <div class="k-mapwrap" id="kMapBox"></div>
+          <div class="k-wtxt"><span class="k-wl" id="kWl"></span><div class="k-venue" id="kVenue"></div></div>
+        </div>
+        <div class="k-reach">
+          <span class="k-wl" id="kRl"></span>
+          <div class="k-contact" id="kContact"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -1439,7 +1524,7 @@ const KUI = {
   'k.call':   {kn:'ಕರೆ ಮಾಡಿ', en:'Call'},
   'k.map':    {kn:'ದಾರಿ ತೋರಿಸಿ', en:'Directions'},
   'k.venue':  {kn:'ಸ್ಥಳ', en:'Venue'},
-  'k.explore':{kn:'ಮ್ಯಾಪ್ ಅನ್ವೇಷಿಸಿ', en:'Tap to explore the map'},
+  'k.explore':{kn:'ಮ್ಯಾಪ್ ನೋಡಿ', en:'Tap to explore'},
   'k.reach':  {kn:'ಸಂಪರ್ಕಿಸಿ', en:'Get in touch'},
   'k.close':  {kn:'ಮುಚ್ಚಿ', en:'Close'},
   'k.hint':   {kn:'ಮುಂದೆ ಹೋಗಲು ಒತ್ತಿ', en:'Tap to continue'},
@@ -1564,10 +1649,13 @@ function paintKammata(){
   const ab = document.getElementById('kAbout'); ab.textContent = L(K.about) || ''; ab.style.display = ab.textContent ? '' : 'none';
   document.getElementById('kDl').textContent = L(K.dateLabel) || '';
   document.getElementById('kDates').textContent = dates;
-  document.querySelector('.k-plaque').style.display = dates ? '' : 'none';
+  document.querySelector('#kcard .k-tk-top').style.display = dates ? '' : 'none';
+  document.getElementById('kWl').textContent = kt('k.venue');
+  document.getElementById('kRl').textContent = kt('k.reach');
   document.getElementById('kVenue').innerHTML = venue
-    ? kPin + `<span>${esc(venue)}</span>` + (K.mapUrl ? `<a class="k-map" href="${esc(K.mapUrl)}" target="_blank" rel="noopener noreferrer">${esc(kt('k.map'))}</a>` : '') : '';
+    ? `<span class="k-vrow">${kPin}<span class="k-vn">${esc(venue)}</span></span>` + (K.mapUrl ? `<a class="k-map" href="${esc(K.mapUrl)}" target="_blank" rel="noopener noreferrer">${esc(kt('k.map'))} ↗</a>` : '') : '';
   paintMap(K, venue);
+  document.getElementById('kWhere').style.display = (venue || document.getElementById('kMapBox').firstChild) ? '' : 'none';
   document.getElementById('kContact').innerHTML = kPhones() +
     `<span class="k-soc">${kSocials()}</span>` + (K.handle ? `<span class="k-handle">@${esc(String(K.handle).replace(/^@/, ''))}</span>` : '');
 
