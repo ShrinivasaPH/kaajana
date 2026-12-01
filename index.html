@@ -945,6 +945,41 @@ html[data-lang="en"] .k-tk-bot .cd b{font-size:clamp(34px,4.4vw,46px);
 .kcard.nopost .k-body{grid-area:body}.kcard.nopost .k-where{grid-area:where}.kcard.nopost .k-reach{grid-area:reach}
 @media (max-width:640px){.kcard{border-radius:28px}}
 
+
+/* ═══ Kammata · adaptive layout ═══
+   ≥1100px  landscape banner: poster | details, ticket laid out sideways
+   861–1099 two columns, ticket stacked
+   ≤860px   vertical (phones, tablets in portrait) */
+@media (min-width:1100px){
+  .kam > .wrap{max-width:1240px}
+  .kcard{padding:clamp(34px,3.6vw,50px); grid-template-columns:minmax(280px,330px) 1fr; grid-template-areas:"poster body" "where reach"; column-gap:clamp(34px,4vw,60px); row-gap:28px}
+  .kam{padding-top:clamp(96px,8vw,116px)}
+  .k-poster{margin-top:-66px}
+  .k-body{align-self:center}
+  .k-title{font-size:clamp(40px,4.2vw,56px); margin-top:8px}
+  .k-words,.k-about{vertical-align:middle}
+  .k-about{display:inline-block; margin:16px 0 0 18px; max-width:30ch; font-size:16.5px}
+  .k-orn{margin-top:18px; max-width:none}
+  .k-ticket{display:grid; grid-template-columns:1.08fr 1fr; max-width:none; margin-top:18px}
+  .k-tk-top{border-radius:22px 0 0 22px; padding:18px 26px; justify-content:center;
+    border-bottom:1px solid rgba(255,255,255,.15); border-right:2px dashed rgba(255,255,255,.26);
+    -webkit-mask:radial-gradient(circle 11px at 100% 0,#0000 96%,#000) top/100% 51% no-repeat, radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) bottom/100% 51% no-repeat;
+            mask:radial-gradient(circle 11px at 100% 0,#0000 96%,#000) top/100% 51% no-repeat, radial-gradient(circle 11px at 100% 100%,#0000 96%,#000) bottom/100% 51% no-repeat}
+  .k-tk-top .k-dates{font-size:clamp(24px,2.5vw,32px)}
+  .k-tk-bot{display:flex; align-items:center; border-top:1px solid rgba(255,255,255,.15); border-left:0; border-radius:0 22px 22px 0; padding:14px 16px;
+    -webkit-mask:radial-gradient(circle 11px at 0 0,#0000 96%,#000) top/100% 51% no-repeat, radial-gradient(circle 11px at 0 100%,#0000 96%,#000) bottom/100% 51% no-repeat;
+            mask:radial-gradient(circle 11px at 0 0,#0000 96%,#000) top/100% 51% no-repeat, radial-gradient(circle 11px at 0 100%,#0000 96%,#000) bottom/100% 51% no-repeat}
+  .k-tk-bot .cd{width:100%}
+  .k-tk-bot .cd b{font-size:clamp(28px,3vw,36px)}
+  html[data-lang="en"] .k-tk-bot .cd b{font-size:clamp(30px,3.3vw,40px)}
+  .k-where,.k-reach{padding-top:20px; align-self:start}
+  .k-where .k-mapt{height:112px}
+  .k-reach{align-self:start; row-gap:10px}
+  .k-reach .k-soc{margin-left:0}
+  .k-reach .k-wl{flex-basis:100%}
+  .k-reach .k-contact{margin:0}
+}
+
 @media (prefers-reduced-motion:reduce){
   .kcard::before,.k-frame::after,.kbtn::after{animation:none}
   .kring::before,.k-ring::before,.kstrip::before,.livedot,.k-new,.kdust i,.s-pin::before,.s-pin::after{animation:none}
