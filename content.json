@@ -1,4 +1,59 @@
 {
+  "kammata": {
+    "show": true,
+    "poster": "images/kammata-2027.jpg",
+    "year": "2027",
+    "eyebrow": {
+      "kn": "ಹೊಸದು · ಶೀಘ್ರದಲ್ಲೇ",
+      "en": "New · coming up soon"
+    },
+    "title": {
+      "kn": "ಕಾಜಾಣ ಕಮ್ಮಟ",
+      "en": "Kaajaana Kammata"
+    },
+    "words": [
+      {
+        "kn": "ಕಾವ್ಯ",
+        "en": "Poetry"
+      },
+      {
+        "kn": "ರಂಗ",
+        "en": "Theatre"
+      },
+      {
+        "kn": "ಸಿನಿಮಾ",
+        "en": "Cinema"
+      }
+    ],
+    "about": {
+      "kn": "ಮೂರು ದಿನಗಳ ಕಮ್ಮಟ — ಕಾವ್ಯ, ರಂಗಭೂಮಿ ಮತ್ತು ಸಿನಿಮಾ.",
+      "en": "A three-day workshop on poetry, theatre and cinema."
+    },
+    "start": "2027-01-08",
+    "end": "2027-01-10",
+    "dateLabel": {
+      "kn": "ದಿನಾಂಕ",
+      "en": "Dates"
+    },
+    "dates": {
+      "kn": "ಜನವರಿ 8, 9 ಮತ್ತು 10",
+      "en": "January 8, 9 & 10"
+    },
+    "venue": {
+      "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ",
+      "en": "At Kuppalli"
+    },
+    "mapUrl": "",
+    "phones": [
+      {
+        "num": "81234 07755"
+      },
+      {
+        "num": "84318 03866"
+      }
+    ],
+    "handle": "KAAJAANA_OFFICIAL"
+  },
   "strings": {
     "about": {
       "eyebrow": {
@@ -7,11 +62,11 @@
       },
       "h": {
         "kn": "ಕಾಜಾಣ",
-        "en": "Kaajana"
+        "en": "Kaajaana"
       },
       "lead": {
         "kn": "ಸಮಾಜದ ದನಿಯನ್ನು ವೇದಿಕೆಯ ಮೇಲೆ ರೂಪವಾಗಿಸುವುದು.",
-        "en": "Kaajana — shaping the pulse of society on stage."
+        "en": "Kaajaana — shaping the pulse of society on stage."
       },
       "p1": {},
       "p2": {
@@ -42,7 +97,7 @@
     "foot": {
       "left": {
         "kn": "© ೨೦೨೬ ಕಾಜಾಣ ರಂಗತಂಡ, ಬೆಂಗಳೂರು",
-        "en": "© 2026 Kaajana Theatre, Bengaluru"
+        "en": "© 2026 Kaajaana Theatre, Bengaluru"
       },
       "right": {
         "kn": "ನಾಗರಭಾವಿ, ಬೆಂಗಳೂರು.",
@@ -74,7 +129,7 @@
       },
       "h": {
         "kn": "ನಿಮ್ಮ ವೇದಿಕೆಗೆ, ಶಾಲೆಗೆ, ಉತ್ಸವಕ್ಕೆ ಕಾಜಾಣ",
-        "en": "Bring Kaajana to your stage, school or festival"
+        "en": "Bring Kaajaana to your stage, school or festival"
       },
       "sub": {
         "kn": "",
@@ -159,8 +214,16 @@
   ],
   "upcoming": [
     {
-      "kn": "ಮಾಹಿತಿ ಶೀಘ್ರದಲ್ಲಿ.",
-      "en": "Information coming soon."
+      "kn": "ಕಾಜಾಣ ಕಮ್ಮಟ ೨೦೨೭ · ಜನವರಿ ೮, ೯ ಮತ್ತು ೧೦ · ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ",
+      "en": "Kaajaana Kammata 2027 · January 8, 9 & 10 · At Kuppalli"
+    },
+    {
+      "kn": "ಕಾವ್ಯ ~ ರಂಗ ~ ಸಿನಿಮಾ",
+      "en": "Poetry ~ Theatre ~ Cinema"
+    },
+    {
+      "kn": "ಸಂಪರ್ಕ: 81234 07755 · 84318 03866",
+      "en": "Call 81234 07755 · 84318 03866"
     }
   ],
   "tags": [
@@ -333,7 +396,7 @@
       "y": 2015,
       "h": {
         "kn": "ಕಾಜಾಣ ಎಂಬ ಹೆಸರು",
-        "en": "The name Kaajana"
+        "en": "The name Kaajaana"
       },
       "p": {
         "kn": "",
@@ -397,7 +460,7 @@
       },
       "b": {
         "kn": "ಕಾಜಾಣ ರಂಗತಂಡದ ಸಂಸ್ಥಾಪಕರು. ತಂಡದ ಪ್ರಯೋಗಗಳಿಗೆ ಬೆಂಬಲ ಮತ್ತು ನಿರ್ಮಾಣದ ಜವಾಬ್ದಾರಿ ಇವರದೇ.",
-        "en": "Founder of Kaajana. She backs the company and carries the producing side of every production."
+        "en": "Founder of Kaajaana. She backs the company and carries the producing side of every production."
       },
       "mono": {
         "kn": "ಲ",
