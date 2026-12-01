@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F2F0FC">
-<title>ಕಾಜಾಣ ರಂಗತಂಡ · Kaajana Theatre, Bengaluru</title>
+<title>ಕಾಜಾಣ ರಂಗತಂಡ · Kaajaana Theatre, Bengaluru</title>
 <meta name="description" content="ಕಾಜಾಣ — ಬೆಂಗಳೂರಿನ ಕನ್ನಡ ರಂಗತಂಡ. ನಾಟಕಗಳು, ತಂಡ, ಕಾರ್ಯಾಗಾರ ಮತ್ತು ಸಂಪರ್ಕ.">
 
 <!-- ══ SHARE PREVIEW ══════════════════════════════════════════════════
@@ -18,18 +18,18 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ಕಾಜಾಣ ರಂಗತಂಡ">
-<meta property="og:title" content="ಕಾಜಾಣ ರಂಗತಂಡ · Kaajana Theatre, Bengaluru">
+<meta property="og:title" content="ಕಾಜಾಣ ರಂಗತಂಡ · Kaajaana Theatre, Bengaluru">
 <meta property="og:description" content="ಕನ್ನಡ ರಂಗಭೂಮಿಯ ಜೀವಂತ ದನಿ. ನಾಟಕಗಳು, ತಂಡ, ಕಾರ್ಯಾಗಾರ ಮತ್ತು ಪ್ರದರ್ಶನ ಬುಕಿಂಗ್.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
-<meta property="og:image:alt" content="ಕಾಜಾಣ ರಂಗತಂಡ · Kaajana Theatre, Bengaluru">
+<meta property="og:image:alt" content="ಕಾಜಾಣ ರಂಗತಂಡ · Kaajaana Theatre, Bengaluru">
 <meta property="og:locale" content="kn_IN">
 <meta property="og:locale:alternate" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ಕಾಜಾಣ ರಂಗತಂಡ · Kaajana Theatre, Bengaluru">
+<meta name="twitter:title" content="ಕಾಜಾಣ ರಂಗತಂಡ · Kaajaana Theatre, Bengaluru">
 <meta name="twitter:description" content="ಕನ್ನಡ ರಂಗಭೂಮಿಯ ಜೀವಂತ ದನಿ. ನಾಟಕಗಳು, ತಂಡ, ಕಾರ್ಯಾಗಾರ ಮತ್ತು ಪ್ರದರ್ಶನ ಬುಕಿಂಗ್.">
-<meta name="twitter:image:alt" content="ಕಾಜಾಣ ರಂಗತಂಡ · Kaajana Theatre, Bengaluru">
+<meta name="twitter:image:alt" content="ಕಾಜಾಣ ರಂಗತಂಡ · Kaajaana Theatre, Bengaluru">
 
 <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -204,7 +204,7 @@ section.hero .hero-eyebrow span{background:rgba(255,255,255,.09); border-color:r
   padding:7px 16px; border-radius:99px; color:var(--violet); font-weight:600;
 }
 
-/* ── Kaajana badge (hero) — layered 3D, scaled by --s ───── */
+/* ── Kaajaana badge (hero) — layered 3D, scaled by --s ───── */
 .badge-stage{--s:.42; position:relative; width:calc(740px*var(--s)*1.04); height:calc(740px*var(--s)*1.04); margin:54px auto 44px; display:grid; place-items:center}
 /* violet ripples — lifts the cream badge off the pale hero without a heavy backing */
 .badge-stage::before{content:""; position:absolute; inset:-4%; border-radius:50%;
@@ -520,6 +520,223 @@ body:has(.sheet.open) .totop{opacity:0; visibility:hidden}
   html{scroll-behavior:auto}
   .rise{opacity:1; transform:none}
 }
+
+/* ═══ Kammata — strip · feature card · story ═══════════════ */
+:root{--kmar:#2B0B24; --kgold:#FFD27A; --kgold2:#FFC76B}
+@keyframes kSpin{to{transform:rotate(360deg)}}
+@keyframes kSheen{0%,55%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+@keyframes kPulse{0%{box-shadow:0 0 0 0 rgba(255,86,86,.65)}70%,100%{box-shadow:0 0 0 9px rgba(255,86,86,0)}}
+@keyframes kWob{0%,100%{transform:rotate(8deg) scale(1)}50%{transform:rotate(5deg) scale(1.07)}}
+@keyframes kIn{from{opacity:0; transform:translateY(18px)}to{opacity:1; transform:none}}
+@keyframes kKen{from{transform:translateY(-50%) scale(1)}to{transform:translateY(-50%) scale(1.07)}}
+@keyframes kRing{0%{transform:scale(.6); opacity:.9}100%{transform:scale(2.1); opacity:0}}
+@keyframes kTw{0%,100%{opacity:.15}50%{opacity:.9}}
+
+.kstrip[hidden],.kam[hidden],nav a[hidden]{display:none}
+.livedot{width:9px; height:9px; border-radius:50%; background:#FF5656; display:inline-block; flex:none; animation:kPulse 1.8s ease-out infinite}
+nav a.navk{color:var(--violet); font-weight:700; display:inline-flex; align-items:center; gap:8px}
+nav a.navk::before{content:""; width:8px; height:8px; border-radius:50%; background:#FF5656; animation:kPulse 1.8s ease-out infinite}
+
+/* announcement strip */
+.kstrip{position:relative; z-index:5; overflow:hidden; color:#fff;
+  background:linear-gradient(95deg,#2B0B24 0%,#4F1233 42%,#2A1457 100%);
+  border-bottom:1px solid rgba(255,214,150,.25)}
+.kstrip::before{content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(105deg,transparent 38%,rgba(255,226,170,.17) 50%,transparent 62%);
+  transform:translateX(-130%); animation:kSheen 7s ease-in-out infinite 1.2s}
+.kstrip-in{display:flex; align-items:center; gap:12px; padding-block:8px; position:relative}
+.kopen{flex:1; min-width:0; display:flex; align-items:center; gap:13px; background:none; border:0; color:inherit; font:inherit; text-align:left; cursor:pointer; padding:2px 0; border-radius:14px}
+.kring{position:relative; width:52px; height:52px; flex:none; border-radius:50%; display:grid; place-items:center; overflow:hidden}
+.kring::before{content:""; position:absolute; inset:-30%; background:conic-gradient(from 0deg,#FFD27A,#F5557E,#8B6CFF,#4FD1B0,#FFD27A); animation:kSpin 4.5s linear infinite}
+.kring i{display:block; position:relative; width:calc(100% - 7px); height:calc(100% - 7px); border-radius:50%; border:2.5px solid var(--kmar); background:var(--kmar) 50% 34%/250% auto no-repeat}
+.ktxt{display:flex; flex-direction:column; min-width:0; line-height:1.25}
+.kl1{display:flex; align-items:center; gap:9px; min-width:0}
+.knew{flex:none; font-size:10.5px; font-weight:800; letter-spacing:.14em; padding:3px 8px; border-radius:99px; background:var(--kgold2); color:#4A1500}
+.kt{font-weight:700; font-size:17px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+html[data-lang="kn"] .kt{font-family:'Baloo Tamma 2',sans-serif; font-size:18px}
+html[data-lang="en"] .kt{font-family:'Fraunces',serif}
+.kl2{font-size:13.5px; color:rgba(255,236,205,.82); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.kchip{flex:none; background:rgba(255,210,122,.14); border:1px solid rgba(255,210,122,.45); color:var(--kgold); font-weight:700; font-size:13.5px; padding:7px 13px; border-radius:99px; white-space:nowrap; display:inline-flex; align-items:center; gap:8px}
+.kchip:empty{display:none}
+.kgo{flex:none; display:inline-flex; align-items:center; gap:6px; color:#fff; font-weight:600; font-size:14.5px; padding:8px 14px; border-radius:99px; border:1px solid rgba(255,255,255,.28); transition:.2s var(--ease)}
+.kgo svg{width:16px; height:16px; stroke:currentColor; fill:none; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+@media (hover:hover){.kgo:hover{background:#fff; color:var(--kmar)}}
+
+/* feature card */
+.kam{padding-block:56px 0}
+.kcard{position:relative; overflow:hidden; color:#fff; border-radius:34px; isolation:isolate;
+  padding:clamp(22px,4.2vw,52px); display:grid; grid-template-columns:minmax(250px,370px) 1fr; gap:clamp(26px,5vw,64px); align-items:center;
+  background:radial-gradient(ellipse 60% 80% at 18% 30%,rgba(255,190,110,.26),transparent 62%),
+             linear-gradient(135deg,#3A0B22 0%,#5B1332 46%,#2A1457 100%);
+  box-shadow:0 44px 80px -44px rgba(43,11,36,.85), inset 0 0 0 1px rgba(255,214,150,.22)}
+.kcard::before{content:""; position:absolute; inset:14px; border-radius:24px; border:1px solid rgba(255,214,150,.2); pointer-events:none; z-index:-1}
+.kdust{position:absolute; inset:0; z-index:-1; pointer-events:none}
+.kdust i{position:absolute; width:3px; height:3px; border-radius:50%; background:#FFE3A6; animation:kTw 3.6s ease-in-out infinite}
+
+.k-poster{position:relative; justify-self:center; width:100%; max-width:360px; background:none; border:0; padding:0; cursor:pointer; color:inherit;
+  transform:rotate(-2deg); transition:transform .45s var(--ease)}
+.k-ring{display:block; position:relative; padding:5px; border-radius:26px; overflow:hidden; box-shadow:0 30px 50px -22px rgba(0,0,0,.7)}
+.k-ring::before{content:""; position:absolute; inset:-50%; background:conic-gradient(from 0deg,#FFD27A,#F5557E,#8B6CFF,#4FD1B0,#FFD27A); animation:kSpin 8s linear infinite}
+.k-frame{position:relative; display:block; border-radius:21px; overflow:hidden; background:var(--kmar); border:3px solid var(--kmar); aspect-ratio:1136/1392}
+.k-frame img{width:100%; height:100%; object-fit:cover; display:block}
+.k-new{position:absolute; top:-12px; right:-10px; z-index:2; background:var(--kgold2); color:#4A1500; font-weight:800; font-size:13px; letter-spacing:.14em; padding:7px 14px; border-radius:99px; box-shadow:0 10px 20px -8px rgba(0,0,0,.6); animation:kWob 3.2s ease-in-out infinite}
+.k-play{position:absolute; left:50%; bottom:18px; transform:translateX(-50%); z-index:2; display:inline-flex; align-items:center; gap:8px; white-space:nowrap;
+  background:rgba(20,6,20,.74); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,.34); padding:9px 17px; border-radius:99px; font-size:14px; font-weight:600}
+.k-play svg{width:14px; height:14px; fill:#fff}
+@media (hover:hover){.k-poster:hover{transform:rotate(0) scale(1.025)}}
+.k-poster:focus-visible{outline:3px solid var(--kgold); outline-offset:6px; border-radius:26px}
+
+.k-body{min-width:0}
+.k-eyebrow{display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:14px; letter-spacing:.1em; text-transform:uppercase; color:var(--kgold)}
+html[data-lang="kn"] .k-eyebrow{letter-spacing:.04em; text-transform:none; font-size:15px}
+.k-title{font-size:clamp(34px,5.4vw,60px); margin:12px 0 4px; color:#fff; text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.k-title em{font-style:normal; color:var(--kgold2)}
+.k-words{display:flex; flex-wrap:wrap; gap:9px; margin:14px 0 0}
+.k-words span{padding:7px 17px; border-radius:99px; background:#FFF6E3; font-weight:800; font-size:17px; box-shadow:0 8px 16px -10px rgba(0,0,0,.6)}
+html[data-lang="kn"] .k-words span{font-family:'Baloo Tamma 2',sans-serif; font-size:19px}
+.k-words span:nth-child(3n+1){color:#2459A8} .k-words span:nth-child(3n+2){color:#C2272D} .k-words span:nth-child(3n){color:#2B7A33}
+.k-about{margin:16px 0 0; color:rgba(255,238,214,.86); font-size:17.5px; max-width:44ch}
+.k-plaque{position:relative; display:inline-flex; flex-direction:column; align-items:center; gap:2px; margin-top:24px; padding:14px 34px 16px; border-radius:22px;
+  background:linear-gradient(180deg,#7A1B2E,#5A1020); box-shadow:inset 0 0 0 2px #E9B866, inset 0 0 0 6px #5A1020, inset 0 0 0 7px rgba(233,184,102,.6), 0 18px 30px -16px rgba(0,0,0,.7)}
+.k-dl{font-size:13.5px; letter-spacing:.14em; text-transform:uppercase; color:#FFE2AA}
+html[data-lang="kn"] .k-dl{letter-spacing:.05em; font-size:15px; text-transform:none}
+.k-dates{font-weight:800; font-size:clamp(24px,3.6vw,34px); color:#FFD54A; line-height:1.2}
+html[data-lang="kn"] .k-dates{font-family:'Baloo Tamma 2',sans-serif}
+html[data-lang="en"] .k-dates{font-family:'Fraunces',serif}
+
+.cd{display:flex; gap:10px; margin-top:22px; flex-wrap:wrap}
+.cd div{min-width:68px; padding:10px 12px 9px; text-align:center; border-radius:16px; background:rgba(255,255,255,.08); border:1px solid rgba(255,214,150,.26)}
+.cd b{display:block; font-family:'Fraunces',serif; font-weight:800; font-size:28px; line-height:1.1; color:var(--kgold); font-variant-numeric:tabular-nums}
+html[data-lang="kn"] .cd b{font-family:'Baloo Tamma 2',sans-serif}
+.cd small{font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,236,205,.75)}
+html[data-lang="kn"] .cd small{letter-spacing:0; text-transform:none; font-size:12.5px}
+.cd.is-live{display:block}
+.cd .nowpill{display:inline-flex; align-items:center; gap:10px; min-width:0; padding:11px 20px; border-radius:99px; background:rgba(255,86,86,.14); border:1px solid rgba(255,120,120,.5); font-weight:700; font-size:17px; color:#fff}
+
+.k-venue{display:flex; align-items:center; flex-wrap:wrap; gap:10px 14px; margin-top:22px; font-size:19px; font-weight:600}
+.k-venue svg.pin{width:26px; height:26px; fill:#E53935; stroke:#fff; stroke-width:1.2; flex:none}
+.k-map{font-size:14.5px; font-weight:600; color:var(--kgold); border:1px solid rgba(255,210,122,.5); padding:6px 14px; border-radius:99px}
+.k-contact{display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-top:24px}
+.kbtn{display:inline-flex; align-items:center; gap:9px; padding:12px 20px; border-radius:99px; background:var(--kgold2); color:#4A1500; font-weight:700; font-size:16px; box-shadow:0 14px 24px -14px rgba(255,170,60,.9); transition:.22s var(--ease)}
+.kbtn svg{width:18px; height:18px; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.kbtn small{font-weight:600; opacity:.75; margin-right:2px}
+.k-soc{display:flex; align-items:center; gap:10px; margin-left:6px}
+.k-soc .social{width:42px; height:42px}
+.k-soc .social svg{width:20px; height:20px}
+.k-handle{font-size:13.5px; letter-spacing:.04em; color:rgba(255,236,205,.8); margin-left:2px}
+@media (hover:hover){.kbtn:hover{transform:translateY(-2px); background:#FFD98F}}
+.kcard a:focus-visible,.kcard button:focus-visible{outline:3px solid #fff; outline-offset:3px}
+
+@media (max-width:860px){
+  .kcard{grid-template-columns:1fr; text-align:left}
+  .k-poster{max-width:300px}
+  .k-body{text-align:center}
+  .k-words,.k-contact,.k-venue,.cd{justify-content:center}
+  .k-about{margin-inline:auto}
+  .k-soc{margin-left:0}
+}
+@media (max-width:640px){
+  .kstrip-in{gap:8px}
+  .kgo span{display:none} .kgo{padding:9px}
+  .kchip{padding:6px 10px; font-size:12.5px}
+  .kring{width:46px; height:46px}
+  .kt{font-size:15.5px} html[data-lang="kn"] .kt{font-size:16px}
+  .kl2{font-size:12.5px}
+  .kam{padding-block:34px 0}
+  .kcard{border-radius:26px}
+  .cd div{min-width:60px; padding:9px 8px}
+  .cd b{font-size:24px}
+}
+@media (max-width:420px){ .kx{display:none} html[data-lang="en"] .knew{display:none} .kgo{display:none} .knew{font-size:9.5px; padding:3px 6px} .kl1{gap:7px} .kchip{padding:6px 9px; font-size:12px} .kopen{gap:10px} }
+@media (max-width:340px){ .kchip{display:none} .kgo{display:inline-flex} }
+
+/* story viewer */
+.story{position:fixed; inset:0; z-index:2500; display:none; place-items:center; background:rgba(10,4,16,.88); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px)}
+.story.open{display:grid; animation:kFade .25s ease-out}
+@keyframes kFade{from{opacity:0}}
+body:has(.story.open) .totop{opacity:0; visibility:hidden}
+.story-card{position:relative; width:min(430px,100vw,calc(100vh * 9 / 16)); width:min(430px,100vw,calc(100dvh * 9 / 16)); aspect-ratio:9/16; border-radius:24px; overflow:hidden; background:#14061C; color:#fff;
+  box-shadow:0 60px 120px -30px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.1); -webkit-user-select:none; user-select:none; -webkit-touch-callout:none}
+@media (max-width:520px){.story-card{width:100vw; height:100vh; height:100dvh; aspect-ratio:auto; border-radius:0}}
+.story-card::before{content:""; position:absolute; inset:0 0 auto 0; height:130px; z-index:4; pointer-events:none; background:linear-gradient(rgba(0,0,0,.55),transparent)}
+.s-bars{position:absolute; z-index:6; top:calc(10px + env(safe-area-inset-top)); left:10px; right:10px; display:flex; gap:4px}
+.s-bar{flex:1; height:3px; border-radius:3px; background:rgba(255,255,255,.32); overflow:hidden}
+.s-bar i{display:block; height:100%; background:#fff; transform-origin:left; transform:scaleX(0)}
+.s-head{position:absolute; z-index:6; top:calc(24px + env(safe-area-inset-top)); left:12px; right:8px; display:flex; align-items:center; gap:10px}
+.s-head .logo-badge{width:40px; height:40px; border-width:2px}
+.s-head .logo-badge svg{width:28px}
+.s-who{display:flex; flex-direction:column; line-height:1.2; min-width:0; flex:1}
+.s-who b{font-size:15px; text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.s-who small{font-size:12.5px; color:rgba(255,255,255,.82); text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.s-x{width:44px; height:44px; border-radius:50%; border:0; background:transparent; color:#fff; font-size:30px; line-height:1; cursor:pointer}
+.s-x:hover{background:rgba(255,255,255,.14)}
+.s-x:focus-visible,.s-zone:focus-visible{outline:3px solid #fff; outline-offset:-3px}
+.s-zone{position:absolute; top:0; bottom:0; z-index:2; border:0; background:transparent; cursor:pointer; touch-action:manipulation; -webkit-tap-highlight-color:transparent}
+.s-zone.prev{left:0; width:32%} .s-zone.next{right:0; width:68%}
+.s-slides{position:absolute; inset:0; z-index:3; pointer-events:none}
+.slide{position:absolute; inset:0; opacity:0; visibility:hidden; transition:opacity .4s ease, visibility .4s; overflow:hidden}
+.slide.on{opacity:1; visibility:visible}
+.slide a{pointer-events:auto}
+.slide .rv{opacity:0}
+.slide.on .rv{animation:kIn .7s var(--ease) both; animation-delay:calc(var(--i,0) * 110ms + 120ms)}
+.sl-in{position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; gap:14px; padding:92px 26px calc(34px + env(safe-area-inset-bottom))}
+
+.sl-poster .bg{position:absolute; inset:-12%; background:center/cover no-repeat; filter:blur(26px) brightness(.55) saturate(1.3)}
+.sl-poster img{position:absolute; left:0; top:50%; width:100%; height:auto; transform:translateY(-50%); box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.slide.on.sl-poster img{animation:kKen 9s ease-out both}
+
+.sl-date{background:radial-gradient(circle at 50% 14%,#7C1C3C 0%,#3B0B22 56%,#18051A 100%)}
+.sl-date::after{content:""; position:absolute; inset:14px; border:1px solid rgba(255,214,150,.38); border-radius:20px; pointer-events:none}
+.s-eb{font-weight:700; font-size:14px; letter-spacing:.12em; text-transform:uppercase; color:var(--kgold)}
+html[data-lang="kn"] .s-eb{letter-spacing:.04em; text-transform:none; font-size:16px}
+.s-title{font-size:clamp(38px,11vw,54px); margin:0; line-height:1.15}
+.s-year{font-family:'Fraunces',serif; font-weight:800; font-size:clamp(46px,13vw,64px); line-height:1; color:#FFD54A; letter-spacing:.02em; text-shadow:0 4px 30px rgba(255,190,80,.4)}
+html[data-lang="kn"] .s-year{font-family:'Baloo Tamma 2',sans-serif}
+.s-words{display:flex; gap:8px; flex-wrap:wrap; justify-content:center}
+.s-words span{padding:6px 15px; border-radius:99px; background:#FFF6E3; font-weight:800; font-size:16px}
+html[data-lang="kn"] .s-words span{font-family:'Baloo Tamma 2',sans-serif; font-size:18px}
+.s-words span:nth-child(3n+1){color:#2459A8} .s-words span:nth-child(3n+2){color:#C2272D} .s-words span:nth-child(3n){color:#2B7A33}
+.sl-date .k-plaque{margin-top:4px; padding:12px 26px 14px}
+.sl-date .cd{justify-content:center; margin-top:4px}
+.sl-date .cd div{min-width:62px; padding:9px 8px}
+.sl-date .cd b{font-size:25px}
+
+.sl-venue{background:radial-gradient(circle at 50% 34%,#5A1634 0%,#2A0D2E 55%,#14061C 100%)}
+.sl-venue .bg{position:absolute; left:0; right:0; bottom:0; aspect-ratio:2.7/1; background:var(--ph) 50% 93%/100% auto no-repeat;
+  -webkit-mask-image:linear-gradient(to top,#000 62%,transparent); mask-image:linear-gradient(to top,#000 62%,transparent);
+  transform:scale(1.02); transform-origin:50% 100%; transition:transform 8s ease-out}
+.slide.on.sl-venue .bg{transform:scale(1.1)}
+.sl-venue .sl-in{z-index:2; justify-content:center; padding-bottom:calc(150px + env(safe-area-inset-bottom)); gap:10px}
+.s-pin{position:relative; width:70px; height:70px; display:grid; place-items:center; margin-bottom:6px}
+.s-pin::before,.s-pin::after{content:""; position:absolute; inset:8px; border-radius:50%; border:2px solid rgba(255,90,90,.85); animation:kRing 2.4s ease-out infinite}
+.s-pin::after{animation-delay:1.2s}
+.s-pin svg{position:relative; width:46px; height:46px; fill:#E53935; stroke:#fff; stroke-width:1.2; filter:drop-shadow(0 8px 14px rgba(0,0,0,.6))}
+.s-place{font-size:clamp(40px,12vw,58px); margin:0; line-height:1.15; text-shadow:0 4px 30px rgba(0,0,0,.7)}
+.s-sub{font-size:18px; font-weight:600; color:#FFE2AA; text-shadow:0 2px 14px rgba(0,0,0,.7)}
+
+.sl-contact{background:radial-gradient(circle at 50% 100%,#5B1332 0%,#2A1457 46%,#14061C 100%)}
+.sl-contact .sl-in{gap:12px}
+.sl-contact .kbtn{font-size:20px; padding:14px 26px; min-width:240px; justify-content:center}
+.sl-contact .k-soc{margin:10px 0 0; gap:12px}
+.sl-contact .k-soc .social{width:50px; height:50px}
+.sl-contact .k-soc .social svg{width:23px; height:23px}
+.s-hint{font-size:13px; color:rgba(255,255,255,.6)}
+
+.s-arr{position:absolute; top:50%; z-index:2; width:48px; height:48px; border-radius:50%; border:1px solid rgba(255,255,255,.3); background:rgba(255,255,255,.1); color:#fff; cursor:pointer; display:none; place-items:center; transform:translateY(-50%)}
+.s-arr svg{width:20px; height:20px; stroke:#fff; fill:none; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round}
+.s-arr:hover{background:rgba(255,255,255,.22)}
+@media (min-width:900px) and (hover:hover){
+  .story.open .s-arr{display:grid}
+  .s-arr.l{left:max(24px,calc(50% - 215px - 84px))} .s-arr.r{right:max(24px,calc(50% - 215px - 84px))}
+}
+.s-veilx{position:absolute; inset:0; z-index:0; border:0; background:transparent; cursor:default}
+
+@media (prefers-reduced-motion:reduce){
+  .kring::before,.k-ring::before,.kstrip::before,.livedot,.k-new,.kdust i,.s-pin::before,.s-pin::after{animation:none}
+  .slide .rv{opacity:1; animation:none!important}
+  .slide.on.sl-poster img,.slide.on.sl-venue .bg{animation:none; transition:none}
+  .story.open{animation:none}
+}
 </style>
 </head>
 <body>
@@ -580,7 +797,7 @@ body:has(.sheet.open) .totop{opacity:0; visibility:hidden}
 <header>
   <div class="wrap bar">
     <!-- top-left: logo -->
-    <a class="logo" href="#top" aria-label="Kaajana">
+    <a class="logo" href="#top" aria-label="Kaajaana">
       <span class="logo-badge">
         <svg viewBox="62 28 190 182" aria-hidden="true"><g filter="url(#kMshs)"><g><circle cx="150" cy="105" r="80" fill="#5E220B" mask="url(#kMmask)" transform="translate(6.00 8.40)"/><circle cx="150" cy="105" r="80" fill="#68270E" mask="url(#kMmask)" transform="translate(5.25 7.35)"/><circle cx="150" cy="105" r="80" fill="#732C11" mask="url(#kMmask)" transform="translate(4.50 6.30)"/><circle cx="150" cy="105" r="80" fill="#7E3214" mask="url(#kMmask)" transform="translate(3.75 5.25)"/><circle cx="150" cy="105" r="80" fill="#883716" mask="url(#kMmask)" transform="translate(3.00 4.20)"/><circle cx="150" cy="105" r="80" fill="#923C19" mask="url(#kMmask)" transform="translate(2.25 3.15)"/><circle cx="150" cy="105" r="80" fill="#9D421C" mask="url(#kMmask)" transform="translate(1.50 2.10)"/><circle cx="150" cy="105" r="80" fill="#A8471F" mask="url(#kMmask)" transform="translate(0.75 1.05)"/><circle cx="150" cy="105" r="80" fill="url(#kMmoon)" mask="url(#kMmask)"/><g mask="url(#kMmask)" clip-path="url(#kMclip)" fill="none"><circle cx="147.5" cy="101.5" r="79" stroke="url(#kMrim)" stroke-width="3"/><circle cx="168" cy="98" r="66" stroke="#6E2A0E" stroke-opacity=".4" stroke-width="5"/></g></g><circle cx="200" cy="80" r="5" fill="url(#kMdot)"/><circle cx="207" cy="101" r="7" fill="url(#kMdot)"/><circle cx="199" cy="125" r="9" fill="url(#kMdot)"/><g transform="translate(220,0) scale(-1,1)"><path fill="#0D1117" d="M64,66 L80,59 C81,52 83,46 87,42 C88,47 89,50 91,51 C99,46 109,50 113,58 C119,70 124,90 126,110 C128,126 128,140 126,152 L130,200 L122,190 L116,202 L114,152 C108,140 100,130 94,120 C88,108 85,96 84,86 C83,78 81,72 77,68 Z" transform="translate(-3.5 4.75)"/><path fill="#12171F" d="M64,66 L80,59 C81,52 83,46 87,42 C88,47 89,50 91,51 C99,46 109,50 113,58 C119,70 124,90 126,110 C128,126 128,140 126,152 L130,200 L122,190 L116,202 L114,152 C108,140 100,130 94,120 C88,108 85,96 84,86 C83,78 81,72 77,68 Z" transform="translate(-2.8 3.8)"/><path fill="#171D26" d="M64,66 L80,59 C81,52 83,46 87,42 C88,47 89,50 91,51 C99,46 109,50 113,58 C119,70 124,90 126,110 C128,126 128,140 126,152 L130,200 L122,190 L116,202 L114,152 C108,140 100,130 94,120 C88,108 85,96 84,86 C83,78 81,72 77,68 Z" transform="translate(-2.1 2.85)"/><path fill="#1C242E" d="M64,66 L80,59 C81,52 83,46 87,42 C88,47 89,50 91,51 C99,46 109,50 113,58 C119,70 124,90 126,110 C128,126 128,140 126,152 L130,200 L122,190 L116,202 L114,152 C108,140 100,130 94,120 C88,108 85,96 84,86 C83,78 81,72 77,68 Z" transform="translate(-1.4 1.9)"/><path fill="#212A35" d="M64,66 L80,59 C81,52 83,46 87,42 C88,47 89,50 91,51 C99,46 109,50 113,58 C119,70 124,90 126,110 C128,126 128,140 126,152 L130,200 L122,190 L116,202 L114,152 C108,140 100,130 94,120 C88,108 85,96 84,86 C83,78 81,72 77,68 Z" transform="translate(-0.7 0.95)"/><path fill="url(#kMbird)" d="M64,66 L80,59 C81,52 83,46 87,42 C88,47 89,50 91,51 C99,46 109,50 113,58 C119,70 124,90 126,110 C128,126 128,140 126,152 L130,200 L122,190 L116,202 L114,152 C108,140 100,130 94,120 C88,108 85,96 84,86 C83,78 81,72 77,68 Z"/><path fill="url(#kMwing)" d="M100,74 C112,90 120,110 122,140 C112,124 104,104 98,84 Z"/><path fill="#fff" fill-opacity=".3" d="M90,55 C99,48 109,51 112,60 C118,72 122,88 124,104 C119,88 112,72 104,62 C100,58 95,56 90,55 Z"/></g><circle cx="130" cy="58" r="2.8" fill="#F3E6DA"/><circle cx="129.1" cy="57.1" r="1" fill="#fff"/></g></svg>
       </span>
@@ -595,6 +812,7 @@ body:has(.sheet.open) .totop{opacity:0; visibility:hidden}
     </button>
 
     <nav id="nav">
+      <a href="#kammata" id="navK" class="navk" data-i18n="nav.kammata" hidden></a>
       <a href="#about" data-i18n="nav.about"></a>
       <a href="#plays" data-i18n="nav.plays"></a>
       <a href="#journey" data-i18n="nav.journey"></a>
@@ -608,6 +826,15 @@ body:has(.sheet.open) .totop{opacity:0; visibility:hidden}
     </nav>
   </div>
 </header>
+
+<!-- KAMMATA — announcement strip (opens the story) -->
+<div class="kstrip" id="kstrip" hidden>
+  <div class="wrap kstrip-in">
+    <button class="kopen" id="kOpen" type="button"></button>
+    <span class="kchip" id="kChip"></span>
+    <a class="kgo" href="#kammata" id="kGo"><span id="kGoT"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+  </div>
+</div>
 
 <div id="loadFail" hidden>
   <p>ವಿಷಯ ಲೋಡ್ ಆಗಲಿಲ್ಲ. · Content failed to load.</p>
@@ -644,7 +871,7 @@ body:has(.sheet.open) .totop{opacity:0; visibility:hidden}
     <div class="wrap">
 
       <div class="founder">
-        <div class="badge-stage"><div class="pool" aria-hidden="true"></div><div class="badge3d" role="img" aria-label="Kaajana logo: a racket-tailed drongo perched on a crescent moon, with the name ಕಾಜಾಣ and the line ಸಾಹಿತ್ಯ ಕಲೆಗಳ ತಾಣ">
+        <div class="badge-stage"><div class="pool" aria-hidden="true"></div><div class="badge3d" role="img" aria-label="Kaajaana logo: a racket-tailed drongo perched on a crescent moon, with the name ಕಾಜಾಣ and the line ಸಾಹಿತ್ಯ ಕಲೆಗಳ ತಾಣ">
   <div class="kb-in"><div class="kb-rig">
     <div class="kb-back" style="transform:translateZ(-30px)"></div>
     <div class="kb-face"><div class="kb-glint"></div></div>
@@ -670,6 +897,29 @@ body:has(.sheet.open) .totop{opacity:0; visibility:hidden}
       <div class="wrap bell-in">
         <div class="bell-label"><span data-i18n="bell.label"></span></div>
         <div class="marquee"><div class="marquee-track" id="ticker"></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- KAMMATA — featured event -->
+  <section class="kam wrap" id="kammata" hidden>
+    <div class="kcard rise" id="kcard">
+      <div class="kdust" id="kdust" aria-hidden="true"></div>
+      <button class="k-poster" id="kPoster" type="button">
+        <span class="k-ring"><span class="k-frame"><img id="kImg" alt=""></span></span>
+        <span class="k-new" id="kNew"></span>
+        <span class="k-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><span id="kPlayT"></span></span>
+      </button>
+      <div class="k-body">
+        <div class="k-eyebrow"><i class="livedot"></i><span id="kEb"></span></div>
+        <h2 class="display k-title" id="kTitle"></h2>
+        <div class="k-words" id="kWords"></div>
+        <p class="k-about" id="kAbout"></p>
+        <div class="k-plaque"><span class="k-dl" id="kDl"></span><b class="k-dates" id="kDates"></b></div>
+        <div class="cdwrap" id="kCd"></div>
+        <div class="k-venue" id="kVenue"></div>
+        <div class="k-contact" id="kContact"></div>
       </div>
     </div>
   </section>
@@ -760,6 +1010,24 @@ body:has(.sheet.open) .totop{opacity:0; visibility:hidden}
   </div>
 </footer>
 
+<!-- Kammata story viewer -->
+<div class="story" id="story" role="dialog" aria-modal="true" aria-label="Kammata">
+  <button class="s-veilx" type="button" tabindex="-1" aria-hidden="true" data-sclose></button>
+  <button class="s-arr l" id="sArrL" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="story-card" id="storyCard">
+    <div class="s-bars" id="sBars" aria-hidden="true"></div>
+    <div class="s-head">
+      <span class="logo-badge" id="sAv" aria-hidden="true"></span>
+      <span class="s-who"><b id="sName"></b><small id="sSub"></small></span>
+      <button class="s-x" id="sX" type="button" aria-label="Close">×</button>
+    </div>
+    <button class="s-zone prev" id="sPrev" type="button" tabindex="-1" aria-label="Previous"></button>
+    <button class="s-zone next" id="sNext" type="button" tabindex="-1" aria-label="Next"></button>
+    <div class="s-slides" id="sSlides"></div>
+  </div>
+  <button class="s-arr r" id="sArrR" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+
 <button class="totop" id="toTop" type="button" aria-label="Scroll to top">
   <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
@@ -786,7 +1054,7 @@ body:has(.sheet.open) .totop{opacity:0; visibility:hidden}
    because a blank nav label breaks the page.
    ═══════════════════════════════════════════════════════════ */
 const UI = {
-  'brand':         {kn:'ಕಾಜಾಣ', en:'Kaajana'},
+  'brand':         {kn:'ಕಾಜಾಣ', en:'Kaajaana'},
   'brandSub':      {kn:'ರಂಗತಂಡ · ಬೆಂಗಳೂರು', en:'Theatre · Bengaluru'},
   'c.cast':        {kn:'ಪಾತ್ರವರ್ಗ', en:'Cast'},
   'c.dir':         {kn:'ನಿರ್ದೇಶನ', en:'Directed by'},
@@ -804,7 +1072,7 @@ const UI = {
   'nav.team':      {kn:'ತಂಡ', en:'Team'},
   'plays.all':     {kn:'ಎಲ್ಲ', en:'All'},
   'plays.soon':    {kn:'ಶೀಘ್ರದಲ್ಲಿ', en:'Coming soon'},
-  'preview':       {kn:'ಕಾಜಾಣ ರಂಗ ತಂಡ.</b>', en:'Kajana Ranga Tanda.</b>'},
+  'preview':       {kn:'ಕಾಜಾಣ ರಂಗ ತಂಡ.</b>', en:'Kaajaana Ranga Tanda.</b>'},
   'sheet.photos':  {kn:'ಫೋಟೋ ಗ್ಯಾಲರಿ ಇಲ್ಲಿ ಬರುತ್ತದೆ', en:'Production photos go here'},
   'sheet.story':   {kn:'ಕಥೆ', en:'The story'},
   'sheet.venues':  {kn:'ವೇದಿಕೆಗಳು', en:'Staged at'},
@@ -869,6 +1137,7 @@ function applyContent(C){
   STR      = Object.assign({}, flat, UI);              // UI labels win if a key clashes
   LEDGER   = C.ledger     || [];
   UPCOMING = C.upcoming   || [];
+  KAM      = C.kammata    || null;
   TAGS     = C.tags       || [];
   PLAYS    = C.plays      || [];
   JOURNEY  = C.journey    || [];
@@ -1133,6 +1402,267 @@ const toggleTop = () => toTop.classList.toggle('show', window.scrollY > 320);
   window.addEventListener(ev, toggleTop, {passive:true}));
 toggleTop();
 toTop.onclick = () => window.scrollTo({top:0, behavior: calmScroll ? 'auto' : 'smooth'});
+
+/* ═══ Kammata: strip, feature card, story viewer ═══════════
+   All text comes from content.json → "kammata". Hides itself the
+   day after the last date. */
+let KAM = null;
+const MS_DAY = 864e5;
+const KUI = {
+  'nav.kammata': {kn:'ಕಮ್ಮಟ', en:'Kammata'},
+  'k.new':    {kn:'ಹೊಸದು', en:'NEW'},
+  'k.story':  {kn:'ಕಥೆ ನೋಡಿ', en:'Watch the story'},
+  'k.details':{kn:'ವಿವರ', en:'Details'},
+  'k.togo':   {kn:'ದಿನ ಬಾಕಿ', en:'days to go'},
+  'k.togo1':  {kn:'ದಿನ ಬಾಕಿ', en:'day to go'},
+  'k.hours':  {kn:'ಕೆಲವೇ ಗಂಟೆಗಳಲ್ಲಿ', en:'Starts in hours'},
+  'k.live':   {kn:'ಈಗ ನಡೆಯುತ್ತಿದೆ', en:'Happening now'},
+  'k.d':{kn:'ದಿನ', en:'Days'}, 'k.h':{kn:'ಗಂಟೆ', en:'Hours'}, 'k.m':{kn:'ನಿಮಿಷ', en:'Min'}, 'k.s':{kn:'ಸೆಕೆಂಡ್', en:'Sec'},
+  'k.call':   {kn:'ಕರೆ ಮಾಡಿ', en:'Call'},
+  'k.map':    {kn:'ದಾರಿ ತೋರಿಸಿ', en:'Directions'},
+  'k.venue':  {kn:'ಸ್ಥಳ', en:'Venue'},
+  'k.reach':  {kn:'ಸಂಪರ್ಕಿಸಿ', en:'Get in touch'},
+  'k.close':  {kn:'ಮುಚ್ಚಿ', en:'Close'},
+  'k.hint':   {kn:'ಮುಂದೆ ಹೋಗಲು ಒತ್ತಿ', en:'Tap to continue'},
+};
+Object.assign(UI, KUI);
+const kt = k => L(UI[k]) || '';
+
+function kWin(){
+  const s = new Date((KAM.start || '') + 'T00:00:00+05:30').getTime();
+  let e = new Date((KAM.end || KAM.start || '') + 'T00:00:00+05:30').getTime();
+  if (isNaN(s)) return null;
+  if (isNaN(e) || e < s) e = s;
+  return {s, e: e + MS_DAY};
+}
+function kState(){
+  const w = KAM && kWin(), now = Date.now();
+  if (!w) return {st:'soon', ms:NaN};
+  if (now < w.s) return {st:'soon', ms:w.s - now};
+  if (now < w.e) return {st:'live', ms:0};
+  return {st:'over', ms:0};
+}
+const kOn = () => !!KAM && KAM.show !== false && kState().st !== 'over';
+const kTxt = o => n(L(o) || '');
+const kUrl = () => (KAM && KAM.poster) ? String(KAM.poster) : '';
+const kCss = u => "url('" + u.replace(/['"\\\n()]/g, c => '%' + c.charCodeAt(0).toString(16)) + "')";
+const kTel = v => { const d = String(v).replace(/\D/g, '').replace(/^91(?=\d{10}$)/, ''); return d ? 'tel:+91' + d : ''; };
+const kIc = (k, cls) => `<svg viewBox="0 0 24 24" class="${cls || ''}" aria-hidden="true"><path d="${icon(k)}"/></svg>`;
+
+function kChipText(){
+  const s = kState();
+  if (s.st === 'live') return kt('k.live');
+  if (isNaN(s.ms)) return '';
+  const d = Math.floor(s.ms / MS_DAY);
+  return d >= 1 ? n(d) + ' ' + kt(d === 1 ? 'k.togo1' : 'k.togo') : kt('k.hours');
+}
+function kCdHTML(){
+  const s = kState();
+  if (s.st === 'live') return `<div class="cd is-live" data-st="live"><span class="nowpill"><i class="livedot"></i>${esc(kt('k.live'))}</span></div>`;
+  if (isNaN(s.ms)) return '';
+  return `<div class="cd" data-st="soon" role="timer" aria-label="${esc(kChipText())}">` +
+    ['d','h','m','s'].map(u => `<div><b data-cd="${u}">00</b><small>${esc(kt('k.' + u))}</small></div>`).join('') + `</div>`;
+}
+function kTick(){
+  if (!KAM) return;
+  const s = kState();
+  if (s.st === 'over'){ paintKammata(); return; }
+  document.querySelectorAll('.cdwrap').forEach(w => {
+    const cur = w.firstElementChild;
+    if (!cur || cur.dataset.st !== s.st) w.innerHTML = kCdHTML();
+    if (s.st === 'soon' && !isNaN(s.ms)){
+      const ms = s.ms, v = {d:Math.floor(ms / MS_DAY), h:Math.floor(ms / 36e5) % 24, m:Math.floor(ms / 6e4) % 60, s:Math.floor(ms / 1e3) % 60};
+      w.querySelectorAll('[data-cd]').forEach(b => { const x = v[b.dataset.cd]; b.textContent = n(b.dataset.cd === 'd' ? x : String(x).padStart(2, '0')); });
+    }
+  });
+  const c = kChipText(), chip = document.getElementById('kChip');
+  const ch = esc(c).replace(/ to go$/, '<span class="kx"> to go</span>');     // "to go" drops away on narrow phones
+  if (chip.dataset.v !== ch){ chip.dataset.v = ch; chip.innerHTML = ch; }
+  const sub = document.getElementById('sSub');
+  if (sub && sub.textContent !== c) sub.textContent = c;
+}
+setInterval(() => { if (KAM && !document.hidden) kTick(); }, 1000);
+
+function kSocials(){
+  return SOCIAL.filter(s => s.href && s.href !== '#' && s.icon !== 'email').map(s => {
+    const b = BRAND[s.icon];
+    return `<a class="social${b ? '' : ' plain'}" href="${esc(s.href)}" aria-label="${esc(s.k || s.icon)}" title="${esc(s.k || s.icon)}"
+      ${b ? `style="--bg:${b.bg};--glow:${b.glow}"` : ''} ${/^https?:/i.test(s.href) ? 'target="_blank" rel="noopener noreferrer"' : ''}>
+      <svg viewBox="0 0 24 24"><path d="${b ? b.p : icon(s.icon)}"/></svg></a>`;
+  }).join('');
+}
+function kPhones(){
+  return (KAM.phones || []).filter(p => p && p.num && kTel(p.num)).map(p =>
+    `<a class="kbtn" href="${kTel(p.num)}">${kIc('phone')}<span>${p.label && L(p.label) ? `<small>${esc(L(p.label))}</small>` : ''}${esc(p.num)}</span></a>`).join('');
+}
+const kPin = '<svg viewBox="0 0 24 24" class="pin" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Z"/><circle cx="12" cy="9" r="2.6" fill="#fff" stroke="none"/></svg>';
+
+function paintKammata(){
+  const on = kOn();
+  ['kstrip','kammata','navK'].forEach(id => { const x = document.getElementById(id); if (x) x.hidden = !on; });
+  if (!on){ if (STORY.open) closeStory(); return; }
+  const K = KAM, P = kUrl(), yr = n(K.year || '');
+  const title = [L(K.title), yr].filter(Boolean).join(' ');
+  const dates = kTxt(K.dates), venue = L(K.venue) || '';
+
+  // strip
+  document.getElementById('kOpen').innerHTML =
+    `<span class="kring"><i${P ? ` style="background-image:${kCss(P)}"` : ''}></i></span>` +
+    `<span class="ktxt"><span class="kl1"><b class="knew">${esc(kt('k.new'))}</b><span class="kt">${esc(title)}</span></span>` +
+    `<span class="kl2">${esc([dates, venue].filter(Boolean).join(' · '))}</span></span>`;
+  document.getElementById('kOpen').setAttribute('aria-label', kt('k.story') + ': ' + title);
+  document.getElementById('kGoT').textContent = kt('k.details');
+
+  // card
+  const img = document.getElementById('kImg');
+  document.getElementById('kPoster').style.display = P ? '' : 'none';
+  if (P){ if (img.getAttribute('src') !== P) img.src = P; img.alt = [title, dates, venue].filter(Boolean).join(' · '); }
+  document.getElementById('kcard').style.gridTemplateColumns = P ? '' : '1fr';
+  document.getElementById('kNew').textContent = kt('k.new');
+  document.getElementById('kPlayT').textContent = kt('k.story');
+  document.getElementById('kPoster').setAttribute('aria-label', kt('k.story') + ': ' + title);
+  document.getElementById('kEb').textContent = L(K.eyebrow) || '';
+  document.getElementById('kTitle').innerHTML = esc(L(K.title) || '') + (yr ? ` <em>${esc(yr)}</em>` : '');
+  document.getElementById('kWords').innerHTML = (K.words || []).map(w => `<span>${esc(L(w) || '')}</span>`).join('');
+  const ab = document.getElementById('kAbout'); ab.textContent = L(K.about) || ''; ab.style.display = ab.textContent ? '' : 'none';
+  document.getElementById('kDl').textContent = L(K.dateLabel) || '';
+  document.getElementById('kDates').textContent = dates;
+  document.querySelector('.k-plaque').style.display = dates ? '' : 'none';
+  document.getElementById('kVenue').innerHTML = venue
+    ? kPin + `<span>${esc(venue)}</span>` + (K.mapUrl ? `<a class="k-map" href="${esc(K.mapUrl)}" target="_blank" rel="noopener noreferrer">${esc(kt('k.map'))}</a>` : '') : '';
+  document.getElementById('kContact').innerHTML = kPhones() +
+    `<span class="k-soc">${kSocials()}</span>` + (K.handle ? `<span class="k-handle">@${esc(String(K.handle).replace(/^@/, ''))}</span>` : '');
+
+  // twinkling dust, once
+  const dust = document.getElementById('kdust');
+  if (!dust.children.length) dust.innerHTML = Array.from({length:16}, (_, i) =>
+    `<i style="left:${(i * 37 + 11) % 97}%;top:${(i * 53 + 7) % 93}%;animation-delay:${(i % 7) * .55}s;animation-duration:${2.8 + (i % 5) * .7}s"></i>`).join('');
+
+  document.getElementById('kCd').innerHTML = kCdHTML();
+  kTick();
+  if (STORY.open) buildStory(true);
+}
+
+/* ── story ── */
+const STORY = {open:false, i:0, p:0, held:false, done:false, raf:0, last:0, n:0, from:null, calm:false};
+const SDUR = 6000;
+const sEl = id => document.getElementById(id);
+
+function buildStory(keep){
+  const K = KAM, P = kUrl(), title = [L(K.title), n(K.year || '')].filter(Boolean).join(' ');
+  const dates = kTxt(K.dates), venue = L(K.venue) || '';
+  const words = (K.words || []).map(w => `<span>${esc(L(w) || '')}</span>`).join('');
+  const rv = (i, html, tag) => `<${tag || 'div'} class="rv" style="--i:${i}">${html}</${tag || 'div'}>`;
+  const slides = [];
+  if (P) slides.push(`<div class="slide sl-poster"><div class="bg" style="background-image:${kCss(P)}"></div><img src="${esc(P)}" alt="${esc([title, dates, venue].filter(Boolean).join(' · '))}"></div>`);
+  slides.push(`<div class="slide sl-date"><div class="sl-in">` +
+    rv(0, esc(L(K.eyebrow) || ''), 'div').replace('class="rv"', 'class="rv s-eb"') +
+    `<h3 class="rv display s-title" style="--i:1">${esc(L(K.title) || '')}</h3>` +
+    (K.year ? `<div class="rv s-year" style="--i:2">${esc(n(K.year))}</div>` : '') +
+    (words ? `<div class="rv s-words" style="--i:3">${words}</div>` : '') +
+    (dates ? `<div class="rv k-plaque" style="--i:4"><span class="k-dl">${esc(L(K.dateLabel) || '')}</span><b class="k-dates">${esc(dates)}</b></div>` : '') +
+    `<div class="rv cdwrap" style="--i:5"></div></div></div>`);
+  if (venue) slides.push(`<div class="slide sl-venue"><div class="bg"></div><div class="sl-in">` +
+    `<div class="rv s-pin" style="--i:0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Z"/><circle cx="12" cy="9" r="2.6" fill="#fff" stroke="none"/></svg></div>` +
+    `<div class="rv s-eb" style="--i:1">${esc(kt('k.venue'))}</div>` +
+    `<h3 class="rv display s-place" style="--i:2">${esc(venue)}</h3>` +
+    (dates ? `<div class="rv s-sub" style="--i:3">${esc(dates)} · ${esc(n(K.year || ''))}</div>` : '') +
+    (K.mapUrl ? `<a class="rv kbtn" style="--i:4" href="${esc(K.mapUrl)}" target="_blank" rel="noopener noreferrer">${kIc('location')}<span>${esc(kt('k.map'))}</span></a>` : '') +
+    `</div></div>`);
+  const ph = kPhones();
+  slides.push(`<div class="slide sl-contact"><div class="sl-in">` +
+    `<div class="rv s-eb" style="--i:0">${esc(kt('k.reach'))}</div>` +
+    `<h3 class="rv display s-title" style="--i:1;font-size:clamp(32px,9vw,44px)">${esc(L(K.title) || '')}</h3>` +
+    ((dates || venue) ? `<div class="rv s-sub" style="--i:2">${esc([dates, venue].filter(Boolean).join(' · '))}</div>` : '') +
+    `<div class="rv" style="--i:3;display:flex;flex-direction:column;gap:12px;align-items:center">${ph}</div>` +
+    `<div class="rv k-soc" style="--i:4">${kSocials()}</div>` +
+    (K.handle ? `<div class="rv k-handle" style="--i:5">@${esc(String(K.handle).replace(/^@/, ''))}</div>` : '') +
+    `</div></div>`);
+
+  sEl('story').style.setProperty('--ph', P ? kCss(P) : 'none');
+  sEl('sSlides').innerHTML = slides.join('');
+  STORY.n = slides.length;
+  sEl('sBars').innerHTML = slides.map(() => '<span class="s-bar"><i></i></span>').join('');
+  sEl('sName').textContent = L(UI.brand);
+  sEl('story').setAttribute('aria-label', title);
+  sEl('sX').setAttribute('aria-label', kt('k.close'));
+  const av = sEl('sAv'), src = document.querySelector('header .logo-badge');
+  if (src && !av.firstChild) av.innerHTML = src.innerHTML;
+  kTick();
+  sShow(keep ? Math.min(STORY.i, STORY.n - 1) : 0, !!keep);
+}
+function paintBars(){
+  sEl('sBars').querySelectorAll('.s-bar i').forEach((b, j) =>
+    b.style.transform = 'scaleX(' + (j < STORY.i ? 1 : j === STORY.i ? STORY.p : 0) + ')');
+}
+function sShow(i, keepP){
+  STORY.i = Math.max(0, Math.min(STORY.n - 1, i));
+  if (!keepP){ STORY.p = 0; STORY.done = false; }
+  sEl('sSlides').querySelectorAll('.slide').forEach((s, j) => s.classList.toggle('on', j === STORY.i));
+  paintBars();
+}
+const goNext = () => { if (STORY.i < STORY.n - 1) sShow(STORY.i + 1); else { STORY.p = 1; STORY.done = true; paintBars(); } };
+const goPrev = () => { if (STORY.p > .12 && !STORY.done || STORY.i === 0) sShow(STORY.i); else sShow(STORY.i - 1); };
+function sLoop(ts){
+  if (!STORY.open) return;
+  const dt = Math.min(80, ts - (STORY.last || ts)); STORY.last = ts;
+  if (!STORY.held && !STORY.calm && !STORY.done){
+    STORY.p += dt / SDUR;
+    if (STORY.p >= 1){ STORY.i < STORY.n - 1 ? sShow(STORY.i + 1) : (STORY.p = 1, STORY.done = true, paintBars()); }
+    else paintBars();
+  }
+  STORY.raf = requestAnimationFrame(sLoop);
+}
+function openStory(i){
+  if (!kOn()) return;
+  STORY.from = document.activeElement;
+  STORY.calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  STORY.open = true; STORY.held = false; STORY.last = 0;
+  buildStory(false);
+  if (i) sShow(i);
+  sEl('story').classList.add('open');
+  document.documentElement.style.overflow = 'hidden';
+  sEl('sX').focus({preventScroll:true});
+  cancelAnimationFrame(STORY.raf); STORY.raf = requestAnimationFrame(sLoop);
+}
+function closeStory(){
+  if (!STORY.open) return;
+  STORY.open = false; cancelAnimationFrame(STORY.raf);
+  sEl('story').classList.remove('open');
+  document.documentElement.style.overflow = '';
+  if (STORY.from && STORY.from.focus) STORY.from.focus({preventScroll:true});
+}
+(() => {
+  const press = (id, fn) => {
+    const z = sEl(id); let t0 = 0;
+    z.addEventListener('pointerdown', () => { t0 = performance.now(); STORY.held = true; });
+    z.addEventListener('pointerup',   () => { STORY.held = false; if (performance.now() - t0 < 280) fn(); });
+    z.addEventListener('pointerleave',  () => { STORY.held = false; });
+    z.addEventListener('pointercancel', () => { STORY.held = false; });
+    z.addEventListener('click', e => { if (e.detail === 0) fn(); });       // keyboard activation
+    z.addEventListener('contextmenu', e => e.preventDefault());
+  };
+  press('sNext', goNext); press('sPrev', goPrev);
+  sEl('sArrR').onclick = goNext; sEl('sArrL').onclick = goPrev;
+  sEl('sX').onclick = closeStory;
+  sEl('story').querySelectorAll('[data-sclose]').forEach(x => x.onclick = closeStory);
+  sEl('story').addEventListener('click', e => { if (e.target === sEl('story')) closeStory(); });
+  ['kOpen','kPoster'].forEach(id => sEl(id).onclick = () => openStory(0));
+  document.addEventListener('keydown', e => {
+    if (!STORY.open) return;
+    if (e.key === 'Escape') closeStory();
+    else if (e.key === 'ArrowRight') goNext();
+    else if (e.key === 'ArrowLeft') goPrev();
+    else if (e.key === 'Tab'){                                               // keep focus inside
+      const f = [...sEl('story').querySelectorAll('button:not([tabindex="-1"]), a[href]')].filter(x => x.offsetParent !== null && getComputedStyle(x).visibility !== 'hidden');
+      if (!f.length) return;
+      const a = f[0], z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a){ e.preventDefault(); z.focus(); }
+      else if (!e.shiftKey && document.activeElement === z){ e.preventDefault(); a.focus(); }
+    }
+  });
+})();
+
 async function boot(){
   try {
     const res = await fetch('content.json?t=' + Date.now());
@@ -1146,10 +1676,10 @@ async function boot(){
 }
 
 function render(){
-  paintStatic(); paintTicker(); paintLedger(); paintChips(); paintPlays();
+  paintStatic(); paintTicker(); paintKammata(); paintLedger(); paintChips(); paintPlays();
   paintSocial();
   paintJourney(); paintTeam(); paintSvc(); paintVoices(); paintReach();
-  document.title = lang === 'kn' ? 'ಕಾಜಾಣ ರಂಗತಂಡ · ಬೆಂಗಳೂರು' : 'Kaajana Theatre · Bengaluru';
+  document.title = lang === 'kn' ? 'ಕಾಜಾಣ ರಂಗತಂಡ · ಬೆಂಗಳೂರು' : 'Kaajaana Theatre · Bengaluru';
 }
 boot();
 </script>

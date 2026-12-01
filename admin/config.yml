@@ -39,7 +39,7 @@ locale: "en"
 
 collections:
 - name: site
-  label: ಕಾಜಾಣ ಜಾಲತಾಣ · Kaajana website
+  label: ಕಾಜಾಣ ಜಾಲತಾಣ · Kaajaana website
   editor:
     preview: false
   files:
@@ -48,6 +48,76 @@ collections:
     file: content.json
     format: json
     fields:
+    - label: ⭐ ಕಮ್ಮಟ · Kammata (featured event)
+      name: kammata
+      widget: object
+      collapsed: false
+      hint: "Drives the announcement strip under the header, the feature card below the hero, the story viewer and the Kammata menu link. It hides itself after the last day."
+      fields:
+      - {label: "Show on the site", name: show, widget: boolean, default: true}
+      - {label: "ಪೋಸ್ಟರ್ · Poster image", name: poster, widget: image, required: false, hint: "Portrait works best (4:5)."}
+      - {label: "ವರ್ಷ · Year", name: year, widget: string, required: false}
+      - label: ಮೇಲ್ಬರಹ · Small label above the title
+        name: eyebrow
+        widget: object
+        collapsed: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - label: ಶೀರ್ಷಿಕೆ · Title
+        name: title
+        widget: object
+        collapsed: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: true}
+        - {label: English, name: en, widget: string, required: true}
+      - label: ಮೂರು ಪದಗಳು · The three words (Poetry ~ Theatre ~ Cinema)
+        name: words
+        widget: list
+        collapsed: true
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string}
+        - {label: English, name: en, widget: string}
+        summary: '{{fields.en}}'
+      - label: ಒಂದು ಸಾಲು · One-line description
+        name: about
+        widget: object
+        collapsed: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - {label: "ಮೊದಲ ದಿನ · First day", name: start, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", hint: "Used for the live countdown (India time)."}
+      - {label: "ಕೊನೆಯ ದಿನ · Last day", name: end, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", hint: "After this day the whole feature hides itself."}
+      - label: ‘ದಿನಾಂಕ’ ಲೇಬಲ್ · “Dates” label
+        name: dateLabel
+        widget: object
+        collapsed: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - label: ದಿನಾಂಕ ಪಠ್ಯ · Dates as written
+        name: dates
+        widget: object
+        collapsed: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: true}
+        - {label: English, name: en, widget: string, required: true}
+      - label: ಸ್ಥಳ · Venue
+        name: venue
+        widget: object
+        collapsed: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: true}
+        - {label: English, name: en, widget: string, required: true}
+      - {label: "ಮ್ಯಾಪ್ ಲಿಂಕ್ · Google Maps link (optional)", name: mapUrl, widget: string, required: false, hint: "Paste the share link of the exact pin. Leave blank to hide the Directions button."}
+      - label: ಫೋನ್ ಸಂಖ್ಯೆಗಳು · Phone numbers
+        name: phones
+        widget: list
+        collapsed: true
+        fields:
+        - {label: Number, name: num, widget: string}
+        summary: '{{fields.num}}'
+      - {label: "Instagram handle shown on the story", name: handle, widget: string, required: false}
     - label: ಪಠ್ಯ · Page text
       name: strings
       widget: object
@@ -933,17 +1003,3 @@ collections:
         - ^(https?://|mailto:|tel:)
         - 'Must start with https:// , mailto: or tel:'
       summary: '{{fields.k.en}}'
-    - label: ಫಾರ್ಮ್ ಆಯ್ಕೆಗಳು · Contact form reasons
-      name: whyOptions
-      widget: list
-      collapsed: true
-      fields:
-      - label: ಕನ್ನಡ
-        name: kn
-        widget: string
-        required: false
-      - label: English
-        name: en
-        widget: string
-        required: false
-      summary: '{{fields.en}}'
