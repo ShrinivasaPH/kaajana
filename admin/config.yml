@@ -110,6 +110,7 @@ collections:
         - {label: ಕನ್ನಡ, name: kn, widget: string, required: true}
         - {label: English, name: en, widget: string, required: true}
       - {label: "ಮ್ಯಾಪ್ ಲಿಂಕ್ · Google Maps link (optional)", name: mapUrl, widget: string, required: false, hint: "Paste the share link of the exact pin. Leave blank to hide the Directions button."}
+      - {label: "ಎಂಬೆಡ್ ಮ್ಯಾಪ್ · Embedded map address", name: mapEmbed, widget: string, required: false, hint: "Google Maps → Share → Embed a map → copy ONLY the address inside src=\"…\" (starts with https://www.google.com/maps/embed). Leave blank to hide the small map."}
       - label: ಫೋನ್ ಸಂಖ್ಯೆಗಳು · Phone numbers
         name: phones
         widget: list

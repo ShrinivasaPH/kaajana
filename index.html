@@ -731,6 +731,23 @@ html[data-lang="kn"] .s-words span{font-family:'Baloo Tamma 2',sans-serif; font-
 }
 .s-veilx{position:absolute; inset:0; z-index:0; border:0; background:transparent; cursor:default}
 
+
+/* small embedded map */
+.k-mapwrap:empty{display:none}
+.k-mapwrap{margin-top:16px}
+.k-mapt{position:relative; width:min(100%,430px); height:150px; border-radius:20px; overflow:hidden; background:#2A1457;
+  box-shadow:inset 0 0 0 1px rgba(255,214,150,.45), 0 0 0 4px rgba(255,214,150,.1), 0 22px 34px -20px rgba(0,0,0,.8)}
+.k-mapt iframe{position:absolute; inset:0; width:100%; height:100%; border:0; display:block; filter:saturate(.92) contrast(1.04) brightness(.96)}
+.k-mapt::after{content:""; position:absolute; inset:0; border-radius:20px; pointer-events:none; box-shadow:inset 0 0 28px rgba(43,11,36,.55)}
+.k-mapveil{position:absolute; inset:0; z-index:2; border:0; padding:0; cursor:pointer; background:transparent; display:flex; align-items:flex-end; justify-content:flex-start; color:#fff; font:inherit}
+.k-mapveil span{margin:10px; padding:6px 13px; border-radius:99px; font-size:13px; font-weight:600; background:rgba(20,6,20,.72); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); border:1px solid rgba(255,255,255,.3); transition:.2s var(--ease)}
+.k-mapt.live .k-mapveil{display:none}
+.k-mapt:hover .k-mapveil span{background:rgba(20,6,20,.9)}
+.k-mapveil:focus-visible{outline:3px solid #fff; outline-offset:-3px}
+.k-mapchip{position:absolute; z-index:3; top:10px; right:10px; padding:6px 13px; border-radius:99px; font-size:13px; font-weight:700; color:#4A1500; background:var(--kgold2); box-shadow:0 8px 16px -8px rgba(0,0,0,.7)}
+@media (max-width:860px){.k-mapwrap{display:flex; justify-content:center}}
+@media (max-width:640px){.k-mapt{height:140px}}
+
 @media (prefers-reduced-motion:reduce){
   .kring::before,.k-ring::before,.kstrip::before,.livedot,.k-new,.kdust i,.s-pin::before,.s-pin::after{animation:none}
   .slide .rv{opacity:1; animation:none!important}
@@ -919,6 +936,7 @@ html[data-lang="kn"] .s-words span{font-family:'Baloo Tamma 2',sans-serif; font-
         <div class="k-plaque"><span class="k-dl" id="kDl"></span><b class="k-dates" id="kDates"></b></div>
         <div class="cdwrap" id="kCd"></div>
         <div class="k-venue" id="kVenue"></div>
+        <div class="k-mapwrap" id="kMapBox"></div>
         <div class="k-contact" id="kContact"></div>
       </div>
     </div>
@@ -1421,6 +1439,7 @@ const KUI = {
   'k.call':   {kn:'ಕರೆ ಮಾಡಿ', en:'Call'},
   'k.map':    {kn:'ದಾರಿ ತೋರಿಸಿ', en:'Directions'},
   'k.venue':  {kn:'ಸ್ಥಳ', en:'Venue'},
+  'k.explore':{kn:'ಮ್ಯಾಪ್ ಅನ್ವೇಷಿಸಿ', en:'Tap to explore the map'},
   'k.reach':  {kn:'ಸಂಪರ್ಕಿಸಿ', en:'Get in touch'},
   'k.close':  {kn:'ಮುಚ್ಚಿ', en:'Close'},
   'k.hint':   {kn:'ಮುಂದೆ ಹೋಗಲು ಒತ್ತಿ', en:'Tap to continue'},
@@ -1497,6 +1516,24 @@ function kPhones(){
 }
 const kPin = '<svg viewBox="0 0 24 24" class="pin" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Z"/><circle cx="12" cy="9" r="2.6" fill="#fff" stroke="none"/></svg>';
 
+/* small embedded map — only ever a Google Maps embed address */
+const MAP_OK = /^https:\/\/www\.google\.com\/maps\/embed\?/i;
+function paintMap(K, venue){
+  const box = document.getElementById('kMapBox'), src = String(K.mapEmbed || '').trim();
+  if (!MAP_OK.test(src)){ box.innerHTML = ''; box.dataset.src = ''; return; }
+  if (box.dataset.src !== src){
+    box.dataset.src = src;
+    box.innerHTML = '<div class="k-mapt"><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>' +
+      '<button class="k-mapveil" type="button"><span></span></button><span class="k-mapchip"></span></div>';
+    box.querySelector('iframe').src = src;
+    box.querySelector('.k-mapveil').onclick = () => { box.firstChild.classList.add('live'); };
+  }
+  box.querySelector('iframe').title = venue || 'Map';
+  box.querySelector('.k-mapveil span').textContent = kt('k.explore');
+  box.querySelector('.k-mapveil').setAttribute('aria-label', kt('k.explore'));
+  box.querySelector('.k-mapchip').textContent = venue.replace(/ಯಲ್ಲಿ$/, '').replace(/^At /i, '');
+}
+
 function paintKammata(){
   const on = kOn();
   ['kstrip','kammata','navK'].forEach(id => { const x = document.getElementById(id); if (x) x.hidden = !on; });
@@ -1530,6 +1567,7 @@ function paintKammata(){
   document.querySelector('.k-plaque').style.display = dates ? '' : 'none';
   document.getElementById('kVenue').innerHTML = venue
     ? kPin + `<span>${esc(venue)}</span>` + (K.mapUrl ? `<a class="k-map" href="${esc(K.mapUrl)}" target="_blank" rel="noopener noreferrer">${esc(kt('k.map'))}</a>` : '') : '';
+  paintMap(K, venue);
   document.getElementById('kContact').innerHTML = kPhones() +
     `<span class="k-soc">${kSocials()}</span>` + (K.handle ? `<span class="k-handle">@${esc(String(K.handle).replace(/^@/, ''))}</span>` : '');
 
