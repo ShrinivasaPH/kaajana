@@ -563,12 +563,19 @@ html[data-lang="en"] .kt{font-family:'Fraunces',serif}
 @media (hover:hover){.kgo:hover{background:#fff; color:var(--kmar)}}
 
 /* feature card */
-.kam{padding-block:56px 0}
+/* full-bleed sunrise band: the card is the only dark thing on a warm gold stage */
+.kam{position:relative; isolation:isolate; overflow:hidden; padding:clamp(46px,6.4vw,84px) 0 clamp(40px,6vw,80px);
+  background:radial-gradient(ellipse 70% 58% at 50% 0%,#FFF3D0 0%,rgba(255,243,208,0) 72%), linear-gradient(180deg,#FFD98A 0%,#FFB84D 58%,#F59A3A 100%)}
+.kam::before{content:""; position:absolute; inset:-30% -10% 0; z-index:-1; pointer-events:none;
+  background:repeating-conic-gradient(from 0deg at 50% 6%,rgba(255,255,255,.30) 0 5deg,transparent 5deg 12deg);
+  -webkit-mask-image:radial-gradient(ellipse 78% 74% at 50% 6%,#000 0%,transparent 78%); mask-image:radial-gradient(ellipse 78% 74% at 50% 6%,#000 0%,transparent 78%)}
+.kam::after{content:""; position:absolute; left:0; right:0; top:0; height:15px; z-index:1; pointer-events:none;
+  background:radial-gradient(circle at 13px 0,#4F1233 11px,transparent 12px) 0 0/26px 15px repeat-x}
 .kcard{position:relative; overflow:hidden; color:#fff; border-radius:34px; isolation:isolate;
   padding:clamp(22px,4.2vw,52px); display:grid; grid-template-columns:minmax(250px,370px) 1fr; gap:clamp(26px,5vw,64px); align-items:center;
   background:radial-gradient(ellipse 60% 80% at 18% 30%,rgba(255,190,110,.26),transparent 62%),
              linear-gradient(135deg,#3A0B22 0%,#5B1332 46%,#2A1457 100%);
-  box-shadow:0 44px 80px -44px rgba(43,11,36,.85), inset 0 0 0 1px rgba(255,214,150,.22)}
+  box-shadow:0 50px 70px -36px rgba(70,18,0,.75), 0 0 0 1px rgba(79,18,51,.5), inset 0 0 0 1px rgba(255,214,150,.22)}
 .kcard::before{content:""; position:absolute; inset:14px; border-radius:24px; border:1px solid rgba(255,214,150,.2); pointer-events:none; z-index:-1}
 .kdust{position:absolute; inset:0; z-index:-1; pointer-events:none}
 .kdust i{position:absolute; width:3px; height:3px; border-radius:50%; background:#FFE3A6; animation:kTw 3.6s ease-in-out infinite}
@@ -642,7 +649,6 @@ html[data-lang="kn"] .cd small{letter-spacing:0; text-transform:none; font-size:
   .kring{width:46px; height:46px}
   .kt{font-size:15.5px} html[data-lang="kn"] .kt{font-size:16px}
   .kl2{font-size:12.5px}
-  .kam{padding-block:34px 0}
   .kcard{border-radius:26px}
   .cd div{min-width:60px; padding:9px 8px}
   .cd b{font-size:24px}
@@ -997,7 +1003,7 @@ html[data-lang="en"] .k-vn{font-family:'Fraunces',serif; font-weight:700}
 
 
   <!-- KAMMATA — featured event -->
-  <section class="kam wrap" id="kammata" hidden>
+  <section class="kam" id="kammata" hidden><div class="wrap">
     <div class="kcard rise" id="kcard">
       <div class="kdust" id="kdust" aria-hidden="true"></div>
       <button class="k-poster" id="kPoster" type="button">
@@ -1024,6 +1030,7 @@ html[data-lang="en"] .k-vn{font-family:'Fraunces',serif; font-weight:700}
           <div class="k-contact" id="kContact"></div>
         </div>
       </div>
+    </div>
     </div>
   </section>
 
