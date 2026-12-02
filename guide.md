@@ -1,5 +1,5 @@
 # ಕಾಜಾಣ ಜಾಲತಾಣ — ಸಂಪಾದನೆ ಮಾರ್ಗದರ್ಶಿ
-# Kaajana website — editing guide
+# Kaajaana website — editing guide
 
 ---
 
@@ -93,3 +93,14 @@ Lower the second number to move the crop up.
 
 Nothing is ever permanently lost — every change is recorded and can be undone.
 Just tell Shrinivasa what happened and roughly when.
+
+## Kammata (featured event)
+
+The first item in the editor, **⭐ ಕಮ್ಮಟ · Kammata**, drives everything about the event: the maroon strip under the menu (tap it and the story opens), the big card under the hero, the story itself, the "Kammata" menu link and the ticker line.
+
+- **Replace the poster:** upload a new image in *Poster image* (portrait works best).
+- **Dates:** set *First day* and *Last day*. The countdown runs to the first day (India time), says "Happening now" during the event, and the whole feature hides itself the day after the last day.
+- **Registration button:** paste the form link into *Registration link*. A gold Register button then appears on the strip, the card and the story. Leave it empty to hide the buttons.
+- **Hide it early:** untick *Show on the site*.
+- **Directions button:** paste a Google Maps share link into *Google Maps link*. Leave it empty and the button stays hidden.
+- **Ticker:** the scrolling strip is edited separately under *Ticker lines*.
