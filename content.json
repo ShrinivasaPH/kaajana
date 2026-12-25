@@ -92,8 +92,8 @@
         "en": "Let’s talk"
       },
       "sub": {
-        "kn": "ಬುಕಿಂಗ್, ಕಾರ್ಯಾಗಾರ, ಸಹಯೋಗ ಅಥವಾ ತಂಡಕ್ಕೆ ಸೇರುವ ಆಸಕ್ತಿ — ಯಾವುದಕ್ಕೂ ಬರೆಯಿರಿ.",
-        "en": "Bookings, workshops, collaborations, or joining the company — write to us."
+        "kn": "ಬುಕಿಂಗ್, ಕಾರ್ಯಾಗಾರ, ಸಹಯೋಗ ಅಥವಾ ತಂಡಕ್ಕೆ ಸೇರುವ ಆಸಕ್ತಿ — ಯಾವುದಕ್ಕೂ ಕರೆ ಮಾಡಿ ಅಥವಾ ಬರೆಯಿರಿ.",
+        "en": "Bookings, workshops, collaborations, or joining the company — call or write to us."
       }
     },
     "foot": {
@@ -530,15 +530,6 @@
   "reach": [
     {
       "k": {
-        "kn": "ಇ-ಮೇಲ್",
-        "en": "Email"
-      },
-      "v": "kaajaana2017@gmail.com",
-      "href": "mailto:kaajaana2017@gmail.com",
-      "icon": "email"
-    },
-    {
-      "k": {
         "kn": "ಬುಕಿಂಗ್ (ಶ್ರೀನಿ)",
         "en": "Bookings (Srini)"
       },
@@ -557,15 +548,14 @@
       },
       "href": "https://www.google.com/maps/search/?api=1&query=Nagarbhavi%2C+Bengaluru",
       "icon": "location"
-    },
-    {
-      "k": {
-        "kn": "ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್",
-        "en": "Instagram"
-      },
-      "v": "@kaajaana_official",
-      "href": "https://www.instagram.com/kaajaana_official/",
-      "icon": "instagram"
     }
-  ]
+  ],
+  "callus": {
+    "label": {
+      "kn": "ಕರೆ ಮಾಡಿ",
+      "en": "Call us"
+    },
+    "num": "+918123407755",
+    "display": "81234 07755"
+  }
 }
