@@ -26,7 +26,7 @@ auth:
 
 logo_url: https://decapbridge.com/decapcms-with-bridge.svg
 
-# "View site" link inside the CMS — DecapBridge defaults this to github.com
+# "View site" link inside the CMS: DecapBridge defaults this to github.com
 site_url: https://shrinivasaph.github.io/kaajana/
 
 # ── media ───────────────────────────────────────────────────────────
@@ -566,7 +566,7 @@ collections:
       widget: list
       collapsed: true
       fields:
-      - label: id — do not change once plays use it
+      - label: id (do not change once plays use it)
         name: id
         widget: string
         required: true
@@ -626,7 +626,7 @@ collections:
         - adaptation
         - children
         - street
-      - label: Coming soon — grey placeholder card
+      - label: Coming soon (grey placeholder card)
         name: soon
         widget: boolean
         required: false

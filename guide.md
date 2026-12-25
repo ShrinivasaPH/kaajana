@@ -1,5 +1,5 @@
-# ಕಾಜಾಣ ಜಾಲತಾಣ — ಸಂಪಾದನೆ ಮಾರ್ಗದರ್ಶಿ
-# Kaajaana website — editing guide
+# ಕಾಜಾಣ ಜಾಲತಾಣ: ಸಂಪಾದನೆ ಮಾರ್ಗದರ್ಶಿ
+# Kaajaana website: editing guide
 
 ---
 
@@ -47,13 +47,13 @@ Click **All site content** on the left; every section is inside.
 ## ಹೊಸ ನಾಟಕ ಸೇರಿಸುವುದು · Adding a play
 
 1. **ನಾಟಕಗಳು · Plays** ತೆರೆಯಿರಿ → **Add** ಒತ್ತಿ.
-2. ಪೋಸ್ಟರ್ ಚಿತ್ರ ಹಾಕಿ. ಫೋನಿನ ಫೋಟೋ ಆದರೂ ಸರಿ — ಗಾತ್ರ ತಾನಾಗಿ ಸರಿಯಾಗುತ್ತದೆ.
+2. ಪೋಸ್ಟರ್ ಚಿತ್ರ ಹಾಕಿ. ಫೋನಿನ ಫೋಟೋ ಆದರೂ ಸರಿ, ಗಾತ್ರ ತಾನಾಗಿ ಸರಿಯಾಗುತ್ತದೆ.
    Upload the poster. A phone photo is fine; it gets resized automatically.
 3. **ಹೆಸರು ಕನ್ನಡ ಮತ್ತು English ಎರಡರಲ್ಲೂ ಬರೆಯಿರಿ.** ಎರಡೂ ಕಡ್ಡಾಯ.
    Fill the title in **both** Kannada and English. Both are required.
-4. ವರ್ಷ, ವರ್ಗ, ಕಥೆ, ರಚನೆ, ನಿರ್ದೇಶನ — ಗೊತ್ತಿರುವಷ್ಟು ತುಂಬಿ. ಖಾಲಿ ಬಿಟ್ಟರೆ ಆ ಸಾಲು ಕಾಣಿಸುವುದಿಲ್ಲ, ತೊಂದರೆಯಿಲ್ಲ.
+4. ವರ್ಷ, ವರ್ಗ, ಕಥೆ, ರಚನೆ, ನಿರ್ದೇಶನ: ಗೊತ್ತಿರುವಷ್ಟು ತುಂಬಿ. ಖಾಲಿ ಬಿಟ್ಟರೆ ಆ ಸಾಲು ಕಾಣಿಸುವುದಿಲ್ಲ, ತೊಂದರೆಯಿಲ್ಲ.
    Fill what you know. Blank fields simply don't appear on the site.
-5. ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲವೇ? **Coming soon** ಆನ್ ಮಾಡಿ — ಬೂದು ಬಣ್ಣದ ಕಾರ್ಡ್ ಬರುತ್ತದೆ.
+5. ಇನ್ನೂ ಸಿದ್ಧವಾಗಿಲ್ಲವೇ? **Coming soon** ಆನ್ ಮಾಡಿ, ಬೂದು ಬಣ್ಣದ ಕಾರ್ಡ್ ಬರುತ್ತದೆ.
    Not ready yet? Switch on **Coming soon** for a grey placeholder card.
 6. **Save**.
 
@@ -77,10 +77,10 @@ Lower the second number to move the crop up.
 ## ಎಚ್ಚರಿಕೆ · Please avoid
 
 - **ಒಂದೇ ಸಮಯದಲ್ಲಿ ಇಬ್ಬರು ಸಂಪಾದಿಸಬೇಡಿ.** ಎರಡನೆಯವರ ಉಳಿತಾಯ ಮೊದಲನೆಯದನ್ನು ಅಳಿಸುತ್ತದೆ.
-  **Don't edit at the same time as someone else** — the second save overwrites the first.
+  **Don't edit at the same time as someone else.** The second save overwrites the first.
   ಶುರು ಮಾಡುವ ಮೊದಲು ಗ್ರೂಪಿನಲ್ಲಿ ಒಂದು ಸಂದೇಶ ಹಾಕಿ. Send a quick message to the group first.
 - **id** ಎಂಬ ಕಡೆ ಇರುವ ಇಂಗ್ಲಿಷ್ ಪದಗಳನ್ನು (`original`, `children`…) ಬದಲಾಯಿಸಬೇಡಿ.
-  Don't change the `id` values — the play filters break.
+  Don't change the `id` values, or the play filters break.
 - ಲಿಂಕ್ ಯಾವಾಗಲೂ `https://` ಅಥವಾ `mailto:` ನಿಂದ ಶುರುವಾಗಬೇಕು.
   Links must start with `https://` or `mailto:`.
 
@@ -88,10 +88,10 @@ Lower the second number to move the crop up.
 
 ## ತಪ್ಪಾದರೆ · If something goes wrong
 
-ಯಾವ ಬದಲಾವಣೆಯೂ ಶಾಶ್ವತವಾಗಿ ಕಳೆದುಹೋಗುವುದಿಲ್ಲ — ಪ್ರತಿಯೊಂದೂ ದಾಖಲಾಗುತ್ತದೆ, ಹಿಂದಕ್ಕೆ ತರಬಹುದು.
+ಯಾವ ಬದಲಾವಣೆಯೂ ಶಾಶ್ವತವಾಗಿ ಕಳೆದುಹೋಗುವುದಿಲ್ಲ. ಪ್ರತಿಯೊಂದೂ ದಾಖಲಾಗುತ್ತದೆ, ಹಿಂದಕ್ಕೆ ತರಬಹುದು.
 ಶ್ರೀನಿವಾಸ ಅವರಿಗೆ ತಿಳಿಸಿ.
 
-Nothing is ever permanently lost — every change is recorded and can be undone.
+Nothing is ever permanently lost. Every change is recorded and can be undone.
 Just tell Shrinivasa what happened and roughly when.
 
 ## Kammata (featured event)
