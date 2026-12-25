@@ -254,6 +254,20 @@
         "kn": "ಒಂದು ಆಲ್ಬಮ್ ತೆರೆದು ಚಿತ್ರಗಳು, ಆಹ್ವಾನ ಪತ್ರಿಕೆಗಳು ಮತ್ತು ಪತ್ರಿಕಾ ತುಣುಕುಗಳನ್ನು ನೋಡಿ.",
         "en": "Open an album to see photos, invitations and press clippings."
       }
+    },
+    "reviews": {
+      "eyebrow": {
+        "kn": "ವೀಕ್ಷಕರ ಮಾತು",
+        "en": "Public reviews"
+      },
+      "h": {
+        "kn": "ನೋಡಿದವರು ಹೇಳಿದ್ದು",
+        "en": "What the viewers said"
+      },
+      "sub": {
+        "kn": "ಪ್ರೇಕ್ಷಕರು, ಕಲಾವಿದರು ಮತ್ತು ಬರಹಗಾರರ ಮಾತುಗಳು, ಅವರದೇ ಧ್ವನಿಯಲ್ಲಿ.",
+        "en": "Words from audiences, artists and writers, in their own voice."
+      }
     }
   },
   "ledger": [
@@ -2163,6 +2177,578 @@
       "short": {
         "kn": "ಎಲ್ಲರಿಗಾಗಿ ರಂಗ",
         "en": "Theatre for all"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r01",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಜೆ. ಲೋಕೇಶ್",
+        "en": "J. Lokesh"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಗೋಕುಲ ಸಹೃದಯ ಅದ್ಭುತವಾಗಿ ನಟಿಸಿದ್ದಾನೆ. ರಂಗಭೂಮಿಯಲ್ಲಿ ಹೀಗೆಯೇ ಮುಂದುವರೆದರೆ ಅದ್ವಿತೀಯ ನಟ ಆಗ್ತಾನೆ ಅನ್ನೋದ್ರಲ್ಲಿ ಯಾವುದೇ ಸಂಶಯ ಇಲ್ಲ. ಪ್ರತೀ ಸನ್ನಿವೇಶವನ್ನು ಅತ್ಯಂತ ಸಮರ್ಥವಾಗಿ ಅಭಿನಯಿಸಿದ. ತುಂಬ ಒಳ್ಳೆಯ ನಾಟಕ ನೋಡಿದ ಅನುಭವವನ್ನು ಅವನೊಬ್ಬನೇ ಕಟ್ಟಿಕೊಟ್ಟ.",
+        "en": "Gokula Sahrudaya has acted wonderfully. If he carries on like this in theatre, there is no doubt that he will become a matchless actor. He performed every scene with great skill. He alone gave us the experience of watching a really good play."
+      }
+    },
+    {
+      "id": "r02",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಎಚ್. ಎಲ್. ಪುಷ್ಪ",
+        "en": "H. L. Pushpa"
+      },
+      "date": "",
+      "t": {
+        "kn": "ನಾಟಕ ಎಲ್ಲೂ ಬೇಸರ ತರಿಸದೆ ಸರಾಗವಾಗಿ ಹೋಗುತ್ತೆ. ಗೋಕುಲ ಸಹೃದಯನ ಎನರ್ಜಿ, ನಗುಮೊಗ, ಆಂಗಿಕಾಭಿನಯ ತುಂಬ ಖುಷಿ ನೀಡುತ್ತೆ. ಕಷ್ಟ, ಬಡತನ, ನೋವುಗಳನ್ನು ಹೇಗೆ ನಗನಗತಾ ಎದುರಿಸಬೇಕು ಅನ್ನೋ ಸಂದೇಶನ ಈ ಕಾಲದ ಮಕ್ಕಳಿಗೆ ಹೇಳುತ್ತೆ. ಎಲ್ಲ ಕಾಲದಲ್ಲೂ ದುಃಖ ದುಃಖ ಅಲ್ಲ, ಸುಖ ಸುಖ ಅಲ್ಲ, ಅವು ನೆರಳು ಬೆಳಕಿನ ಹಾಗೆ ಬರುತ್ತವೆ ಅನ್ನೋ ರೀತಿಯಲ್ಲಿ ತೋರಿಸಿದೆ ಈ ನಾಟಕ. ನಾಟಕದ ಸಾಹಿತ್ಯವು ಅತ್ಯಂತ ಅರ್ಥ ಪೂರ್ಣವಾಗಿದೆ.",
+        "en": "The play moves along smoothly and is never boring. Gokula Sahrudaya's energy, his smiling face and his body language bring so much joy. It tells the children of today how to face hardship, poverty and pain with a smile. The play shows that sorrow is not always sorrow and happiness is not always happiness; they come like shade and light. The writing of the play is deeply meaningful."
+      },
+      "q": {
+        "kn": "ಕಷ್ಟ, ಬಡತನ, ನೋವುಗಳನ್ನು ಹೇಗೆ ನಗನಗತಾ ಎದುರಿಸಬೇಕು ಅನ್ನೋ ಸಂದೇಶನ ಈ ಕಾಲದ ಮಕ್ಕಳಿಗೆ ಹೇಳುತ್ತೆ.",
+        "en": "It tells the children of today how to face hardship, poverty and pain with a smile."
+      }
+    },
+    {
+      "id": "r03",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಸಿ. ಬಸವಲಿಂಗಯ್ಯ",
+        "en": "C. Basavalingaiah"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ ಇಲ್ಲ ಅಂದ್ರೆ ಭೂಮಿನೆ ಇರಲ್ಲ. ಅದನ್ನ ರೂಪಕವಾಗಿಟ್ಟುಕೊಂಡು ಮಗು ಪ್ರಕೃತಿ ಜೊತೆ ಮಾತಾಡೋದು ಇದೆಯಲ್ಲ ತುಂಬ ಸುಂದರವಾದುದು. ಈಗ ಮನುಷ್ಯ ತನ್ನನ್ನು ತಾನು ಸರ್ವಶ್ರೇಷ್ಠನೆಂದುಕೊಂಡು, ತಾನು ಪ್ರಕೃತಿಗಿಂತ ದೊಡ್ಡವನೆಂದುಕೊಂಡು ವರ್ತಿಸುತ್ತಾನೆ. ನಾಟಕದ ರೂಪಕವಾದ ಈ ಚಿಟ್ಟೆ ಪ್ರಕೃತಿಯ ಒಂದು ಭಾಗ. ಅವು ಇಲ್ಲಾಂದ್ರೆ ಭೂಮಿ ಮೇಲೆ ಸಸ್ಯ ಸಂಪತ್ತೇ ಇರೋದಿಲ್ಲ. ಸಸ್ಯ ಸಂಪತ್ತು ಇಲ್ಲಾಂದ್ರೆ ಜನರೂ ಇಲ್ಲ ಜೀವನವೂ ಇಲ್ಲ. ಈ ರೀತಿ ಉತ್ತಮ ಸಂದೇಶವಿರುವ ನಾಟಕ ಚಿಟ್ಟೆ. ಜೊತೆಗೆ ನಟನ ಎನರ್ಜಿ, ಧ್ವನಿ, ಭಾವಾಭಿನಯ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ. ಒಂದೂವರೆ ಗಂಟೆ ಅಭಿನಯಿಸಿರುವ ಗೋಕುಲ ಸಹೃದಯನಲ್ಲಿ ಎಂಥ confidence ಬಂದಿದೆ ಅಂದ್ರೆ...good. He can be a very good actor in future. ಚಿಟ್ಟೆಯ ಮೂಲಕ ಸಹೃದಯ ಒಂದು ಹೊಸ ಕಥೆ ಹೇಳುತ್ತಿದ್ದಾನೆ.",
+        "en": "If there were no butterflies, there would be no earth. The way the child talks to nature, using the butterfly as a metaphor, is very beautiful. Today human beings behave as if they are the greatest and bigger than nature. The butterfly, the metaphor of this play, is a part of nature. Without them there would be no plant life on earth, and without plant life there would be no people and no life. Chitte is a play with such a good message. The actor's energy, voice and expressions are also very good. Gokula Sahrudaya, who performed for an hour and a half, has so much confidence... good. He can be a very good actor in the future. Through Chitte, Sahrudaya is telling a new story."
+      }
+    },
+    {
+      "id": "r04",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಪೃಥ್ವಿರಾಜ್",
+        "en": "Prithviraj"
+      },
+      "date": "",
+      "t": {
+        "kn": "ನಾಟಕದ ಬಗ್ಗೆ ಹೇಳೋದಕ್ಕಿಂತ ಅದನ್ನ ನೋಡಿ ಅನುಭವಿಸೋದು ಮುಖ್ಯ. ಹೇಳೋದೇನಿಲ್ಲ. ಏಕಪಾತ್ರಾಭಿನಯ ಅಷ್ಟು ಸುಲಭ ಅಲ್ಲ. ಬಹಳ ಪರಿಶ್ರಮ ಬೇಕು. ಚಿಕ್ಕ ವಯಸ್ಸಿನಲ್ಲೇ ಆತ ಈ ಸಾಧನೆ ಮಾಡಿದ್ದಾನೆ. ಅವನಿಗೆ ಬಹಳ ಒಳ್ಳೆಯದಾಗಲಿ ಅಂತ ಆಶೀರ್ವಾದ ಮಾಡ್ತೇನೆ. ಅಧ್ಬುತವಾಗಿ ಅಭಿನಯಿಸಿದ, ತುಂಬ ಚೆನ್ನಾಗಿ ಭಾವಗಳನ್ನು ತುಂಬಿದ. ಜೀವನದಲ್ಲಿ ಬಡತನಕ್ಕೂ ಕೂಡ ನಗು ಇದೆ ಅಂತ ತೋರಿಸಿಬಿಟ್ಟ ನಾಟಕದಲ್ಲಿ. ಬಡತನ ಅಂದ್ರೆ ಬರೀ ಅಳು ಅಲ್ಲ. ನಗು ಕೂಡ ತುಂಬಿರುತ್ತೆ. ಜೀವನ ಅಂದ್ರೆ ಹೆಂಗಿರುತ್ತೆ ಅನ್ನೋದನ್ನ ನಾಟಕದಲ್ಲಿ ಚೆನ್ನಾಗಿ ನಿರೂಪಿಸಿದ್ದಾನೆ. Hats off to that boy.",
+        "en": "Rather than talking about the play, it matters more to watch it and experience it. There is nothing to say. A solo performance is not that easy; it takes great effort. He has achieved this at such a young age, and I bless him and wish him all the best. He performed wonderfully and filled every emotion so well. In the play he showed that even poverty has laughter in it. Poverty is not only tears; it is full of laughter too. He portrayed beautifully what life is like. Hats off to that boy."
+      },
+      "q": {
+        "kn": "ಬಡತನ ಅಂದ್ರೆ ಬರೀ ಅಳು ಅಲ್ಲ. ನಗು ಕೂಡ ತುಂಬಿರುತ್ತೆ.",
+        "en": "Poverty is not only tears. It is full of laughter too."
+      }
+    },
+    {
+      "id": "r05",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಹೇಮಾ ಪಟ್ಟಣಶೆಟ್ಟಿ",
+        "en": "Hema Pattanashetti"
+      },
+      "date": "",
+      "t": {
+        "kn": "ರಘು ಮಗ ಅಪ್ಪನ ಮೀರಿಸಿ ಬಿಟ್ಟ. ಅವನಲ್ಲಿರೋ ಎನರ್ಜಿ ಅದ್ಭುತವಾದ ಎನರ್ಜಿ. ಎಲ್ಲವನ್ನೂ ಒಂದೇ ಕ್ಷಣದಲ್ಲಿ ಬದಲಾವಣೆ ಮಾಡೋದ್ ಇದೆಯಲ್ಲ, ಹಿರಿಯ ನಟರಿಗೆ ಸಾಧ್ಯ ಇಲ್ಲ. ಇದು ನಾಟಕಕಾರ, ನಿರ್ದೇಶಕರ ನಾಟಕವಲ್ಲ, ಇದು ಗೋಕುಲನ ನಾಟಕ. ಎಷ್ಟೋ ವರ್ಷಗಳ ನಂತರ ನಾನು ಈ ರೀತಿಯ ಮಕ್ಕಳ ನಾಟಕ ನೊಡ್ತಿದೇನೆ. ನನ್ನ ಹಸಿವನ್ನು ನೀಗಿಸಿದ ನಾಟಕವಿದು. ನಾನು ಪ್ರಕೃತಿ ಒಂದನ್ನು ಬಿಟ್ಟು ಯಾವುದನ್ನೂ ಅಧ್ಬುತ ಅಂತ ಕರೆಯೋದಿಲ್ಲ. ಆದರೆ ಗೋಕುಲನ ಅಭಿನಯವನ್ನು ನಾನು ಅಧ್ಬುತ ಅಂತ ಕರೀತಿನಿ.",
+        "en": "Raghu's son has outdone his father. The energy in him is wonderful. Changing everything in a single moment is something even senior actors cannot do. This is not the playwright's play or the director's play. This is Gokula's play. After many years I am watching a children's play like this. It satisfied my hunger. I do not call anything wonderful except nature. But I call Gokula's acting wonderful."
+      },
+      "q": {
+        "kn": "ಇದು ನಾಟಕಕಾರ, ನಿರ್ದೇಶಕರ ನಾಟಕವಲ್ಲ, ಇದು ಗೋಕುಲನ ನಾಟಕ.",
+        "en": "This is not the playwright's play or the director's play. This is Gokula's play."
+      }
+    },
+    {
+      "id": "r06",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಬಿ. ವಿ. ರಾಜಾರಾಂ",
+        "en": "B. V. Rajaram"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಗೋಕುಲ ಸಹೃದಯ, 10 ವರ್ಷ ವಯಸ್ಸಿನಲ್ಲಿ ಆರಂಭಿಸಿದ ಚಿಟ್ಟೆಯ ಪ್ರದರ್ಶನ ನಾನು ಇವತ್ತು ನೋಡೋಕಾಯ್ತು. ಒಬ್ಬ ಸಣ್ಣ ಹುಡುಗ ಎಷ್ಟೆಲ್ಲ ಎಮೋಶನ್ಸ್ ಗಳನ್ನ ಕ್ಯಾರಿ ಮಾಡಲಿಕ್ಕೆ ಸಾಧ್ಯ, ಅದನ್ನು ವೇದಿಕೆ ಮೇಲೆ ಅವನು ಪ್ರದರ್ಶನ ಮಾಡಿದ. ಅದು ತುಂಬ ಸಂತೋಷ ಆಯ್ತು. ಸಾಮಾನ್ಯವಾಗಿ ಚಿಟ್ಟೆ ನಮ್ಮ ಬದುಕಿಗೆ ಬಣ್ಣ ಕೊಡ್ತದೆ ಹಾಗೆ ಆ ಕೆರೆ, ಆ ಪರಿಸರ ಈ ಎಲ್ಲವನ್ನು ತೆಗೆದುಕೊಂಡು ಅಧ್ಬುತವಾಗಿ ನಾಟಕ ರಚನೆಯನ್ನು ರಘುನಂದನ್ ರವರು ಮಾಡಿದ್ದಾರೆ. ಅದನ್ನು ಕೃಷ್ಣಮೂರ್ತಿ ಕವತ್ತಾರ್ ಅವರು ವಿಶೇಷವಾಗಿ ಒಬ್ಬ ಬಾಲಕನಿಗೆ ಅರ್ಥವಾಗುವ ರೀತಿಯಲ್ಲಿ ನಿರ್ದೇಶನ ಮಾಡಿದ್ದಾರೆ. ಗೋಕುಲ ಎಲ್ಲರಿಗೂ ಈ ನಾಟಕವನ್ನು ತುಂಬ ಚೆನ್ನಾಗಿ ತಲುಪಿಸುತ್ತಾನೆ. ಸಹೃದಯನಿಗೆ ಶುಭವಾಗಲಿ. ಅವನು ರಂಗಭೂಮಿಯಲ್ಲಿ ಇನ್ನೂ ಎತ್ತರಕ್ಕೆ ಬೆಳೆಯಲಿ ಎಂದು ಆಶಿಸುತ್ತೇನೆ.",
+        "en": "Today I finally got to see the performance of Chitte, which Gokula Sahrudaya began at the age of 10. I was very happy to see how many emotions a small boy can carry, and how he performed them on stage. Just as a butterfly gives colour to our lives, Raghunandan has written this play wonderfully, taking in the lake and that whole environment. Krishnamurthy Kavattar has directed it especially so that a boy can understand it. Gokula delivers this play to everyone very well. Good luck to Sahrudaya. I hope he grows even taller in theatre."
+      }
+    },
+    {
+      "id": "r07",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಡಿ. ಎಸ್. ಚೌಗಲೆ",
+        "en": "D. S. Chougale"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ ನೋಡಿದೆ. ಬಹಳ ದಿನಗಳಿಂದ ಹಾರಾಡ್ತ ಇತ್ತು, ನನ್ನ ಕೈಗೆ ಸಿಕ್ಕಿರಲಿಲ್ಲ, ಇವತ್ತು ಸಿಕ್ತು. ಬೇಲೂರು ರಘುನಂದನ್ ಈ ಕಾಲದ ಬಹಳ ಪ್ರತಿಭಾನ್ವಿತ ನಾಟಕಕಾರ. ಅವರು ರಚಿಸಿರುವ ಈ ನಾಟಕ ಮತ್ತು ಅದರಲ್ಲಿ ಪಾತ್ರವಹಿಸಿದ ಬಾಲಕ ಗೋಕುಲ ಸಹೃದಯ ಎಲ್ಲರ ಹೃದಯವನ್ನು ಗೆಲ್ಲುವ ರೀತಿಯಲ್ಲಿ ಏಕವ್ಯಕ್ತಿ ನಾಟಕದಲ್ಲಿ ಅಭಿನಯಿಸಿದ್ದಾನೆ. ಆ ಪಾತ್ರಧಾರಿಯ ಎನರ್ಜಿ, ಬೇರೆ ಬೇರೆ ಅಭಿನಯದ ರಸಾನುಭವಗಳನ್ನು ನೀಡುವುದಿದೆಯಲ್ಲ ಅದೊಂಥರದ ಅಧ್ಬುತ ಅನುಭವ. ಗೋಕುಲ ಸಹೃದಯ ಇವತ್ತಿನ ಕಾಡುವ ಹಸಿವು, ತಾಯಿ-ಮಕ್ಕಳು ಹೊಟ್ಟೆಯ ಹಸಿವನ್ನು ತಣಿಸಿಕೊಳ್ಳುವುದಕ್ಕಾಗಿ ಮಾಡುವ ಸಂಘರ್ಷ, ಶಮೀನ ಟೀಚರ್ ನ ಅಕ್ಕರೆ, ಎಲ್ಲವನ್ನು ಸಹೃದಯ ಮನಮುಟ್ಟುವಂತೆ ಅಭಿನಾಯಿಸಿದ್ದಾನೆ.",
+        "en": "I watched Chitte. It had been flying around for a long time and had not come into my hands; today it did. Beluru Raghunandan is a highly talented playwright of our times. The play he wrote, and the boy Gokula Sahrudaya who performs in it, win everyone's heart in a solo play. The actor's energy and the way he gives so many different emotional experiences is a wonder of its own. Gokula Sahrudaya touched us with the hunger that haunts us today, the struggle of a mother and her children to quench their hunger, and the affection of Shameena Teacher."
+      }
+    },
+    {
+      "id": "r08",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಶ್ರೀನಿವಾಸ್ ಜಿ. ಕಪ್ಪಣ್ಣ",
+        "en": "Srinivas G. Kappanna"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ, ಪ್ರೊಡಕ್ಷನ್ ಆಗಿ ಬಹಳ ಕ್ಲೀನ್ ಆಗಿದೆ. ಹುಡುಗನೂ ಸಹ ತುಂಬ ಚೆನ್ನಾಗಿ ಅಭಿನಯಿಸಿದ. ಅವನು ಏನು ಮಾಡಿದನೋ ಅದು ಸಹಜವಾಗಿ ನ್ಯಾಚುರಲ್ ಆಗಿತ್ತು. ಆದರೆ ನಾಟಕದ ಟೆಕ್ಸ್ಟ್ ಬಗ್ಗೆ ಸಣ್ಣ ಡೌಟ್ ಇದೆ. ಅದೇನ್ ಅಂದ್ರೆ..ಬಡತನ ಅಂದ್ರೆ ಅದಕ್ಕೆ ಸೋಲ್ಯುಷನ್ ಕಳ್ಳತನವಾ ? ಅಂತ. ಉಳಿದಂತೆ ಪ್ರೊಡಕ್ಷನ್ ತುಂಬ ನೀಟಾಗಿದೆ.",
+        "en": "As a production, Chitte is very clean. The boy also acted very well. Whatever he did was natural. I do have one small doubt about the text of the play: is theft the solution to poverty? Otherwise the production is very neat."
+      }
+    },
+    {
+      "id": "r09",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಪ್ರಭಾಕರ ಜೋಶಿ",
+        "en": "Prabhakar Joshi"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ ನಾಟಕವನ್ನು ಕಲಬುರ್ಗಿಯ ರಂಗಾಯಣಕ್ಕೆ ಆಹ್ವಾನಿಸಬೇಕು ಅನ್ನೋ ಬಹಳ ದಿನಗಳ ಆಸೆ ಇಂದು ಈಡೇರಿದೆ. ಬೇಲೂರು ರಘುನಂದನ್ ರವರ ಅಧ್ಬುತ ಪರಿಕಲ್ಪನೆಯಲ್ಲಿ ಮೂಡಿ ಬಂದ ಚಿಟ್ಟೆಯಲ್ಲಿ ಗೋಕುಲ ಸಹೃದಯ ಅತ್ಯದ್ಭುತವಾಗಿ ಅಭಿನಯಿಸಿ ನಿಜಕ್ಕೂ ಅಭಿನಂದನೆಗೆ ಪಾತ್ರನಾಗಿದ್ದಾನೆ. ಮಗುವೊಬ್ಬ ಏಕಪಾತ್ರಾಭಿನಯದ ಮೂಲಕ ಗಂಟೆಗಟ್ಟಲೆ ಪ್ರದರ್ಶನ ನೀಡುವುದು ಸಾಮಾನ್ಯದ ಸಂಗತಿಯಲ್ಲ. ಗಂಟೆಗಟ್ಟಲೆ ಕೂತು ನಾಟಕ ನೋಡೋ ಸಹನೆ ಇಲ್ಲದೆ ಇರೋ ಈ ಕಾಲದಲ್ಲಿ, ಹೀಗೆ ಲೀಲಾಜಾಲವಾಗಿ ಅಭಿನಯಿಸಿರುವ ಗೋಕುಲನ ಅಭಿನಯ ಚಾತುರ್ಯಕ್ಕೆ ತಲೆ ಬಾಗದವರೇ ಇಲ್ಲ. ಈ ಮಗು ಇನ್ನೂ ಎತ್ತರೆತ್ತರವಾಗಿ ಬೆಳೆದು, ದೇಶದ ಅಧ್ಬುತ ನಟನಾಗುವುದರಲ್ಲಿ ಯಾವುದೇ ಸಂಶಯವಿಲ್ಲ.",
+        "en": "My long-held wish to invite the play Chitte to Rangayana Kalaburagi was fulfilled today. Gokula Sahrudaya has acted astonishingly in Chitte, which grew out of Beluru Raghunandan's wonderful concept, and he truly deserves congratulations. It is no ordinary thing for a child to perform a solo play for an hour or more. In this age, when people lack the patience to sit through a play for hours, there is no one who would not bow to the skill of Gokula's effortless acting. There is no doubt that this child will grow taller and taller and become a wonderful actor of the country."
+      },
+      "role": {
+        "kn": "ನಿರ್ದೇಶಕರು, ರಂಗಾಯಣ ಕಲಬುರ್ಗಿ",
+        "en": "Director, Rangayana Kalaburagi"
+      },
+      "q": {
+        "kn": "ಮಗುವೊಬ್ಬ ಏಕಪಾತ್ರಾಭಿನಯದ ಮೂಲಕ ಗಂಟೆಗಟ್ಟಲೆ ಪ್ರದರ್ಶನ ನೀಡುವುದು ಸಾಮಾನ್ಯದ ಸಂಗತಿಯಲ್ಲ.",
+        "en": "It is no ordinary thing for a child to perform a solo play for an hour or more."
+      }
+    },
+    {
+      "id": "r10",
+      "play": "Chitte",
+      "who": {
+        "kn": "ನಾವೆಂಕಿ ಕೋಲಾರ",
+        "en": "Navenki Kolar"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಪುಟ್ಟ ಬಾಲಕ ಗೋಕುಲನ ಅಭಿನಯಚಾತುರ್ಯ ನಿಜಕ್ಕೂ ಬೆರಗು ಮೂಡಿಸುತ್ತದೆ. ಏರಿಳಿತಗಳ ಗಮನದಲ್ಲಿಟ್ಟುಕೊಂಡು ಆಡಿರುವ ಸಂಭಾಷಣೆ ಆಗಬಹುದು, ಹಾವಭಾವ, ದೇಹ ಭಾಷೆ, ಹಾಸ್ಯ ಸನ್ನಿವೇಶ, ರಂಗಪರಿಕರಗಳ ಬಳಕೆ, ಸಾಮಾನ್ಯವಾಗಿ ಆಗಬಹುದಾದ ತಾಂತ್ರಿಕ ದೋಷಗಳ ನಿವಾರಿಸಿಕೊಳ್ಳುವ ಕ್ರಿಯಾವಿಧಾನಕ್ಕೆ ಸಂಬಂಧಿಸಿ ನುರಿತ ಕಲಾವಿದನಲ್ಲಿಯೂ ಕೆಲವೊಮ್ಮೆ ಕೊರತೆ ಕಾಣಿಸುತ್ತದೆ. ಆದರೆ, ಗೋಕುಲ ಎಲ್ಲಕ್ಕೂ ಮೀರಿದ ಕಲಾಪ್ರತಿಭೆ ಎನಿಸಿಕೊಂಡಿದ್ದಾನೆ. 'ಅವನಲ್ಲಿ ಹೇಗೆ ಅಷ್ಟು ನೈಜವಾದ ಅಭಿನಯ ಪ್ರತಿಭೆ' ಬಂತು ಎನ್ನುವುದೇ ಪ್ರೇಕ್ಷಕರ ಮಾತಾಗಿತ್ತು.\nನಾಟಕದಲ್ಲಿ ಗೋಕುಲನ 'ಪಾಪಣ್ಣಿ' ಪಾತ್ರ ಅತ್ತ ಗ್ರಾಮೀಣಕ್ಕೂ ಇತ್ತ ನಗರ ಜೀವನಕ್ಕೂ ಕನ್ನಡಿ ಹಿಡಿದಂತಿದೆ. ಮಕ್ಕಳ ಹಕ್ಕು, ಇವತ್ತಿನ ಆರ್ಥಿಕ ಮುಗ್ಗಟ್ಟುಗಳ ನಡುವೆ ಮಕ್ಕಳು ಎದುರಿಸುತ್ತಿರುವ ಸವಾಲು, ಮಕ್ಕಳನ್ನು ಕಾಡುವ ಬಡತನ, ಬಡತನ ತಂದೊಡ್ಡುವ ಹಸಿವು, ಶೈಕ್ಷಣಿಕ ಅವಧಿಯಲ್ಲಿ ಮಕ್ಕಳಿಗೆ ಆಗುತ್ತಿರುವ ಒತ್ತಡ ಸಾರಾಸಗಟವಾಗಿ ನಾಟಕ ರಂಗದ ಮೇಲೆ ಒಂದು ಹಣತೆಯಾಗಿ ರಾರಾಜಿಸುತ್ತಾ ಸಾಗುತ್ತವೆ.",
+        "en": "Little Gokula's skill as an actor truly amazes. The dialogue delivered with careful rise and fall, the expressions, the body language, the comic scenes, the use of props, the way of handling the technical glitches that usually happen: even seasoned artists sometimes fall short here. But Gokula has proved to be a talent beyond all that. \"How did he get such natural acting talent?\" was what the audience kept saying.\nGokula's character Papanni holds a mirror to both rural and city life. Children's rights, the challenges children face amid today's economic hardship, the poverty that troubles them, the hunger poverty brings, and the pressure on children during their school years all shine on the stage like a lamp."
+      }
+    },
+    {
+      "id": "r11",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಡಾ. ರುದ್ರೇಶ್ ಅದರಂಗಿ",
+        "en": "Dr. Rudresh Adarangi"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಆಧುನಿಕ ನಾಗಾಲೋಟದ ಬದುಕು ಮಕ್ಕಳ ಮನಸ್ಸನ್ನು ಕಸಿದುಕೊಂಡಿದೆ. ಮಕ್ಕಳ ಮನೋವಿಕಾಸಕ್ಕೆ ವೇದಿಕೆಯಾಗಬೇಕಾದ ಶಿಕ್ಷಣ ದುಬಾರಿಯಾಗಿದೆ. ಮಗುವಿನ ಮನಸ್ಸು ಸಮಾಜದ ಸ್ವಾಸ್ಥ್ಯ ಎಂಬ ಸತ್ಯವನ್ನು ನಾಟಕ ಅನಾವರಣಗೊಳಿಸುತ್ತದೆ. ಪಾಪಣ್ಣಿಯಾಗಿ ಗೋಕುಲನ ಅಭಿನಯ ಮನೋಜ್ಞವಾಗಿದೆ. ಪುಟ್ಟ ಪುಟ್ಟ ಹೆಜ್ಜೆಯಿಟ್ಟು ರಂಗದ ಮೇಲೆ ಬರುವ ಪೋರ ಪ್ರೇಕ್ಷಕರ ಮನದ ಕದ ತೆರೆಯುತ್ತಾನೆ. ಎಷ್ಟೇ ದೊಡ್ಡವರಾದರೂ ನಾಟಕ ನೋಡುತ್ತಾ ತಮ್ಮ ಬಾಲ್ಯದ ವರ್ಣಪಟಲಕ್ಕೆ ಸರಿಯುತ್ತಾರೆ. ಬದುಕಿನ ಕಷ್ಟಗಳನ್ನು ಕರಗಿಸುತ್ತಾನೆ. ಪಾಪಣ್ಣಿಯ ಮುಗ್ಧ ಸಹಜ ನಟನೆ, ಬೆಳಕು, ಹಿನ್ನೆಲೆ ಸಂಗೀತ, ಸತ್ವಯುತ ನಾಟಕ ರಚನೆ, ನಿರ್ದೇಶನ ಎಲ್ಲವೂ ಸೇರಿ ಚಿಟ್ಟೆ ಮಕ್ಕಳ ಮನಸ್ಥಿತಿಯ ರಂಗತೋರಣ ಎನಿಸುವುದು ಸುಳ್ಳಲ್ಲ.",
+        "en": "Modern, fast-paced life has snatched away children's minds. Education, which should be a platform for children's mental growth, has become expensive. The play reveals the truth that a child's mind is the health of society. Gokula's performance as Papanni is memorable. The little boy who comes onto the stage with tiny steps opens the doors of the audience's hearts. However grown up they are, people slip back into the colours of their childhood as they watch. He melts away life's hardships. Papanni's innocent, natural acting, the lighting, the background music, the substantial writing and the direction all come together, and it is no lie to say that Chitte is a stage garland of a child's state of mind."
+      }
+    },
+    {
+      "id": "r12",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಮಾಲೂರು ವಿಜಿ",
+        "en": "Maluru Viji"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಈ ನಾಟಕ ನೋಡುತ್ತಿದ್ದ ಹಾಗೆ ನನಗೆ ನನ್ನ ಬಾಲ್ಯದ ನೆನಪು ಆಯ್ತು. 83 ನೇ ಇಸವಿಯಲ್ಲಿ ನಾನು ಒಡಲಾಳದ ಮೂಲಕ ರಂಗಭೂಮಿಗೆ ಬಂದಾಗ ನನಗೆ ಎಷ್ಟು ಭಯ ಆತಂಕ ಕಾಡ್ತಾ ಇತ್ತೋ, ಆ ಎಲ್ಲ ಕಾಡುವಿಕೆ ಗೋಕುಲ ಸಹೃದಯನ ಈ ನಾಟಕ ನೋಡುವಾಗ ನನಗೆ ಆಗ್ತಾ ಇತ್ತು. ನಿಜಕ್ಕೂ ಬೇಲೂರು ರಘುನಂದನ್ ಅವರು ಎಲ್ಲರ ಬಾಲ್ಯಗಳನ್ನು ಬೇರೆ ಬೇರೆ ಆಯಾಮಗಳಲ್ಲಿ ಕಟ್ಟಿ ಕೊಟ್ಟಿದ್ದಾರೆ ಅಂತ ಹೇಳುವುದಕ್ಕೆ ಖುಷಿ ಆಗುತ್ತದೆ. ಕೆರೆಯನ್ನು ಕದಿಯುವ, ಕೆರೆಯಲ್ಲಿರುವ ಸಂಪತ್ತನ್ನು ಕದಿಯುವ, ಮಣ್ಣನ್ನು ಕದಿಯುವ ಎಲ್ಲ ಖದೀಮರ ನಡುವೆ ಒಬ್ಬ ಪುಟ್ಟ ಬಾಲಕ ತನ್ನ ಬದುಕನ್ನು ಹಂಚಿಕೊಳ್ಳುವುದಿದೆಯಲ್ಲ, ಅದರ ಜೊತೆಗೆ ತನ್ನ ಕಥೆಯನ್ನು ಹೇಳಿಕೊಳ್ಳೋದಿದೆಯಲ್ಲ, ಅವು ನಿಜಕ್ಕೂ ನನಗೆ ಬಹಳ ಬಹಳ ಸಂತಸ ತಂದ ಕ್ಷಣಗಳವು. ಒಬ್ಬ ಬಾಲಕ ಹಸಿವಿನೊಂದಿಗೆ ಅವ್ಯಕ್ತ ಭಾವಗಳನ್ನು ವ್ಯಕ್ತಪಡಿಸುವ ಮೂಲಕ, ನಿಜಕ್ಕೂ ಎಷ್ಟು ಪ್ರಬುದ್ಧವಾಗಿ ಬೇಳಿತಾ ಹೋಗಬಹುದು. ಒಬ್ಬ ನಟ ಎಷ್ಟು ತನ್ನತನವನ್ನು ಚಾಚಿಕೊಂಡು ಇಡಿ ರಂಗಭೂಮಿಯನ್ನು ತನ್ನ ಹಿಡಿತಕ್ಕೆ ತೆಗೆದುಕೊಳ್ಳಬಹುದು ಅನ್ನೋದಕ್ಕೆ ಗೋಕುಲ ಸಹೃದಯನ ಈ ಅಭಿನಯ ನನ್ನ ಮನಸ್ಸಿನಲಿ ಆಳವಾಗಿ ಬೇರೂರಿದೆ. ಬಹುಶಃ ನನ್ನ ಆತ್ಮೀಯ ಗೋಕುಲ ಸಹೃದಯ ಕನ್ನಡ ರಂಗಭೂಮಿ ಅಷ್ಟೇ ಅಲ್ಲ, ಭಾರತದ ರಂಗಭೂಮಿಯ ದಿಕ್ಕನ್ನೇ ಬದಲಾಯಿಸುತ್ತಾನೆ ಎಂಬ ಎಲ್ಲ ಹೆಜ್ಜೆಗಳು ಅವನಲ್ಲಿ ಕಂಡು ಬಂತು. ಅವನ ಅಭಿನಯ ನೋಡ್ತಾ ಅವನೊಳಗೆ ನನ್ನ ಬಾಲ್ಯವನ್ನು ಹುಡುಕಿದ್ದೇನೆ. ಅತ್ಯಧ್ಬುತ ಕಲಾವಿದನಾಗಿ ಈ ದೇಶದಲ್ಲಿ ಅವನು ಮಿಂಚುತ್ತಾನೆ ಅನ್ನೋ ಭವಿಷ್ಯ ನನಗೆ ಕಾಣ್ತು. ಶುಭವಾಗಲಿ ಗೋಕುಲ ಸಹೃದಯ. ನಿನ್ನ ರಂಗಭೂಮಿಯ ಈ ಎಲ್ಲ ಹೋರಾಟ ದಿಟ್ಟ ಹೆಜ್ಜೆಯಾಗಲಿ. ಈ ನಾಟಕ ಸಾವಿರಾರು ಪ್ರದರ್ಶನಗಳನ್ನು ಕಾಣಲಿ ಅನ್ನೋದು ನನ್ನ ಆಶಯ. ಆ ಆಶಯಕ್ಕೆ ನಾನೂ ನೀರೆರೆಯುತ್ತೇನೆ. ಶುಭವಾಗಲಿ",
+        "en": "Watching this play reminded me of my own childhood. When I came into theatre in 1983 through Odalaala, I felt so much fear and anxiety, and I felt all of it again while watching Gokula Sahrudaya's play. I am happy to say that Beluru Raghunandan has truly built everyone's childhoods from different angles. Among all the rogues who steal the lake, the wealth in the lake and the soil, a small boy shares his life and tells his own story. Those were moments that gave me great joy. How maturely a boy can grow, expressing unspoken feelings through hunger; how much an actor can spread his own self and take hold of the whole stage: Gokula Sahrudaya's performance has taken deep root in my mind. I saw in him every sign that my dear Gokula Sahrudaya may change the direction not only of Kannada theatre but of Indian theatre. Watching him act, I searched for my own childhood within him. I could see a future in which he shines as a wonderful artist in this country. Good luck, Gokula Sahrudaya. May all your struggles in theatre become bold steps. My wish is that this play sees thousands of performances, and I will water that wish too. Good luck."
+      }
+    },
+    {
+      "id": "r13",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಜಿ.ಪಿ.ಓ. ಚಂದ್ರು",
+        "en": "G.P.O. Chandru"
+      },
+      "date": "",
+      "t": {
+        "kn": "‘ಕಾಜಾಣ’ ಪ್ರಸ್ತುತಪಡಿಸಿದ ಇಪ್ಪತ್ತೈದನೇ ರಂಗಪ್ರಯೋಗ, ಸಹೃದಯ ಅಭಿನಯಿಸಿದಂತಹ “ಚಿಟ್ಟೆ” ನಾಟಕ ನನಗೆ ಬಾಲ್ಯದ ಬದುಕು ನೆನಪು ಮಾಡಿತು. ನಾಟಕದ ಅನೇಕ ಕ್ಷಣಗಳಲ್ಲಿ ಕಣ್ಣೀರು ಬರುತ್ತಲೇ ಇತ್ತು. ಕನ್ನಡ ರಂಗಭೂಮಿ ಮತ್ತು ಮಕ್ಕಳ ರಂಗಭೂಮಿ ಕ್ಷೇತ್ರದಲ್ಲಿ ಗೋಕುಲ ಸಹೃದಯ ಇಡೀ ಸಮಾಜಕ್ಕೆ ಮಾದರಿಯಾಗಿದ್ದಾನೆ. ಸಮಾಜದ ಮತ್ತು ಪರಿಸರದ ಹಸಿವನ್ನು ನಾಟಕ ಎತ್ತಿ ತೋರುವುದು. ಗೋಕುಲ ಚಿಟ್ಟೆ ನಾಟಕದ ಮೂಲಕ ಕನ್ನಡ ಮತ್ತು ಭಾರತೀಯ ರಂಗಭೂಮಿಗೆ ಹೆಸರನ್ನು ತಂದು ಕೊಟ್ಟಿದ್ದಾನೆ. ಈಗ ನಾಟಕದ 50ನೇ ಪ್ರಯೋಗದ ಮೂಲಕ ಹಿರಿಕಿರಿ ಕಲಾವಿದರಿಗೆ ಮಾದರಿಯಾಗಿದ್ದಾನೆ.",
+        "en": "Chitte, the twenty-fifth stage production presented by Kaajaana, in which Sahrudaya acted, reminded me of my childhood. Tears kept coming at many moments in the play. In Kannada theatre and children's theatre, Gokula Sahrudaya has become a model for the whole of society. The play brings out the hunger of society and of the environment. Through Chitte, Gokula has brought a name to Kannada and Indian theatre. Now, with the 50th performance of the play, he has become a model for artists senior and junior alike."
+      }
+    },
+    {
+      "id": "r14",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಸಿ.ಆರ್. ಮುರುಡಯ್ಯ",
+        "en": "C. R. Murudayya"
+      },
+      "date": "2021-12-03",
+      "t": {
+        "kn": "ಕಲಾಕ್ಷೇತ್ರದ ಈ ವೇದಿಕೆಯ ಪೋಟೋಗೆ ಪ್ರತ್ಯಕ್ಷ ನೋಟದಲ್ಲಿ, ಪ್ರೇಕ್ಷಾಗೃಹದಲ್ಲಿ ಕಣ್ಣಂಚಿನಲ್ಲಿ ತೊಟ್ಟಿಕ್ಕಿದ ಹನಿಯನ್ನು ನನ್ನ ಬೆರಳಿನಿಂದ ತೆಗೆಯುವ ಗಳಿಗೆಯಲ್ಲಿ ವೇದಿಕೆಗೆ ಕರೆಯುವ ಮುಂಚೆಯೇ ಓಡೋಡಿ ಮುದ್ದಿನ ಸಹೃದಯ ಮಗನನ್ನು ತಬ್ಬಿಹಿಡಿದು ಭಾವುಕರಾಗಿ ದುಃಖವನ್ನು ಬಿಗಿಹಿಡಿದು ಗೋಕುಲನನ್ನು ಪ್ರೀತಿಯಿಂದ ಬಿಗಿದಪ್ಪಿದ ಆ ಕ್ಷಣದಲ್ಲಿ ಮತ್ತೆ ನನ್ನ ಕಣ್ಣಿನಲ್ಲಿ ನೀರು ತುಂಬಿತ್ತು, ಪ್ರೇಕ್ಷಕರನ್ನು ಒಂದು ಗಂಟೆಗಳು ಹಿಡಿದು ಸಾಗಿದ ರಘುನಂದನ್ ರವರ ಬರವಣಿಗೆ ಮತ್ತು ಗೋಕುಲನ ನಟನೆ, ನಿರ್ದೇಶಕರಾದ ಕೃಷ್ಣ ಮೂರ್ತಿ ಕವತ್ತಾರ್ ಸರ್ ಎಲ್ಲರಿಗೂ ಅಭಿನಂದನೆಗಳು. ಹಸಿದವರಿಗೆಲ್ಲಾ ಊಟ ಸಿಗಲಿ ಎನ್ನುವ ಪದ ಜಲಚರಗಳ ಪ್ರೀತಿ ,ತಾಯಿಯ ಅಂತರಾಳದ ನೋವು, ತಂಗಿ, ತಂದೆ, ನೀರಿಗೆ ಹಸಿವಾ ಎಂದು ಕೇಳಿದ ಮಾತು,ಸ್ಕೂಲ್, ಮೇಡಮ್, ಸ್ನೇಹಿತರು ಹಾಡು ಕುಣಿತ ಸಂಸ್ಕೃತಿಯ ಸೊಬಗು, ಒಂದು ಸೂರಿನ ಒಳಗೆ ಅನ್ನ,ಅರಿವಿನ ಮಹತ್ವವನ್ನು ಉಣಬಡಿಸಿದ ಎಲ್ಲರಿಗೂ ತಲೆಬಾಗಿ ನಮಿಸುವೆನು ಸಾರ್.",
+        "en": "Looking at this stage photo from Kalakshetra, I remember the moment in the auditorium when I wiped a tear from the corner of my eye. Before you were even called to the stage, you ran up and hugged your dear son, overcome with emotion and holding back your sorrow, and my eyes filled with tears again. Congratulations to Raghunandan, whose writing held the audience for an hour, to Gokula for his acting, and to the director Krishnamurthy Kavattar sir. The wish that all who are hungry may get food, the love of the creatures in the water, the mother's inner pain, the sister, the father, the question whether water is hungry too, school, madam, friends, songs and dance, the beauty of our culture, and the importance of food and knowledge under one roof: I bow in respect to everyone who served these, sir."
+      }
+    },
+    {
+      "id": "r15",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಅರೆಹೊಳೆ ಸದಾಶಿವರಾವ್",
+        "en": "Arehole Sadashiva Rao"
+      },
+      "date": "",
+      "t": {
+        "kn": "ಅಬ್ಬಾ!, ಆ ಒಂದು ಘಂಟೆಯ ಕಾಲ ಇಡೀ ವೇದಿಕೆಯನ್ನು ಈ ಹುಡುಗ ಹೇಗೆ ಆಕ್ರಮಿಸಿಕೊಂಡುಬಿಟ್ಟ! ನೆರೆದಿದ್ದ ಪ್ರೇಕ್ಷಕರನ್ನೂ ಬಿಡಲಿಲ್ಲವಲ್ಲ. ಅವರನ್ನೂ ಮಂತ್ರಮುಗ್ಧರಾಗಿಸಿ ಆಕ್ರಮಿಸಿಯೇ ಬಿಟ್ಟ!! ಸಾಲದೆಂಬಂತೆ, ಆ ಕತೆಯೊಳಗೆ ಬರುವ ಚಿಟ್ಟೆ, ಕೆರೆ, ಅಪ್ಪ, ಅಮ್ಮ, ತಂಗಿ, ಗಣಿತ ಮೇಷ್ಟ್ರು, ಶಮಿನಾ ಟೀಚರ್, ಎಲ್ಲರನ್ನೂ!!. ಭಾರತದಲ್ಲೇ (ಬಹುಶ ಅತ್ಯಂತ ಕಿರಿಯ ವಯಸ್ಸಿನಲ್ಲಿ ಏಕ ವ್ಯಕ್ತಿ ನಾಟಕ ಅಭಿನಯಿಸಿದ ಮೊದಲ ಹುಡುಗ ಈ ಗೋಕುಲ ಸಹೃದಯ. ಬಾಲ್ಯದ ಹಸಿವು ಮನುಷ್ಯನ ಬದುಕಿನಲ್ಲಿ ಎಷ್ಟೊಂದು ಮಹತ್ತರ ಬದಲಾವಣೆಗೆ ದಾರಿ ಮಾಡುತ್ತದೆ. ಅದನ್ನು ಅನುಭವಿಸಿದವನೇ ಬಲ್ಲ. ಹಸಿವು, ಬಾಲ್ಯ, ಅಪ್ಪನ ಒರಟುತನ, ಅಮ್ಮ ಪ್ರೀತಿ, ತಂಗಿಯ ಒಲವು ಇನ್ನೂ 11 ರ ಬಾಲಕ ತೆರೆದಿಟ್ಟ ಪರಿಯೇ ರೋಚಕ. ಹೌದು, ನಾನು ಬರೆಯುತ್ತಿರುವುದು ಐದನೇ ತರಗತಿಯಲ್ಲೇ ಚಿಟ್ಟೆಯ ಮೊದಲ ಪ್ರಸ್ತುತಿ ಮಾಡಿ ಈಗ ಏಳನೆಯ ತರಗತಿಯ ಆರಂಭದಲ್ಲಿರುವ ಬೆಂಗಳೂರಿನ ಹುಡುಗ ಗೋಕುಲ ಸಹೃದಯನ ಬಗ್ಗೆ. ಭವಿಷ್ಯದ ಬಹುದೊಡ್ಡ ನಟನಾಗಬಲ್ಲ, ಈಗಲೇ ಅತ್ಯುತ್ತಮ ನಟನಾಗಿರುವ ಈ ಬಾಲಕನೊಂದಿಗೆ ಇಡೀ ದಿನ‌ಕಳೆದ ದಿನವೇ ದೊಡ್ಡ ಅನುಭವದ ಭಂಡಾರ. ಎಲ್ಲಿಯೇ ಆದರೂ ಈ ಚಿಟ್ಟೆ ಬಂದರೆ ಮರೆಯದೇ ನೋಡಿ. ನಿಮ್ಮ ಬದುಕಿನ ಕಥೆಯೇ ದುತ್ತೆಂದು ಎದುರುಬಂದು ಕಣ್ಣಂಚಿನಲ್ಲಿ ಎರಡಯ ಹನಿ‌ಜಾರದಿದ್ದರೆ ಕೇಳಿ!!",
+        "en": "Wow! For that one hour, how this boy occupied the whole stage! He did not leave the audience out either; he held them spellbound too!! And as if that were not enough, he did the same to everyone in the story: the butterfly, the lake, father, mother, sister, the maths master, Shamina Teacher!! This Gokula Sahrudaya is perhaps the first boy in India to perform a solo play at such a young age. Childhood hunger leads to such great changes in a person's life; only one who has felt it knows. Hunger, childhood, the father's roughness, the mother's love, the sister's affection: the way an 11-year-old boy laid them all open is thrilling. Yes, I am writing about Gokula Sahrudaya, a boy from Bengaluru who first performed Chitte in the fifth standard and is now at the start of the seventh. Spending a whole day with this boy, who is already an excellent actor and can become a very great actor of the future, was a treasure of experience. Wherever this Chitte comes, do not forget to watch it. If your own life story does not suddenly stand before you and a couple of tears do not fall from the corner of your eyes, ask me!!"
+      }
+    },
+    {
+      "id": "r16",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಗುಂಡಣ್ಣ",
+        "en": "Gundanna"
+      },
+      "date": "2021-10-25",
+      "t": {
+        "kn": "ನಿನ್ನೆ ನಯನ ರಂಗಮಂದಿರದಲ್ಲಿ ಕಾಜಾಣಾ ಸಂಸ್ಥೆ ಪ್ರಸ್ತುತ ಪಡಿಸಿದ ನಾಟಕ ಚಿಟ್ಟೆ ಪ್ರದರ್ಶನವಿತ್ತು. ಈ ಪ್ರಸ್ತುತಿ, ಮಕ್ಕಳ ಮನಸ್ಥಿತಿಯನ್ನು ಅಭಿವ್ಯಕ್ತ ಪಡಿಸುವ ನಾಟಕ. ಗೋಕುಲ ಸಹೃದಯ ಎಂಬ ಶಾಲೆಯ ಬಾಲಕನು ಅಭಿನಯಿಸಿದ ಏಕ ವ್ಯಕ್ತಿ ಪ್ರದರ್ಶನ.....ರಂಗಭೂಮಿಯ ಮನೋಜ್ಞ ಭಾವನೆಗಳನ್ನು , ರಮ್ಯ ಕಾವ್ಯಾತ್ಮಕ ಗುಣಗಳ, ಯಾವುದೇ ವಿಶೇಷ ವಿಷಯದ ಮೇಲೂ ಸಂಪೂರ್ಣ ಅಧ್ಯಯನ ಮಾಡಿ ನಾಟಕ ರಚಿಸಬಲ್ಲ ನಾಟಕಕಾರ ಬೇಲೂರು ರಘುನಂದನ ಅವರ ರಚನೆಯ ನಾಟಕ ಮತ್ತು ಈಗಾಗಲೇ ತಮ್ಮ ಭಾವನಾತ್ಮಕ , ಮನೋಜ್ಞ ಅಭಿನಯದ ಏಕ ವ್ಯಕ್ತಿ ಪ್ರಸ್ತುತಿಗಳ ಮುಖಾಂತರ ಮನೆ ಮಾತಾಗಿರುವ ಆತ್ಮೀಯ ಗೆಳೆಯ ಕೃಷ್ಣಮೂರ್ತಿ ಕವತ್ತಾರ್ ಅವರ ನಿರ್ದೇಶನ ಈ ಪ್ರಯೋಗದ ವಿಶೇಷಗಳಾಗಿತ್ತು...\nನಾಟಕವು ಒಬ್ಬ ಮುಗ್ಧ ಬಾಲಕ ತನ್ನ ಮಾನಸ ಗೆಳೆಯನಾದ “ಕೆರೆ” ಯ ದಡದಲ್ಲಿ ಬಣ್ಣ ಬಣ್ಣದ ಹಾರುವ ಚಿಟ್ಟೆಗಳನ್ನು ಹಿಂಬಾಲಿಸಿಕೊಂಡು ಹಿಡಿಯುವ ಪ್ರಯತ್ನಗಳ ಜೊತೆಗೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ. ಅದರೊಟ್ಟಿಗೆ, ಅವನ ಬಣ್ಣ ಬಣ್ಣದ ಕನಸುಗಳನ್ನು ಬಿಚ್ಚುವ, ಹುಸಿ ಮುನಿಸಿನೊಂದಿಗೆ ತನ್ನ ನಿರಾಶಗಳನ್ನೂ , ಬದುಕಿನ ಬವಣೆಗಳನ್ನೂ ಚಿಟ್ಟೆಗಳಿಗೂ ಮತ್ತು ತನ್ನ ಮಾನಸ ಗೆಳೆಯ ಕೆರೆ ಗೂ ಸ್ವಗತವಾಗಿ ಹೇಳುತ್ತಾ, ತನ್ನ ಕೌಟುಂಬಿಕ ವಾಸ್ತವ ಪರಿಚಯ ಮಾಡಿಕೊಳ್ಳುತ್ತಾನೆ... ಪ್ರೇಕ್ಷಕರಿಗೆ ಮಾಡಿಸುತ್ತಾನೆ...\nಅಂತಿಮವಾಗಿ, ತಾನೇ ಬಣ್ಣ ಕಳೆದುಕೊಂಡ ಚಿಟ್ಟೆಯಾಗಿ, ಕೆರೆಯ ಆಳಕ್ಕಿಂತ ಆಳವಾದ ತನ್ನ ಕಷ್ಟ-ಕಾರ್ಪಣ್ಯಗಳ ಸಂಗತಿಗಳಲ್ಲಿ ಮುಳುಗಿ- ಎದ್ದು ಪ್ರೇಕ್ಷಕರ ಕಣ್ಣಂಚಿನಲ್ಲಿ ನೀರು ತರಿಸುತ್ತಾನೆ. ಕೈಗೆಟುಕುವ ಸ್ಥಿತಿಯಲ್ಲಿ ಚಿಟ್ಟೆ ಇದ್ದರೂ ಸಹ, ಹಿಡಿಯುವ ಆಸಕ್ತಿ ಬಿಟ್ಟು, ಅದನ್ನು ಸ್ವತಂತ್ರವಾಗಿ ಹಾರಿಸಿ, ಖಿನ್ನತೆಯ ಖುಷಿಯ ಮನೋಭೂಮಿಕೆಯ ಹಂತ ತಲುಪಿರುತ್ತಾನೆ....ಮುಗ್ಧತೆಯಿಂದ ಆಚೆ ಬಂದು ತನ್ನ ವಯಸ್ಸಿಗೆ ಮೀರಿದ ಫ್ರೌಢಿಮೆಯನ್ನು ಸಾಧಿಸಿರುತ್ತಾನೆ...\nಏಕವ್ಯಕ್ತಿ ಪ್ರಸ್ತುತಿ ಮುಗಿದಿದ್ದರೂ ಚಪ್ಪಾಳೆ ತಟ್ಟುವ, ಅಭಿನಂದಿಸುವ ಮನೋಸ್ಥಿತಿ ಪ್ರೇಕ್ಷಕನಿಗೆ ಇರುವುದಿಲ್ಲ.... ಅಂತಹ ಭಾವುಕಮಯ ನಾಟಕ ಚಿಟ್ಟೆ...\nನಮಗೆ ನಾಟಕದಲ್ಲಿ ಮೂರು ಪ್ರಮುಖ ಅಂಶ ಎದ್ದು ಕಾಣುತ್ತದೆ..\nಮೊದಲನೆಯದು, ಚಿಟ್ಟೆಗಳನ್ನು ಹಿಡಿಯಲು ಪ್ರಯತ್ನಿಸುತ್ತಿರುವ ಮುಗ್ಧ ಬಾಲಕ....\nಎರಡನೇ ಸಂಗತಿ, ತನ್ನ ವಯಸ್ಸಿಗೆ ಮೀರಿದ ಬವಣೆಗಳನ್ನು ಭಿತ್ತರಿಸುವ ಮುಗ್ದ ಬಾಲಕ;\nಮತ್ತು ಅಂತಿಮವಾಗಿ, ಹಸಿವು ಮತ್ತು ಹಸಿವನ್ನು ನೀಗಿಸಿಕೊಳ್ಳಲು ಮಾಡುವ ಕಳ್ಳತನ;\nಈ ಮೂರೂ ಅಂಶಗಳು ಒಂದಕ್ಕೊಂದು ನೇರ ಸಂಬಂಧ ಇರುವಂತಹವು...\nಎಲ್ಲೋ ಒಂದು ಕಡೆ, ಒಮ್ಮೊಮ್ಮೆ, ತನ್ನ ಹಸಿವನ್ನು ಮತ್ತು ಕೌಟುಂಬಿಕ ಬವಣೆಗಳನ್ನು ಮರೆಯಲು, ಹೃದಯವನ್ನು ಹಗುರಾಗಿಸಿಕೊಳ್ಳಲು ಅವನು ತನ್ನ ಮಾನಸ ಸ್ನೇಹಿತ ಕೆರೆ ಹತ್ತಿರ ಬಂದಿರುವನೇನೋ; ಚಿಟ್ಟೆ ಹಿಡಿಯುವ ನಾಟಕವಾಡುತಿದ್ದಾನೇನೋ ಅನ್ನಿಸುವ ಪರಿ;\nಈ ಬಣ್ಣದ ಚಿತ್ತಾರದ ದೃಷ್ಯಗಳಿಂದ ಏಕಾಏಕಿ ತಾತ್ವಿಕ ಮನೋಭಾವಕ್ಕೆ ಪ್ರೇಕ್ಷಕರನ್ನು ದೂಡುವ, ಬಲಿಷ್ಠ ಪ್ರಶ್ನೆ....ಹಸಿವು ಎಂದರೇನು?\nಮತ್ತು ಮೂರನೆಯದು, ಹಸಿವಿನಲ್ಲಿ ಸತ್ತು ಬೆಂದಿರುವ ಬಾಲಕನಿಗೆ ಮತ್ತಷ್ಟು ಹಸಿವನ್ನು ಉಂಟುಮಾಡುವ ಊಟದ ಘಮಲು ಮತ್ತು ಹಸಿವನ್ನು ನೀಗಿಸಿಕೊಳ್ಳಲು ತಾಯಿ ನೀಡುವ ಕಳ್ಳತನ ಮಾಡುವ ಪ್ರೇರಕ ಸಲಹೆ....\nಇದು ಹೊಟ್ಟೆ ತುಂಬಿದ ನುಷ್ಯರಿಗೆ ಎಷ್ಟೇ ಅತಾರ್ಕಿಕವಾಗಿ ಕಂಡರೂ ಸಹ, ಶತಮಾನಗಳಿಂದ ನಮ್ಮ ಸಾಂಸ್ಕೃತಿಕ ಪರಿಧಿಯಲ್ಲಿ ಇರುವ ಉಪಮೇಯ, ಇದೇ ಬಡತನ ಮತ್ತು ಹಸಿವಿಗಾಗಿ ಇಂಗ್ಲೆಂಡ್ ನಲ್ಲಿ ಬ್ರೆಡ್ ಕದಿಯುವ ಬಾಲಕ.... ಮತ್ತು ಬಂಡವಾಳಶಾಹಿಗಳ ನೈತಿಕತೆ ಗೆ ಬಲಿಯಾಗಿ ಪ್ರಾಣ ಕಳೆದುಕೊಳ್ಳುವ ಬಾಲಕ....\nಈ ಉಪಮೇಯ ಬಾಲಿವುಡ್ ಚಿತ್ರಗಳಲ್ಲೂ ಬಳಕೆಯಾಗಿ, ಜಗತ್ತಿನ ಅತ್ಯಂತ ಬಲಾಢ್ಯ ಬಂಡವಾಳಿಗರ , ಶ್ರೀಮಂತರ ಪಟ್ಟಕ್ಕೆ ಅಮಿತಾಬ್ ಬಚ್ಚನ್ ಅವರನ್ನು ಏರಿಸಿದೆಯಾದರೂ, ಭಾರತದ ಹಸಿವು ಮತ್ತು ಬಡತನದ ರೇಖೆಯನ್ನು ಅಳಿಸಲಾಗಿಲ್ಲ ಎನ್ನುವುದು ವಾಸ್ತವ ದುರಂತ.\nಮಕ್ಕಳಿಗೆ ಕಳ್ಳತನಕ್ಕೆ ಪ್ರಚೋದನೆ ಎನ್ನುವ ಅಂಶ ಆ ಕ್ಷಣದ ವಾಸ್ತವ ಅರಿವಿನ ವಾತಾವರಣದಲ್ಲಿ ಗಟ್ಟಿಯಾಗಿ ನಿಲ್ಲುವುದಿಲ್ಲ....\nಅನುಕಂಪದ, ಭಾವಪೂರ್ಣ ಗಳಿಗೆಯ ದೃಶ್ಯ- ಮಾತುಗಳ ಸಂಯೋಜನೆಯಲ್ಲಿ ಆ ಕ್ಷಣಕ್ಕೆ ಅದು ಸರಿ ಎನ್ನಿಸುತ್ತದೆ; ಮತ್ತು ಆ ಬಾಲಕ ಮಾಡುವ ಕಳ್ಳತನ, ತನ್ನ ತಾಯಿಯೇ ಶತಮಾನಗಳ ಹಿಂದೆ, ಇದೇ ತರಹದ ಮತ್ತೊಂದು ಬವಣೆಯನ್ನು ತಾತ್ಕಾಲಿಕವಾಗಿ ನೀಗಿಸಿಕೊಳ್ಳಲು ಅಡ ಇಟ್ಟ ಬಿಂದಿಗೆಗಳು ಎನ್ನುವ ವಿಸ್ತೃತ ಚೌಕಟ್ಟಿನಲ್ಲೂ ನೋಡುವ ಸಾಧ್ಯತೆಗಳು ಇರುತ್ತದೆ....\nಮನುಷ್ಯ ಅಸಹಾಯಕನಾದಾಗ, ಹೊಟ್ಟೆಯ ಸಿಟ್ಟು ರಟ್ಟೆಗೆ ಬಂದಾಗ, ಎಲ್ಲವೂ ತಾರ್ಕಿಕ ವೇ; ಸಾಧುವೇ ಎನ್ನುವುದನ್ನು ನಾವು ಮರೆಯ ಬಾರದು...\nಈ ಪ್ರಸ್ತತಿಯಲ್ಲಿ ನಿರ್ದೇಶಕರು ಬಣ್ಣಬಣ್ಣದ ಛತ್ರಿಗಳನ್ನು ಚಿಟ್ಟೆಗಳನ್ನಾಗಿ ಗುರುತಿಸುವ ಬದಲು, ತಂತ್ರಜ್ಞಾನದ ಅಳವಡಿಕೆಯಿಂದ ಬಣ್ಣ ಬಣ್ಣದ ಚಿಟ್ಟಯ ರಂಗ ಪರಿಕರಗಳನ್ನೇ ಉಪಯೋಗಿಸಬಹುದು.\nಅದೇ ರೀತಿ ಯಲ್ಲಿ ಕೆರೆಯ ನಿರ್ಮಾಣ ಸಹ ನೈಜವಾಗಿ ಮೂಡಿಸಬಹುದು...\nಇದು ಇಂದಿನ ರಂಗಭೂಮಿಗೆ ಅಸಾಧ್ಯವಾದುದೇನಲ್ಲ...\nಬೆಳಕು, ರಂಗ ಸಂಗೀತ, ರಂಗ ಸಜ್ಜಿಕೆ ಇವುಗಳಲ್ಲಿ ನಮೂದಿಸುವಂತಹದು ಏನೂ ಇಲ್ಲ.... ನಟನ ಅಭಿನಯ ಮತ್ತು ರಂಗಪಠ್ಯ ಇವುಗಳೆಲ್ಲವನ್ನೂ ಹಿಂದಕ್ಕೆ ಸರಿಸುತ್ತದೆ....\nಮಕ್ಕಳ ಮನೋಭೂಮಿಕೆಗೆ ಒಂದು ಉತ್ತಮ ಗುಣಮಟ್ಟದ ನಾಟಕ ಚಿಟ್ಟೆ.... ಮಕ್ಕಳು ಅವಶ್ಯವಾಗಿ ನೋಡಬೇಕಾದ ಏಕವ್ಯಕ್ತಿ ಪ್ರಸ್ತುತಿ ಚಿಟ್ಟೆ....\nಶಾಲಾ-ಕಾಲೇಜುಗಳಲ್ಲಿ ಇದರ ಪ್ರದರ್ಶನ ಅವಶ್ಯ...\nಬೇಲೂರು ರಘುನಂದನ ಅವರಿಗೆ, ಗೋಕುಲ ಸಹೃದಯ ಅವರಿಗೆ ಮತ್ತು ಕವತ್ತಾರರಿಗೆ ಅಭಿನಂದನೆಗಳು.... ನಮನಗಳು....",
+        "en": "Yesterday the play Chitte was staged at Nayana Rangamandira, presented by Kaajaana. It is a play that expresses the state of a child's mind, a solo performance by a schoolboy, Gokula Sahrudaya. It was written by Beluru Raghunandana, a playwright who can write a play after thorough study of any subject, and directed by Krishnamurthy Kavattar, already a household name for his emotional solo productions.\nA naive boy tries to catch colourful butterflies on the bank of the lake, his imaginary friend. Along the way he unwraps his colourful dreams, tells the butterflies and the lake of his disappointments and hardships, and introduces his family's reality to the audience. At the end he himself becomes a butterfly that has lost its colour, sinks into troubles deeper than the lake, and brings tears to the audience's eyes. Then, though the butterfly is within reach, he gives up trying to catch it and lets it fly free, and reaches a maturity beyond his age.\nThree things stand out: the innocent boy chasing butterflies; the innocent boy revealing hardships beyond his age; and hunger, and the theft done to relieve it. These three are directly connected. The strong question the play raises is: what is hunger? The mother's advice to steal may seem illogical to the well fed, yet it is an age-old motif, and when a person is helpless, the anger of the stomach rises to the arms. The reviewer also suggests that the director could use technology to show butterflies and the lake more realistically, but says lighting, stage music and set matter little before the actor's performance and the text.\nChitte is a high quality play for the minds of children, a solo presentation that children must see, and it deserves to be staged in schools and colleges. Congratulations and salutations to Beluru Raghunandana, Gokula Sahrudaya and Kavattar."
+      },
+      "role": {
+        "kn": "ಚಿಕ್ಕಮಗಳೂರು",
+        "en": "Chikkamagaluru"
+      },
+      "abr": true
+    },
+    {
+      "id": "r17",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಅಹಲ್ಯಾ ಬಲ್ಲಾಳ್",
+        "en": "Ahalya Ballal"
+      },
+      "date": "2023-05-31",
+      "t": {
+        "kn": "ಶೀರ್ಷಿಕೆ ಮತ್ತು ಒಂದೆರಡು ಫೋಟೋಗಳನ್ನು ನೋಡಿದೊಡನೆ ಮೊದಲು ಮೂಡಿ ಬಂದದ್ದು ಈ ನಾಟಕ ಕಟ್ಟಿಕೊಡುವ ಅನುಭವ ಹೀಗಿರಬಹುದೇ ಹಾಗಿರಬಹುದೇ ಎಂಬ ಕಲ್ಪನೆಯ ಗರಿಗಳು. ಅದರ ಜೊತೆ ಟ್ಯಾಗೋರರ ಸಾಲು ನೆನಪಾಗಿ, ಅಂತೂ ಮುಂಬಯಿಯ ಮೈಸೂರು ಅಸೋಸಿಯೇಷನ್ನಿನಲ್ಲಿ ನೇಸರು ಜಾಗತಿಕ ಏಕಾಂಕ ನಾಟಕ ರಚನಾ ಸ್ಪರ್ಧೆ- 2022ರ ಬಹುಮಾನ ವಿತರಣೆ ಕಾರ್ಯಕ್ರಮದ ಅಂಗವಾಗಿ ಪ್ರಯೋಗ ನೋಡುವ ವೇಳೆ ಬಂದೇಬಿಟ್ಟಿತು.\nಡಾ. ಬೇಲೂರು ರಘುನಂದನ್ ಬರೆದು, ಕೃಷ್ಣಮೂರ್ತಿ ಕವತ್ತಾರರು ನಿರ್ದೇಶಿಸಿ, ಗೋಕುಲ ಸಹೃದಯ ಎಂಬ ಬಾಲಕ ಒಬ್ಬನೇ 1 ಗಂಟೆ 10 ನಿಮಿಷಗಳ ಕಾಲ ಅಭಿನಯಿಸಿದ ‘ಚಿಟ್ಟೆ’ ನಾಟಕ ಮುಂಬಯಿ ಪ್ರೇಕ್ಷಕರ ನಿರೀಕ್ಷೆಯನ್ನು ಹುಸಿಗೊಳಿಸದೆ ತಣಿಸಿದ್ದು ವಿಶೇಷ. ಮಕ್ಕಳಲ್ವೇ, ಹೇಗೆ ಮಾಡಿದರೂ ಚೆನ್ನ ಎಂಬ ರಿಯಾಯಿತಿಯ ಪ್ರಶ್ನೆಯೇ ಏಳದಂತೆ ಪ್ರಸ್ತುತಿಯು ನೋಡುಗರ ಗಮನವನ್ನು ಸೆಳೆದದ್ದು ಮಾತ್ರವಲ್ಲ, ಅವೆರಡೂ ಬಹುಪಾಲು ಜೊತೆಜೊತೆಯಾಗಿಯೇ ಸಾಗಿದ ಪರಿ ಖುಷಿಕೊಟ್ಟಿತು.\nಬಾಲ್ಯಕ್ಕೂ ಚಿಟ್ಟೆಗಳಿಗೂ ಅದೇನೋ ನಂಟು. ಬದುಕನ್ನು ಎದುರಿಸುತ್ತಾ ಸ್ಪಂದಿಸುತ್ತಾ ಕುತೂಹಲ, ಚೂಟಿತನ, ಮುಗ್ಧತೆ, ಚಪಲ, ಹಾಸ್ಯ, ಕನಸುಗಾರಿಕೆ ಮೊದಲಾದವುಗಳೊಡನೆ, ದೊಡ್ಡವರಿಗೆ ಸಾಮಾನ್ಯ ಎನಿಸಬಹುದಾದ ಆಗುಹೋಗುಗಳ ಸಿಹಿ ಕಹಿಯನ್ನು ಸಹಜವಾಗಿ ಸ್ವೀಕರಿಸುತ್ತಾ ರಂಜಿಸುವ ‘ಚಿಟ್ಟೆ’ ಪರಿವರ್ತನೆಗೆ ರೂಪಕವೂ ಹೌದು. ದೊಡ್ಡವರು, ಪ್ರೌಢರು ಆಗುವುದೆಂದರೆ ಬದುಕಿನ ಸವಾಲುಗಳಿಗೆ ಒಡ್ಡಿಕೊಳ್ಳುತ್ತಾ ದಪ್ಪ ಚರ್ಮ ಬೆಳೆಸಿಕೊಂಡೋ, ರಾಜಗಾಂಭೀರ್ಯ ಅಥವಾ ಸಲ್ಲದ ತೂಕವನ್ನು ಆವಾಹಿಸಿಕೊಂಡೋ ‘ಚಿಟ್ಟೆತನವನ್ನು’ ಕಳೆದುಕೊಂಡುಬಿಡುವುದು ಎನ್ನುವುದಾದರೆ ಅದು ಯಾಕೆ ಬೇಕು!\nಒಂದು ನಾಟಕದ ಪ್ರಯೋಗಗಳ ಸಂಖ್ಯೆ ಹೆಚ್ಚಾದಂತೆ ರಂಗರೂಪ ವಿಕಸನಗೊಳ್ಳುತ್ತಲೇ ಹೋಗುವ ಪ್ರಯೋಜನ ಸಿಗುತ್ತದೆ. ಅದೇ ವೇಳೆಯಲ್ಲಿ, ಹಲವಾರು ಪ್ರಯೋಗಗಳ ನಂತರ ತಾಜಾತನವನ್ನು ಉಳಿಸಿಕೊಳ್ಳುವುದೂ ಸವಾಲೆನಿಸಬಹುದು. ಈ 84 ನೆಯ ಪ್ರಯೋಗದಲ್ಲಿ ನಟ ಗೋಕುಲ ಸಹೃದಯನ ಅಭಿನಯದಲ್ಲಿ ಯಾಂತ್ರಿಕತೆಯಂತೂ ಕಾಣಲಿಲ್ಲ. ಹಿತಮಿತವೆನಿಸುವ ರಂಗಪರಿಕರಗಳು, ಚಲನವಲನಗಳು, ಬೆಳಕನ್ನೂ ಸ್ಥಳಾವಕಾಶವನ್ನೂ ಲೆವೆಲ್ ಗಳನ್ನೂ ಬಳಸಿಕೊಂಡ ಪರಿ ಬಾಲಕನೊಬ್ಬನೇ ಪ್ರಸ್ತುತಪಡಿಸುವ ನಾಟಕಕ್ಕೆ ಸೂಕ್ತವೆನಿಸಿತು. ಎಳೆಯರ ಜಗತ್ತಿನ ಹಾಸ್ಯ, ಜನಪ್ರಿಯ ಹಾಡು- ಕುಣಿತದ ಕಸುವು, ಶಾಲೆಯ ಅನುಭವ ಇತ್ಯಾದಿ ಆ ಲೋಕದ ಚುರುಕುತನಕ್ಕೆ ಪೂರಕವಾಗಿದ್ದವು.\nಮಕ್ಕಳ ನಾಟಕವೆಂದರೆ ಮುಖಕ್ಕೆ ರಾಚಿದಂತಿರುವ ಅನುಗ್ರಹರೂಪದ ‘ಸಂದೇಶ’ ಅಥವಾ ‘ನೀತಿ ಪಾಠ’ ಇಲ್ಲದೇ ಇದ್ದದ್ದು ದೊಡ್ಡ ಸಮಾಧಾನ. ಬಡತನ ಮತ್ತು ಹಸಿವೆಯ ಆಯಾಮಗಳನ್ನು ಪುಟ್ಟ ಹುಡುಗನ ದೃಷ್ಟಿಕೋನದಲ್ಲಿ ಕಾಣಿಸುವ ಮೂಲಕ ಸ್ಕ್ರಿಪ್ಟ್- ಪಾತ್ರ ವಹಿಸುವ ನಟನಿಗೂ ನೋಡುವ ಎಳೆಯರಿಗೂ - ಪ್ರಪಂಚದಲ್ಲಿ ಹೀಗೂ ವಾಸ್ತವ ಇದೆ, ಎಂದು ತೋರಿಸುತ್ತದೆ. ನೋಡುಗ ಪುಟಾಣಿಗಳು ಉಳ್ಳವರೇ ಆಗಿದ್ದರೂ ಇಂತದ್ದೊಂದು ಕೊರತೆಯ ಲೋಕ ನಮ್ಮ ಸುತ್ತಮುತ್ತಲೇ ಇದೆ, ಅದಕ್ಕೆ ನಾನು, ನಾವು ಏನು ಮಾಡಬಹುದು ಎಂದು ಯೋಚಿಸುವಂತೆ, ಕನಿಷ್ಠ ಸಹೃದಯತೆಯಿಂದ ಜೀವಿಸಬಹುದಲ್ವೆ ಎಂದು ಮಿಡಿಯುವಂತೆ ಮಾಡುತ್ತದೆ.\nಅಲ್ಲಿಂದ ಇಲ್ಲಿ ಇಲ್ಲಿಂದ ಅಲ್ಲಿ ಹಾರುತ್ತಾ ಅಲ್ಲಲ್ಲಿ ತನ್ನ ಗರಿಗಳ ಬಣ್ಣವನ್ನು ಉದುರಿಸಿ ಮುದ ನೀಡುವ ಹಗುರ ಪಾತರಗಿತ್ತಿಯಂತೆ ಗೋಕುಲ ಸಹೃದಯ ಮುಂಬಯಿ ಕನ್ನಡಿಗ ಪ್ರೇಕ್ಷಕರನ್ನು ಸೆರೆಹಿಡಿದ ಪರಿ ಭಾನುವಾರ ಸಂಜೆಯನ್ನು ಚಂದಗೊಳಿಸಿತ್ತು. “ಚಿಟ್ಟೆ ಎಣಿಸುವುದು ಕ್ಷಣಗಳನ್ನು, ತಿಂಗಳುಗಳನ್ನಲ್ಲ ಮತ್ತು ಅದರ ಬಳಿ ಸಾಕಷ್ಟು ಸಮಯ ಇರುತ್ತದೆ”. ಹೀಗೆಂದವರು ರವೀಂದ್ರನಾಥ ಟ್ಯಾಗೋರರು. ಇಂತಹ ಕ್ಷಣಗಳನ್ನು ಒದಗಿಸಿಕೊಟ್ಟ ನಾಟಕ ಇನ್ನಷ್ಟು ಮಕ್ಕಳನ್ನು ತಲುಪಲಿ, ಅವರು ಬೆಳೆಯುತ್ತಾ ಹೋದಂತೆ ಮುಗ್ಧತೆ ಮತ್ತು ಸಂವೇದನೆಯ ರೆಕ್ಕೆಗಳು ಜೀವನವನ್ನು ಹಗುರಾಗಿಸಲಿ ಎಂಬ ಹಾರೈಕೆ.",
+        "en": "Seeing the title and a couple of photos, my imagination took flight about what this play would be like. Tagore's line came to mind, and finally the moment arrived, at the Mysore Association in Mumbai, where the play was staged as part of the prize distribution for the Nesaru Global One-Act Play Writing Competition 2022. Chitte, written by Dr. Beluru Raghunandan, directed by Krishnamurthy Kavattar and performed alone for 1 hour 10 minutes by the boy Gokula Sahrudaya, did not disappoint the Mumbai audience.\nThere was never any question of \"he is a child, so anything is fine\"; the presentation held attention on its own merit. Childhood and butterflies share a bond, and Chitte is also a metaphor for transformation. If growing up means growing a thick skin and losing one's \"butterfly nature\", why would anyone want that!\nIn this 84th performance I saw nothing mechanical in Gokula Sahrudaya's acting. The props, the movements, and the use of light, space and levels were just right for a play presented by a single boy. It was a big relief that there was no pushy \"message\" or \"moral lesson\" of the kind children's plays so often have. By showing poverty and hunger through a small boy's eyes, it makes even well-off children think: this world of lack is all around us, so what can I, what can we, do about it?\n\"The butterfly counts not months but moments, and has time enough,\" said Rabindranath Tagore. May the play reach more children, and as they grow, may the wings of innocence and sensitivity keep their lives light."
+      },
+      "role": {
+        "kn": "ಅವಧಿ ಪತ್ರಿಕೆಯಲ್ಲಿ",
+        "en": "Written for Avadhi"
+      },
+      "src": "https://avadhimag.in/%e0%b2%9a%e0%b2%bf%e0%b2%9f%e0%b3%8d%e0%b2%9f%e0%b3%86-%e0%b2%8e%e0%b2%82%e0%b2%ac-%e0%b2%95%e0%b2%be%e0%b2%b5%e0%b3%8d%e0%b2%af/",
+      "q": {
+        "kn": "ಮಕ್ಕಳ ನಾಟಕವೆಂದರೆ ಮುಖಕ್ಕೆ ರಾಚಿದಂತಿರುವ ಅನುಗ್ರಹರೂಪದ ‘ಸಂದೇಶ’ ಅಥವಾ ‘ನೀತಿ ಪಾಠ’ ಇಲ್ಲದೇ ಇದ್ದದ್ದು ದೊಡ್ಡ ಸಮಾಧಾನ.",
+        "en": "It was a big relief that there was no pushy \"message\" or \"moral lesson\" of the kind children's plays so often have."
+      },
+      "abr": true
+    },
+    {
+      "id": "r18",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಡಾ. ಗಣಪತಿ ಶಂಕರಲಿಂಗ",
+        "en": "Dr. Ganapathi Shankaralinga"
+      },
+      "date": "2023-05-25",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ ಎಂಬ ನಾಟಕವು ಭಾರತೀಯ ರಂಗಭೂಮಿಯಲ್ಲಿ ತುಂಬಾ ವಿಶಿಷ್ಟವಾದ ನಾಟಕ ಪ್ರಯೋಗವಾಗಿದೆ. ಗೋಕುಲ ಸಹೃದಯ ಎಂಬ ಬಾಲಕ ಬಾಲ್ಯದಿಂದಲೂ ರಂಗಭೂಮಿಯ ಕಲಾವಿದನಾಗಿದ್ದು ಹಲವು ಪಾತ್ರಗಳಲ್ಲಿ ಅಭಿನಯಿಸಿ ತನ್ನ ಹತ್ತನೇ ವಯಸ್ಸಿನಲ್ಲಿ ಒಂದು ಗಂಟೆ 10 ನಿಮಿಷಗಳ ಕಾಲ ಒಬ್ಬನೇ ಅಭಿನಯಿಸುವ ಏಕ ವ್ಯಕ್ತಿ ಪ್ರಯೋಗವನ್ನು ಇಡೀ ಭಾರತಾದ್ಯಂತ 84 ಪ್ರಯೋಗಗಳನ್ನು ಮಾಡಿದ್ದಾನೆ. ಭಾರತೀಯ ರಂಗಭೂಮಿಯ ಇತಿಹಾಸದಲ್ಲಿ ಇಷ್ಟು ಪುಟ್ಟ ಬಾಲಕ ಅತ್ಯಂತ ಸಮರ್ಥ ಅಭಿನಯದಿಂದ ಏಕವ್ಯಕ್ತಿ ರಂಗ ಪ್ರಯೋಗವನ್ನು ಮಾಡಿರುವುದು ಇದೇ ಮೊದಲು. ಈ ಬಾಲಕನ ಅದ್ಭುತ ಪ್ರತಿಭೆಗೆ ಕನ್ನಡ ನಾಡಿನ ಹಿರಿಕಿರಿಯ ರಂಗಕರ್ಮಿಗಳು ಪ್ರೇಕ್ಷಕರ ರಂಗ ಬಂಧುಗಳು ಮೆಚ್ಚುಗೆಯ ಸುರಿಮಳೆಯನ್ನೇಗರದಿದ್ದಾರೆ. ಕರ್ನಾಟಕದ ಎಲ್ಲ ಭಾಗಗಳಲ್ಲೂ ಚಿಟ್ಟೆ ನಾಟಕ ಪ್ರಯೋಗ ಗೊಂಡಿದೆ ಸಾವಿರಾರು ಜನ ಪ್ರೇಕ್ಷಕರು ಈ ನಾಟಕವನ್ನು ಕಣ್ತಂಬಿಕೊಂಡಿದ್ದಾರೆ. ನಾಡಿನ ಪ್ರಮುಖ ಪತ್ರಿಕೆಗಳಲ್ಲಿ ಹಲವಾರು ಲೇಖನಗಳು ಈ ನಾಟಕವನ್ನು ಕುರಿತು ಬಂದಿದೆ.ರಂಗ ನಿರ್ದೇಶಕರಾದ ಕೃಷ್ಣಮೂರ್ತಿ ಕವತ್ತಾರ ಅವರು ಮಾಡಿದ್ದು ನಾಟಕ ರಚನೆಯನ್ನು ಖ್ಯಾತ ಲೇಖಕ ಮತ್ತು ರಂಗಕರ್ಮಿ ಡಾ. ಬೇಲೂರು ರಘುನಂದನ್ ಅವರು ಮಾಡಿದ್ದಾರೆ.",
+        "en": "Chitte is a very distinctive play in Indian theatre. The boy Gokula Sahrudaya has been a stage artist since childhood and has acted in several roles. At the age of ten he performs a solo play of one hour and ten minutes, and he has done 84 performances across India. It is the first time in the history of Indian theatre that such a small boy has performed a solo play so ably. Senior and junior theatre people of Karnataka, and audiences and fellow theatre lovers, have showered praise on his talent. Chitte has been staged in all parts of Karnataka, thousands of people have watched it, and many articles about it have appeared in the major newspapers. The play is directed by Krishnamurthy Kavattar and written by the famous writer and theatre person Dr. Beluru Raghunandan."
+      },
+      "role": {
+        "kn": "ಮೈಸೂರು ಅಸೋಸಿಯೇಷನ್, ಮುಂಬೈ",
+        "en": "Mysore Association, Mumbai"
+      }
+    },
+    {
+      "id": "r19",
+      "play": "Chitte",
+      "who": {
+        "kn": "ದಾಕ್ಷಾಯಿಣಿ ದಯಾ ಗಂಗನಘಟ್ಟ",
+        "en": "Dakshayini Daya Ganganaghatta"
+      },
+      "date": "",
+      "t": {
+        "kn": "ನೋವನ್ನು ಮುಗ್ಧತೆಯ ಮೂಲಕ ಹೇಳುವ ಆಶಯ ಇಂದು ನೆನ್ನೆಯದಲ್ಲ, ಮಕ್ಕಳ ನಾಟಕ ಬಹುಮುಖ್ಯವಾಗಿ ನಿಜ ಜೀವನದ ವಿವರ, ನಾಟಕೀಯತೆ ಹಾಗೂ ಪ್ರಸ್ತುತತೆಯನ್ನು ಬೇಡುತ್ತದೆ. ಇಲ್ಲಿ ದೊಡ್ಡ ದೊಡ್ಡ ಹೇಳಿಕೆ,ವೈಚಾರಿಕತೆಯನ್ನು ತುಂಬಲಾಗುವುದಿಲ್ಲ, ಇಂಥ ಅಗ್ನಿಪರೀಕ್ಷೆಯಲ್ಲಿ ದಗ್ಧವಾಗಿ ಹೊಳೆದು ನಿಲ್ಲುವ ನಾಟಕ ಯುವ ನಾಟಕಕಾರ 'ಬೇಲೂರು ರಘುನಂದನ' ಅವರ ‘ಚಿಟ್ಟೆ’. ಸ್ವತಃ ಇವರ ಮಗ 'ಗೋಕುಲ ಸಹೃದಯ' ತನ್ನ ಮನೋಜ್ಞ ಅಭಿನಯದಿಂದ ಎಲ್ಲರನ್ನೂ ಸೋಜಿಗಕ್ಕೆ ತಳ್ಳುವ ಏಕೈಕ ಪಾತ್ರದಾರ ಇಲ್ಲಿ.\nಕೆರೆಯನ್ನು ಸಂಕೇತವಾಗಿ ಬಳಸಿಕೊಂಡು, ಚಿಕ್ಕ ಹುಡುಗನೊಬ್ಬ ನಮ್ಮೊಂದಿಗೆ ಮಾತಿಗಿಳಿವ ದೃಶ್ಯಗಳು ಹಸಿವಿನ ಸಂಕಟವನ್ನು,ಶಾಲಾ ವ್ಯವಸ್ಥೆಯ ದೊರಗುಗಳನ್ನು, ಕೌಟುಂಬಿಕ ಸಂಘರ್ಷಗಳನ್ನೂ ತಂತಾನೇ ತೆರೆದಿಡುತ್ತಾ ಜೀವಪರ ನಿಲುವಿಗೆ ಸಾಕ್ಷಿಯಾಗುತ್ತವೆ.ನಾಟಕದ ಮೊದಲ ದೃಶ್ಯದಲ್ಲೇ ಮಗುವೊಂದರ ಮನಸ್ಸಿನಲ್ಲಿ ಸಮಾಜದ ನಡೆಗಳ ಬಗೆಗೆ ಹುಟ್ಟುವ ಪ್ರಶ್ನೆಗಳ ತಾಕಲಾಟದ ಚಿತ್ರಣ ತೆರೆದುಕೊಳ್ಳುತ್ತದೆ. ಏಕಪಾತ್ರಾಭಿನಯದ ಈ ಹೊಸನೆಲೆಯ ಪ್ರಯೋಗವು ಕನ್ನಡದ ನಾಟಕಗಳು ನೋಡುಗ ರಂಜನೆಯನ್ನೇ ತಮ್ಮ ಯಶಸ್ಸಿನ ಮಾನದಂಡವೆಂದು ತಿಳಿದಿರುವ ಕಾಲದಲ್ಲಿ ಬಹಳ ಭಿನ್ನ ನೆಲೆಯಲ್ಲಿ‌ನಿಲ್ಲುತ್ತದೆ.\nನಾಟಕದಲ್ಲಿ ನೀರು ಜೀವಂತಿಕೆಯ, ಚಲನಶೀಲತೆಯ ರೂಪಕ,ಅದರೊಂದಿಗೆ ಮುಗ್ಧ ಹುಡುಗನ ಸಂವಾದ ರಂಜನೆ ಹಾಗೂ ತಿಳಿವು ಎರಡನ್ನೂ ಕೊಡುವ ಒಂದು ಅಣಕ ಕೂಡ. ವೇದಿಕೆಯ ವಿನ್ಯಾಸ, ಬೆಳಕಿನ ಸಂಯೋಜನೆ, ವಸ್ತ್ರ ವಿನ್ಯಾಸ, ಹಿನ್ನೆಲೆ ಗಾಯನ ಹೀಗೆ ಎಲ್ಲ ವಿಭಾಗಗಳಲ್ಲಿಯೂ ವೃತ್ತಿಪರತೆ ಎದ್ದುಕಾಣುತ್ತದೆ,ಇಂತಹುದೇ ಎಂಬ ಆದರ್ಶ ಸಮಾಜದ ಕಲ್ಪನೆಯನ್ನಾಗಲಿ, ಕೌಟುಂಬಿಕ ಸಿದ್ಧಾಂತದ ನೆಲೆಯನ್ನಾಗಲಿ ಬೇಲೂರರು ಈ ನಾಟಕದಲ್ಲಿ ಮಂಡಿಸುವುದಿಲ್ಲವಾದರೂ, ವ್ಯವಸ್ಥೆಯ ದೋಶಗಳನ್ನು, ಶೈಕ್ಷಣಿಕ ವ್ಯವಸ್ಥೆಯ ನಿಜವಾದ ಬಣ್ಣವನ್ನು ಅತ್ಯಂತ ಸಮರ್ಥವಾಗಿ ಬಯಲಿಗೆಳೆದಿದ್ದಾರೆ.  ಬೇಲೂರರು ಬಾಲ್ಯದಲ್ಲಿ ತಮ್ಮನ್ನು ತಬ್ಬದ ಕಾರಣವಿಶೇಷವನ್ನು ಅರಸಿ ತುಂಬಿಕೊಳ್ಳಲಿಕ್ಕೆ ಮತ್ತು ಇಂದಿನ ಮಕ್ಕಳ ಮಟ್ಟಿಗೆ ಅಪರಿಪೂರ್ಣವೆನಿಸಿದ್ದನ್ನು ಪೂರ್ಣವಾಗಿಸಲೇ ಇಂತಹ ಸೂಕ್ಷ್ಮ ವಸ್ತುವನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡು ಪ್ರಸ್ತುತಪಡಿಸಿದ್ದರೆ ಅದು ಅವರ ಹೆಗ್ಗಳಿಕೆಯೇ ಸರಿ.\nಇವತ್ತಿನ ಕಾಲಘಟ್ಟದಲ್ಲಿ ವ್ಯವಸ್ಥೆಯೆದುರು ಜನರನ್ನು ಕ್ರಾಂತಿಗೆಬ್ಬಿಸುವುದು ಕನಸಿನ ಮಾತಾದುದರಿಂದ ವ್ಯವಸ್ಥೆಯನ್ನು ಬಳಸಿಕೊಂಡೇ ಬಡ ಜನತೆಯ ಸಂಕಷ್ಟವನ್ನು ಸಮಾಜಕ್ಕೆ ತೆರೆದಿಡುವ ತಣ್ಣನೆಯ ಕ್ರಾಂತಿ ತುಂಬಿದ ಈ ನಾಟಕ ಗಾತ್ರದಲ್ಲಿ ಸದೃಢವಾಗಿಯೂ, ಸೂತ್ರದಲ್ಲಿ ‘ಯುವ ಪ್ರಜ್ಞೆ’ಯನ್ನೂ ,ಮಕ್ಕಳ ಅಸಹಾಯಕತೆ, ಅನಾಥತೆ ಹಾಗೂ ಪ್ರತಿಭಟನೆಯನ್ನೂ ಏಕಕಾಲದಲ್ಲಿ ಹೊಂದಿರುವುದು ವಿಶೇಷ, ಇಲ್ಲಿನ ಚಿಕ್ಕ ಹುಡುಗನ ಮನದಲ್ಲಿ ಉಂಟಾಗುವ ತಲ್ಲಣಗಳು ಇಡೀ ಸಮಾಜದ ತಲ್ಲಣಗಳೇ ಆಗಿವೆ. ನೋವು ಮತ್ತು ಲವ್ ಬೇಲೂರರಿಗೆ ಇಷ್ಟವಾದ ‘ವಸ್ತು’, ಅದು ಇಲ್ಲಿ ಸಮರ್ಥ ವಾಗಿ ಅಭಿವ್ಯಕ್ತವಾಗಿದೆ\nಓರ್ವ ಸಣ್ಣ ಹುಡುಗನ ಜೀವನದ ಸಾದಾ-ಸೀದಾ ಅನುಭವಗಳೂ ಭಿನ್ನವೂ, ವಿಶಿಷ್ಟವೂ, ವ್ಯಕ್ತಿನಿಷ್ಟವೂ ಆಗಬಲ್ಲವು; ಧ್ವನಿಪೂರ್ಣತೆಯನ್ನು ಪಡೆಯಬಲ್ಲವು ಎಂಬುದನ್ನು ಈ ನಾಟಕದಲ್ಲಿ 'ಗೋಕುಲ್ ಸಹೃದಯ' ನ ಮನೋಜ್ಞ ನಟನೆ ಮತ್ತು ಅಭಿವ್ಯಕ್ತಿಯ ಮೂಲಕ ಗ್ರಹಿಸಬಹುದು. ಈತನ ಸಹಜ ಸಂಭಾಷಣೆ,ಪ್ರಬುಧ್ಧ ನಟನೆಯ ಬಗ್ಗೆ ದೂಸ್ರಾ ಮಾತಿಲ್ಲ, ಈತನ ಏಕ್ ದಮ್ ಪರ್ಫೆಕ್ಟ್ ನಟನೆಯಿಂದಾಗಿ ನಾಟಕ ಸರಾಗ ಅನುಭವಕ್ಕೆ ಆಯಾಚಿತವಾಗಿ ದಕ್ಕುತ್ತದೆ. ಪ್ರತೀ ದೃಶ್ಯವನ್ನೂ ಆತ ತನ್ನದೇ ನೋವೆಂಬಂತೆ ಮನದೊಳಕ್ಕೆ ತುಂಬುತ್ತಾ ಹೋಗುತ್ತಾನೆ, ಗೋಕುಲ ರಂಗದಲ್ಲಿ ಮಾಡುವ ದೃಶ್ಯದಿಂದ ದೃಶ್ಯಕ್ಕೆ ಅಭಿನಯದಲ್ಲಿನ ಹಾವಭಾವಗಳ ಬದಲಾವಣೆ, ಶಾರೀರಿಕ ತುಡಿತ ಇತ್ಯಾದಿ ಹೊಸ ತರದ ಧ್ವನಿಶಕ್ತಿಯಿಂದಾಗಿಯೇ ಈ ನಾಟಕ ಇಷ್ಟು ಅರ್ಥಪೂರ್ಣವೆನಿಸುತ್ತದೆ. ವ್ಯಂಗ್ಯ, ವಿಡಂಬನೆ, ಹಾಸ್ಯ, ಕ್ರೌರ್ಯ, ಹಿಂಸೆ ಈ ಎಲ್ಲವನ್ನೂ ಒಂದೇ ಪಾತ್ರದ ಮೂಲಕ ಹೊಮ್ಮಿಸುವುದು ಅಷ್ಟು ಸುಲಭದ ಮಾತಲ್ಲ,ಆ ಕೌಶಲ್ಯ ಕೇವಲ 10 ವರ್ಷದ ಗೋಕುಲನಿಗೆ ಒಲಿದಿರುವುದು ಕುತೂಹಲಕರವಾಗಿದೆ. ವೇದಿಕೆಯ ತುಂಬಾ ಚಿಟ್ಟೆಯ ತರಹವೇ ಹಾರಾಡುವ ಆತನ ‘ಓಡುವಿಕೆ’ ಯೇ ಮತ್ತೊಂದು ರೂಪಕವಾಗಿದೆ. ಅಬ್ಬರಕ್ಕೆ ತಕ್ಕಂತೆ, ದುಃಖಕ್ಕೆ ಬೇಕಾದಂತೆ,ಖುಷಿಗೆ ಬೇಕಾದಂತೆ ಆತನ ಚಲನೆ, ನೃತ್ಯ ನೋಡುಗರಲ್ಲಿ ರೋಮಾಂಚನವನ್ನು ಮೂಡಿಸಿದ್ದಂತೂ ಸುಳ್ಳಲ್ಲ.ಖರಾರುವಕ್ಕಾದ ಮೂವ್‌ಮೆಂಟ್ ಹಾಗೂ ಬ್ಲಾಕಿಂಗ್ ಮಾಡಿರುವ ನಿರ್ದೇಶಕರ ವೃತ್ತಿಪರತೆಗೆ ತನ್ನನ್ನು ತಾನು ಪಕ್ಕಾಗಿಸಿಕೊಳ್ಳುವ ಈತನ ನಟನೆ ಅವನ ಡೆಡಿಕೇಶನ್ ಅನ್ನು ಎತ್ತಿ ತೋರಿಸುತ್ತದೆ. ಗೋಕುಕನಿಗೆ ತರಬೇತಿಯನ್ನು ಕೊಟ್ಟು, ನಾಟಕವನ್ನು ನಿರ್ದೇಶಿಸಿ, ರಂಗವಿನ್ಯಾಸ ಮಾಡಿ,ರಂಗಪರಿಕರಗಳನ್ನು ಸಿದ್ದಪಡಿಸಿ, ಕಾಸ್ಟೂಮ್ ವಿನ್ಯಾಸ ಮಾಡಿ, ಇಡೀ ನಾಟಕವನ್ನು ಅದ್ಬುತವಾಗಿ ಕಟ್ಟಿಕೊಟ್ಟಿರುವ ಕೃಷ್ಣಮೂರ್ತಿ ಕವತ್ತಾರ್ ಮತ್ತು ಕಾಜಾಣ ಬಳಗದವರೂ ಈ ಯಶಸ್ಸಿನ ಪಾಲುದಾರರು.\nಇಲ್ಲೊಂದು ಮಾತು ಹೇಳ್ಬಿಡ್ತಿನಿ, ಗೋಕುಲ ರಂಗದ ಮೇಲೆ ನಟಿಸಿದ ಅಂತ ನನಗೆ ಅನಿಸಲೇ ಇಲ್ಲ, ಉಪ್ಪು  ಆಹಾರದಲ್ಲಿ ಬೆರೆತಷ್ಟೇ ಸಹಜವಾಗಿ ತನ್ನ ಪಾತ್ರದಲ್ಲಿ ಮಿಳಿತವಾಗಿ ಹೋಗಿದ್ದೇ ಒಂದು ಅಚ್ಚರಿ,ಅದರ ಸೊಬಗು ಎಷ್ಟೆಂದರೆ ಹಸಿವಿನ ತೀವ್ರತೆಯನ್ನು ಅಭಿವ್ಯಕ್ತಿಸುವಾಗ ಅಕ್ಷರಶಃ ಅವನ ಹೊಟ್ಟೆಯ ಪದರಗಳು ಗಡಗಡನೆ ನಡುಗುತ್ತಿದ್ದವು, ಚಿಟ್ಟೆಯ ರೆಕ್ಕೆ ಅರಳುವುದನ್ನು ತೋರುವಾಗ ಆ ರೆಕ್ಕೆಗಳ ಲಯದಲ್ಲೇ ಅವನ ಕಣ್ಣುಗಳು ಅರಳುತ್ತಿದ್ದವು, ಬಿರಿಯಾನಿಯ ವಾಸನೆ ಸೇವಿಸುವಾಗ ಅವನ ಕಣ್ಣುಗಳು ಖುಷಿ - ದುಃಖ ಎರಡನ್ನೂ ಅಟ್ ಎ ಟೈಮ್ ಹೊರಗೆ ಚೆಲ್ಲಿದವು, ಇದು ನಿಜಕ್ಕೂ ನನ್ನೊಳಗಿನ ನಾಟಕದ ಅಭಿಮಾನಿಗೆ ತೃಪ್ತಿ ತಂದುಕೊಟ್ಟ ಸಂಗತಿಗಳು. ಈ ಕಂದನ ನಟನೆ ನೋಡಿದ ಮೇಲೆ ಬೇಲೂರರೂ ಅವರ ಮಗನ ನಟನೆಯ ಮುಂದೆ ನನಗೆ ಸ್ವಲ್ಪ ಕಮ್ಮಿಯೇ ಅನಿಸಿದ್ದಕ್ಕೆ ಅವರ ಕ್ಷಮೆಯಿರಲಿ, ಅವರನ್ನು ನಾಟಕ ಪ್ರಕಾರದ ಬಹಳಷ್ಟು ವೈವಿದ್ಯಮಯ ಕೆಲಸಗಳನ್ನು ಮಾಡುವಂತಹ ರಂಗಕರ್ಮಿಯಾಗಿ ನೋಡಿಯೂ,ಒಪ್ಪಿಯೂ ನನಗೆ ಅವರ ಮಗನ ಮೇಲೆಯೇ ಹೆಚ್ಚಿನ ಒಲವಾದದ್ದು ಸುಳ್ಳಲ್ಲ.\n'ಹಸಿವು ಯಾಕಾಗುತ್ತೆ?'\n'ಅಪ್ಪ ಯಾಕಂಗೆ?'\n'ಕೆರೆಗೆ ಯಾವ ಬಣ್ಣ?'\n'ಟಿಫನ್ ಬಾಕ್ಸ್ ಒಂದಲ್ಲಾ ಒಂದು ದಿನ ತುಂಬುತ್ತದೆ'\nಇತ್ಯಾದಿ ಹಲವು ಮಾತುಗಳು ನಾಟಕವನ್ನ ನೋಡಿ ಹಲವು ದಿನಗಳಾದರೂ ನನ್ನನ್ನು ಕಾಡುತ್ತಲೇ ಇವೆ.\nಇಷ್ಟೆಲ್ಲಾ ಹೇಳಿ ಈ ನಾಟಕದಲ್ಲಿ ಸಂಗೀತ ಮತ್ತು ಬೆಳಕು ಒಂದು  ಭ್ರಮಾಲೋಕವನ್ನೇ ಸೃಷ್ಟಿಸಿದ್ದನ್ನು ಹೇಳದಿದ್ದರೆ ತಪ್ಪಾಗುತ್ತೆ, ಎಷ್ಟು ಬರೆದರೂ ಇನ್ಬಷ್ಟು,ಇನ್ನೂ ಬಹಳಷ್ಟು ಹೇಳಲು ಸಾಧ್ಯವಾಗದ, ಬಲು ಸೊಗಸಾದ ಅನುಭವವು ನನ್ನೊಳಗೇ ಉಳಿದು ಬಿಟ್ಟಿದೆ,ಹಾಗಾಗಿ ನಾನು ನಿಮಗೆ ಹೇಳುವುದಿಷ್ಟೇ ....\nನೋಡಿಯೇ ಆನಂದಿಸಬಹುದಾದ,ಲಾಕ್‌ಡೌನ್ ಕಾಲದಲ್ಲಿನ ಬಹುಮುಖ್ಯ ನಾಟಕ ಈ \"ಚಿಟ್ಟೆ\", ಈ ವಿಶಿಷ್ಟ ಅನುಭವದಿಂದ ಸುತರಾಂ ವಂಚಿತರಾಗದಿರಿ.",
+        "en": "The wish to tell pain through innocence is not new. A children's play needs real life detail, drama and relevance, and cannot be loaded with big statements or ideology. Beluru Raghunandana's Chitte shines through exactly this test, with his own son Gokula Sahrudaya as the single actor who amazes everyone.\nUsing the lake as a symbol, scenes in which a small boy talks to us reveal the agony of hunger, the hollowness of the school system and family conflict, and show a life-affirming stand. This new kind of solo play stands apart at a time when Kannada plays treat entertainment as the measure of success. Water is a metaphor of life and movement, and the innocent boy's dialogue with it is both fun and an enlightening mockery. Professionalism shows in every department: stage design, lighting, costume and background singing. Beluru does not present an ideal society, yet he exposes the flaws of the system and the real colour of the education system, a cool revolution that lays the hardships of poor people before society. The turmoil in the little boy's mind is the turmoil of the whole of society.\nGokula's natural dialogue and mature acting leave nothing more to be said. Because of his flawless acting, the play comes to the audience without effort. He fills every scene as if it were his own pain, and the changes of expression and the physical urgency from scene to scene give the play its meaning. Bringing out satire, humour, cruelty and violence through a single character is not easy, and it is wonderful that this skill has come to a mere 10-year-old. His running across the stage like a butterfly is itself another metaphor. His dedication shows in how he submits himself to the director's precise movement and blocking. Krishnamurthy Kavattar, who trained Gokula, directed the play, designed the set, prepared the props and the costumes, and the Kaajaana team share in this success.\n\"I did not feel that Gokula was acting on stage. He blended into his role as naturally as salt blends into food. When he expressed the intensity of hunger, the folds of his belly literally trembled. When he showed a butterfly's wings opening, his eyes opened in the rhythm of those wings. When he smelled the biryani, his eyes spilled joy and sorrow at the same time.\"\nLines like \"Why does hunger happen?\", \"Why is father like that?\", \"What colour is the lake?\" and \"The tiffin box will be full one day\" kept haunting me for many days after watching the play. I must also say that the music and light created a world of illusion. However much I write, there is more I cannot say; a beautiful experience remains within me. So I will only say this: \"Chitte\" is an important play of the lockdown time that must be enjoyed by watching it. Do not miss this unique experience."
+      },
+      "h": {
+        "kn": "‘ಚಿಟ್ಟೆ’ಯ ಬಣ್ಣಗಳ ನನ್ನೆದೆಗೆ ಸುರಿದ ‘ಗೋಕುಲ’ ಎಂಬ ಕೌತುಕ",
+        "en": "The wonder called Gokula, who poured the colours of Chitte into my heart"
+      },
+      "abr": true
+    },
+    {
+      "id": "r20",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಸುರಭೀ ರೇಣುಕಾಂಬಿಕೆ",
+        "en": "Surabhi Renukambike"
+      },
+      "date": "",
+      "t": {
+        "kn": "ತುಂಬಾ ಬರೆಯೋದಿದೆ...ಅಲ್ಲಲ್ಲ, ಹೇಳೋದಿದೆ, ಹೇಳಿಕೊಳ್ಳೋದಿದೆ, ಹಿಡಿ ಏಕಾಂತಕ್ಕೂ ಧಕ್ಕೆ.\nಗೋಕುಲನಿಗೆ ಹಾರೈಸುವುದಿತ್ತು. ಹಾಗಾಗಿ ಈ ಪೋಸ್ಟ್ ಹಾಕಲೇ ಬೇಕೆಂದು ನಿರ್ಧರಿಸಿದೆ. ಗೋಕುಲ ಪುಟ್ಟ ಮಗುವ, ಅಥವ ಅವನ ಮುಂದೆ ನಾವ್ಗಳೇ ಸಣ್ಣವ್ರಾ? ಎನ್ನುವಷ್ಟು ಪ್ರಬುದ್ಧತೆ ಈ ಪುಟ್ಟ ದೇವರಿಗ್ಯಾಕೆ ಕೊಟ್ಟನೋ ಆ ಕಣ್ಣಿಗೆ ಕಾಣದ ಕಳ್ಳ ದೇವರು...!\n#ಚಿಟ್ಟೆ .....\nಇದು ನಾಟಕವೋ, ಸಿನಿಮಾವೋ ಅಥವ ಬದುಕೋ !? ಎನ್ನುವಷ್ಟು ಎದೆಗೆ ನಾಟಿದ ಅಪರೂಪದ, ಆದರೆ ಬದುಕಿಗೆ ವಿಪರೀತ ಹತ್ತಿರವೆನ್ನಿಸುವ ಏಕವ್ಯಕ್ತಿ ರಂಗಪ್ರಯೋಗ.\nನಾಟಕದ ರಚನೆ, ನಿರ್ದೇಶನದ ಬಗ್ಗೆ ಬರೆಯುವುದಾ ? ಪಾತ್ರದೊಳಗೆ ಪರಕಾಯ ಪ್ರವೇಶಿಸಿ, ಕೈ ಹಿಡಿದು ನಮ್ಮನ್ನೂ ಕೈ ಎಳೆದುಕೊಂಡೊಯ್ದ ಗೋಕುಲನ ಅಭಿನಯದ ಬಗ್ಗೆ ಬರೆಯುವುದಾ ?! ಕಾನ್ಸೆಪ್ಟ್ ಬಗ್ಗೆ ಬರೆಯುವುದಾ ಅಥ್ವ ಕಾನ್ಸೆಪ್ಟ್ ಹಿಂದಿರುವ Arts ಮತ್ತು science ಬಗ್ಗೆ ಬರೆಯುವುದಾ ?!\nಸೃಷ್ಟಿಯೊಡನೆ ನೇರ ಸಂಪರ್ಕಕ್ಕೆ ಬರುವ ಬೆರಳೆಣಿಕೆಯ ಜೀವಗಳಿಗೆ ಮಾತ್ರ ದಕ್ಕುವ, ಮಾತು ಮತ್ತು ಮೌನಕ್ಕೆ ಮೀರಿದ ಸುಪ್ತಾವಸ್ಥೆಯಲ್ಲಿ ಜಾಗೃತರಾದವರಿಗೆ ಹಾಗೂ, ಜಾಗೃತ ಸ್ಥಿತಿಯಲ್ಲೇ ಪ್ರಜ್ಞಾಹೀನ ಒಲವ ಬದುಕ ಬದುಕುವವರಿಗೆ ಮಾತ್ರ ಒಲಿಯುವ ಕಾವ್ಯಲಹರಿಯ ಕಥಾನಕ ರೂಪ ಈ #ಚಿಟ್ಟೆ. ಏನೇ ಬರೆದರೂ ಸಾಲದೇನೋ !? ಅಥವ ಬರೆಯುವಷ್ಟು ಶಕ್ತಿ ನಮ್ಮಗಳಿಗಿಲ್ಲವೇನೋ !?( ನನಗಂತೂ ಇಲ್ಲ) ನಿಜಕ್ಕೂ ಜಸ್ಟೀಸ್ ಕೊಡಲು ಸಾಧ್ಯವಾಗ್ತಿಲ್ಲ.\nನಿನ್ನೆ ರಾತ್ರಿ 7 ರಿಂದ 8, ಆ ಒಂದು ಗಳಿಗೆ ಬಾಲ್ಯ, ಹಸಿವು, ಬಡತನ, ಇವೆಲ್ಲವನ್ನೂ ಮೀರಿ ಪುಟಿಯುವ ಜೀವನಪ್ರೀತಿಯೆಡೆಗಿನ ಮುಗ್ಧ ಪುಳಕದ ಝಲಕ್ ನಮ್ಮ ಪಾಲಿಗೆ ! ಒಂದ್ಸಲ ಅವಿಜ್ಞಾನಿ ಏನೂ ಅರಿಯದವ , ಮತ್ತೊಂದ್ಕಡೆ ಮುರಳೀ, ಇನ್ನೊಂದ್ಕಡೆ ಸಾಕಿಯ ಮಧುಶಾಲೆ ಕಣ್ಮುಂದೆ ಬಂದ್ಹೋದ್ರು. (ಸ್ವಗತ: ಅಫ್ಕೋರ್ಸ್ ನನ್ಹುಡುಗ ನನ್ನೆದೆಯೊಳಗೇ ಇರುವಾಗ, ಅವನಿಗಾಗಿ ಹುಡುಕಾಡುವ ಕಾಟ ನನಗಿಲ್ಲ )\n#ಚಿಟ್ಟೆ - A creature's birth out of the status of life and death ! ಸೃಷ್ಟಿಯ ಅಪರೂಪದ ವಿಸ್ಮಯ...!\nನಟನೆಯಿಂದಾಚೆಗೂ, ರಂಗಭೂಮಿಯಿಂದಾಚೆಗೂ, ಗೋಕುಲ ವೈಯಕ್ತಿಕವಾಗಿ ವಿಪರೀತ ಭಾವುಕತೆಯುಳ್ಳ ಮಗು. ಮಾತು ಮಾತಿನ ನಡುವೆ ಸರ್ ಹಂಚಿಕೊಂಡ ಒಂದೆರಡು ಘಟನೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುವುದಾದರೆ, ಈ ಹಿಂದೆ ಬೇಲೂರು ರಘುನಂದನ್ ರವರೊಮ್ಮೆ ಶಾಪಿಂಗಿಗೆ ಹೊರಟಾಗ, ಜೊತೆಯಲ್ಲಿ ಗೋಕುಲ ಕೂಡ ಜೊತೆಯಲ್ಲಿ ಹೋಗಿದ್ದನಂತೆ. ಮಾಲೊಂದರಲ್ಲಿ ಬೆಡ್ಷೀಟ್ ಆಫರ್ - Buy 1 get 1 Free. ಗೋಕುಲ ' ಅಪ್ಪ ಇದನ್ನ ಪರ್ಚೇಸ್ ಮಾಡಿ ' ಎಂದನಂತೆ. ಇವ್ರು ಅವನ ಬಾಯಿ ಮುಚ್ಚಿಸಲು ' ಮನೆಯಲ್ಲಿ ಎಷ್ಟೊಂದಿವೆ. ನಮಗ್ಯಾಕೆ ಬೇಡವಾದ ವಸ್ತುಗಳು ' ಎಂದಾಗ...' ಪ್ಲೀಸ್ ಅಪ್ಪ, ಲಾಸೆಂತದು ?! Buy 1 get 1 free ಇದೆಯಲ್ವ ?! ಸಾಮಾನ್ಯವಾಗಿ ಮಕ್ಕಳು ತಿನ್ನಲಿಕ್ಕೋ, ಆಡಲಿಕ್ಕೋ ಬೇಕಾದ ವಸ್ತುಗಳ ಬಗ್ಗೆ ಹಠ ಮಾಡುವುದುಂಟು. ಆದ್ರೆ ಗೋಕುಲನ ಹಠ ಬೆಡ್ಷೀಟಿಗಾಗಿ. ಸರಿ..., ಮಗನ ಹಠಕ್ಕೆ ಸೋತು ಕಡೆಗೂ ರಘುನಂದನ್ ಸರ್ buy 1 get 1 free ಬೆಡ್ಷೀಟ್ ಕೊಂಡುಕೊಂಡಿದ್ದಾಯ್ತು.\nದಾರಿಯಲ್ಲಿ ಹಿಂದಿರುಗುವಾಗ, ಒಂದ್ಕಡೆ ಕಾರ್ ನಿಲ್ಲಿಸಲು ಗೂಕುಲನ ರಿಕ್ವೆಸ್ಟ್ - ಪ್ಲೀಸ್ ಅಪ್ಪಾ...ಕಾರ್ ನಿಲ್ಸಿ ಸ್ವಲ್ಪ. ಗೊಂದಲದಲ್ಲೇ ಕಾರ್ ನಿಲ್ಲಿಸಿದಾಗ, ಅಪ್ಪನೊಂದಿಗೆ ಮಾತಿಗಿಳಿದ ಗೋಕುಲ -' ಪ್ಪಾ....buy 1 get 1 free ಬೆಡ್ಷೀಟ್ ಇದೆಯಲ್ವಾ...? ಆ ಫ್ರೀಯಾಗಿ ಬಂದ ಬೆಡ್ಷೀಟ್ ಅಲ್ಲಿ ಮಲಗಿರುವ ತಾತನಿಗೆ ಕೊಡಣ್ವ...ಇಲ್ಲ ಅನ್ಬೇಡಿ '\nಅವನ ಅಂತಃಕರಣದ ಮುಂದೆ ನಾವ್ಗಳು ಕುಬ್ಜರೆನ್ನಿಸದೇ ಇರದು.\nಮತ್ತೊಮ್ಮೆ ಸಿಕ್ಕಿಂ ಗಡಿಗೆ ಹೋಗಿದ್ದಾಗ, ಭಾರತ-ಚೀನಾ ಬಾರ್ಡರ್ ಕಾಯುತ್ತಿದ್ದ ಚೀನಾದ ಸೈನಿಕರೊಬ್ಬರು smile ಕೊಟ್ಟಾಗ, fencingನೊಳಗಿಂದಲೇ ಗೋಕುಲ ಕೈ ಕುಲುಕುತ್ತಾ ' Come this side ' ಎಂದು ಕರೆದಿದ್ದಾನೆ. ಅವರು, No we cannot ಎಂದು ಉತ್ತರಿಸಿದ್ದಾರೆ. ಇವನು ಸುಮ್ಮನಿರಬಾರ್ದ....' See, air is coming ! It has no issues to cross the border...why not U ? ಈ ಬಯಲ ಜಂಗಮತ್ವ ಇಷ್ಟು ಸಣ್ಣ ವಯಸ್ಸಿನಲ್ಲಿ !!!?\nರಾತ್ರಿ ಚೂರು ಡಿಸ್ಟರ್ಬ್ ಆಗಿದ್ದಂತೂ ನಿಜ...ಕಲೆ ಎನ್ನುವುದೇ ಹುಚ್ಚುತನದ ಪರಮಾವಧಿ...ಆ ಹುಚ್ಚುತನದಲ್ಲೇ ಬದುಕ ಸಾರ್ಥಕತೆ ಕಂಡುಕೊಂಡ ಅದೆಷ್ಟೋ ಕಲಾವಿದರು ಇಂದಿಗೂ ಎಷ್ಟೋ ಜನರ ಮನಗಳಲ್ಲಿ ಅಳಿಸಲಾಗದ ನೆರಳ ಬಿಟ್ಹೋಗಿದ್ದಾರೆ. ಕಲ್ಪನಾ, ಮಂಜುಳಾ, ಶ್ರೀದೇವಿ,ಗಂಗಾಧರ್, ವಜ್ರಮುನಿ, ರಾಮಕೃಷ್ಣ, ರಾಜ್ ಕಪೂರ್, ದೇವಾನಂದ್, ಕಮಲಾಸನ್, ರಿಂದ ಹಿಡಿದು, ಫಹಾದ್, ಜೋಕರ್ ನ ಫಿಯೋನಿಕ್ಸ್ ವರೆಗೂ ಒಂಥರ ನಟನೆಯನ್ನೇ ಜೀವಿಸಿದ್ದವವರು, ಜೀವಿಸುತ್ತಿರುವವರು. ಈ ಸಾಲಿನಲ್ಲಿ ಭಾವತೀರ್ವತೆಯ ರುಚಿ ಮತ್ತು ರುಚಿ ಹಿಂದಿನ ಅಪಾಯ..., ಎರಡನ್ನೂ ಬ್ಯಾಲೆನ್ಸ್ ಮಾಡುವುದೆಂದರೆ ಒಂಥರ ಯುದ್ಧದ ಹಾಗೇ ಭೀಕರ ಸವಾಲು ! Highly valuable & extremely dangerous... ಆದ್ರೆ ನಟನೆಯನ್ನೇ ಪ್ರೇಮಿಸುವವರಿಗೆ ? ಅದು ಜೀವ...ಉಸಿರು !\nಸುಮ್ಮನಿರಲಾರ್ದೇ ರಘುನಂದನ್ ಸರ್ರಿಗೆ ಕರೆ ಮಾಡ್ದೆ...ಸರ್ ಗೋಕುಲ ತುಂಬಾ ಸೂಕ್ಷ್ಮ ಮನಸ್ಸಿನ ದೇವರಂಥ ಮಗು. ಅವ್ನಿಗೆ ಚೂರು ಪ್ರಾಕ್ಟಿಕಲ್ ಬದುಕಿನ ಬಗ್ಗೆಯೂ ಈಗ್ಲಿಂದೇ ಅರಿವು ಮೂಡಿಸಿ...!\n#ಅವ್ವ ನ ಅಂಗಳಕ್ಕೆ ಸವಿತಾ ಮೇಡಮ್ ಮೂರು ವರ್ಷಗಳಿಂದ ಕರೆಯುತ್ತಿದ್ರು...ಹೋಗಲು ಸಮಯ ಕೂಡಿ ಬಂದಿರಲಿಲ್ಲ. ನಿನ್ನೆ ರಾತ್ರಿ ಚಿಟ್ಟೆಯೊಂದು ಪ್ರೀತಿಯಿಂದ ತೋಳ್ತೆರೆದು ಆಹ್ವಾನವಿತ್ತಿತ್ತು...!\n\" ನೋವಾಯಿತೇ ಕೆರೆಯೇ...,\nನನ್ನ ಪುಟ್ಟ ಮರಿಯೇ...,ದೊರೆಯೇ \" ಕಾಡಿದ ಹಾಡಿದು !\nಅಳುತ್ತಲೇ ನಗುವ, ನಗುತ್ತಲೇ ಅಳುವ ನಡುಕದೊಂದಿಗೆ ಗಂಟಲುಬ್ಬಿಸಿ, ಮತ್ತೆ ನಿರಾಳತೆಯೆಡೆಗೆ ಸರಾಗವಾಗಿ ಹರಿಯುವ ಗೋಕುಲನ ನಟನೆ, ಬರಿಯ ನಟನೆ ಮಾತ್ರವಂತೂ ಅಲ್ಲ !\nಕಣ್ಮಿಟುಕಿಸುವ micro moment ನೊಳಗೆ, ಅರಿವಿಲ್ಲದ ಹಾಗೆ ಭಾವನೆಗಳ ಪಲ್ಲಟಕ್ಕೆ ಸಹಜವಾಗಿ ತೆರೆದುಕೊಳ್ಳುವ ತಲ್ಲೀನ., ಅಭಿನಯ !\nಗೋಕುಲ...ನನ್ನ ಕಡೆಯಿಂದ ಬೊಗಸೆ ಪ್ರೀತಿಯನ್ನಷ್ಟೇ ಕೊಡಬಲ್ಲೆ. ಶುಭವಾಗಲಿ ! ಅಂದ ಹಾಗೆ, ನಾಟಕದ ಬಗ್ಗೆ ನಾನೆಳ್ಳಷ್ಟೂ ಬರೆದಿಲ್ಲ...ಮುಂದೆಂದಾದರೂ ಅವಕಾಶ ಸಿಕ್ಕಾಗ, ಗೋಕುಲನಿಗಾಗಿ, ಮಿಸ್ ಮಾಡಿಕೊಳ್ಳದೇ ನೋಡಿ ಎಂದಷ್ಟೇ ಹೇಳಬಲ್ಲೆ",
+        "en": "Gokula is a little child, or are we the small ones before him? Why did that invisible, mischievous God give this small one such maturity! This is a play, a film, or life itself, so close to life that it pierces the heart: a rare solo stage production.\nShall I write about the writing and direction of the play? Or about Gokula's acting, which entered the character, held our hand and pulled us along? Or the concept, or the arts and science behind the concept? This Chitte is the story form of a poetic wave that comes only to the few who are in direct contact with creation, to those awake in a state beyond speech and silence, and to those who live a life of unconscious love while awake. However much I write it may not be enough, or perhaps I do not have the strength to write it. I truly cannot do justice to it.\nLast night, from 7 to 8, we were given a glimpse of an innocent thrill, a love of life that bursts forth beyond childhood, hunger and poverty. Chitte: a creature's birth out of the status of life and death! A rare wonder of creation!\nBeyond acting, beyond theatre, Gokula is personally a very emotional child. [The writer then shares two anecdotes told by his father, Beluru Raghunandan. In one, at a mall with a buy-one-get-one-free bedsheet offer, Gokula insisted his father buy it, and on the way home asked him to stop the car so the free bedsheet could be given to an old man sleeping by the roadside. In the other, at the Sikkim border, Gokula waved to a Chinese soldier through the fence and said \"Come this side\"; when the soldier said they could not, he replied, \"See, the air is crossing, it has no problem crossing the border. Why not you?\"] Before his tenderness, we cannot help feeling small.\nArt is the extreme of madness, and many artists who found meaning in that madness have left an indelible shadow in people's minds. I even called Raghunandan sir and said: Gokula is a god-like child with a very sensitive mind, please make him aware of practical life from now on. Gokula, I can only give you a handful of love. All the best! By the way, I have not written even a little about the play. Whenever you get a chance, do not miss it, for Gokula's sake."
+      },
+      "h": {
+        "kn": "ಚಿಟ್ಟೆ: ಬಣ್ಣದ ಬದುಕೋ? ಬದುಕಿನ ಬಣ್ಣವೋ?",
+        "en": "Chitte: a colourful life, or the colour of life?"
+      },
+      "abr": true
+    },
+    {
+      "id": "r21",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಜಲಜ",
+        "en": "Jalaja"
+      },
+      "date": "2021-04-05",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ...ಹಾ ಇಂದು ನಾ ಕಂಡ ಪುಟ್ಟ ಚಿಟ್ಟೆ..ಗೋಕುಲ ಸಹ್ರದಯ ನೆಂಬ ಹತ್ತು ವರ್ಷದ ಮಗು ರಂಗದ ತುಂಬೆಲ್ಲ ಪುಟ್ಟ ಹೆಜ್ಜೆಯೊಂದಿಗೆ ಓಡಾಡುತ್ತಾ ಒಂದು ಗಂಟೆ ಹದಿನೈದು ನಿಮಿಷಗಳ ಕಾಲ ಏಕಾಂಗಿಯಾಗಿ “ಚಿಟ್ಟೆ “ ಎಂಬ ನಾಟಕದಲ್ಲಿ ಪ್ರೇಕ್ಷಕರನ್ನು ಮಂತ್ರ ಮುಗ್ಧರನ್ನಾಗಿಸಿಕೊಂಡಿದ್ದು ಈ ಕಿರಿಯ ಕಲಾವಿದನ ಈ ಕಿರು ವಯಸ್ಸಿನ ಸಾಧನೆಯೆಂದೇ ಹೇಳಬಹುದು.\nಪಾಪಣ್ಣನಾಗಿ ಕಥೆ ಯನ್ನು ಪ್ರಾರಂಭಿಸಿ ಕೆರೆ,ಅಮ್ಮ, ಅಪ್ಪ,ತಂಗಿ,ಗಣಿತ ಟೀಚರ್,ಶಮೀನ ಟೀಚರ್ ಹೀಗೆ ಮುಂತಾದ ಪಾತ್ರಗಳಿಗೆ ತಕ್ಕಂತೆ ಆಂಗಿಕದಲ್ಲಿ ಅಭಿನಯಿಸುವ ಪರಿ, ಸಂದರ್ಭಕ್ಕನುಸಾರವಾಗಿ ಚಕ್ಕನೇ ಬದಲಾಗುವ ಹಾವಭಾವ, ಪಾತ್ರಗಳಿಗನುಗುಣವಾದ ಮಾತು , ಮಿತ ರಂಗ ಪರಿಕರಗಳ ಬಳಕೆ ಒಟ್ಟಾರೆ ಎಲ್ಲವನ್ನೂ ಒಗ್ಗುಡಿಸಿ ನನ್ನನ್ನು ಆಗಾಗ ನಗಿಸಿ ಅಲ್ಲಲ್ಲಿ ಕಣ್ಮೀರು ತರಿಸಿದ ಈ ಪೋರ ಪರಿಪೂರ್ಣ ನಟನೆಂದರೆ ತಪ್ಪಾಗಲಾರದು. ಸಾಹಿತ್ಯವಂತೂ ನನ್ನನ್ನು ನನ್ನ ಬಾಲ್ಯ, ಬದುಕನ್ನೇ ಕಣ್ಣೇದರು ತಂತು. ಬೇಲೂರು ರಘುನಂದನ್ ಸರ್ ಮತ್ತೆ ಮತ್ತೆ ಕೇಳುವಂತೆ ಮಾಡುವ ಬರಹಕ್ಕೆ ನಾನೆಂದು ಅಭಿಮಾನಿ. ನಿರ್ದೇಶಕರಾದ ಕ್ರಷ್ಣ ಮೂರ್ತಿ ಕವತ್ತಾರ್ ಸರ್ ನಿಮ್ಮ ಹಾಗೂ ಪುಟ್ಟನ ಪ್ರದರ್ಶನದ ಹಿಂದಿನ ಕೆಲಸ ನಾಟಕ ನೋಡಿದ ನಂತರ ಬಿಡಿಸಿ ಹೇಳಬೇಕಿಲ್ಲ. ಹಾಗೇಯೇ ಸಾತ್ ನೀಡಿದ ಸಂಗೀತವನ್ನು ಮರೆಯೋ ಹಾಗಿಲ್ಲ. ಸಹಕರಿಸಿದ ತಂಡದ ಎಲ್ಲರಿಗೂ ಅಭಿನಂದನೆಗಳು. ನನಗೂ ನೋಡಲು ಅವಕಾಶ ನೀಡಿದ ನನ್ನ ನೆಚ್ಚಿನ ಗುರುಗಳಾದ ಪ್ರಶಾಂತ್ ಸಿಧ್ದಿ ಸರ್ ಹಾಗೂ ನಿರ್ಮಲಾ ನಾದನ್ ಅಕ್ಕಾ ಮತ್ತು ನನ್ನ ತಂಡದವರಿಗೆ ಧನ್ಯವಾದಗಳು. ಈ ನಾಟಕ ನಮಗೊಂದು ಸ್ಪೂರ್ತಿ..ನೀವು ಕೂಡ ನೋಡಿ..ನಮ್ಮ ಬೇಲೂರು ರಘುನಂದನ್ ಸರ್ ಪುತ್ರ ಪುಟ್ಟ ಕಲಾವಿದನನ್ನು ಹರಸಿ, ಬೆಳೆಸಿ.",
+        "en": "Chitte... the little butterfly I saw today. A ten-year-old child named Gokula Sahrudaya moved with tiny steps all over the stage and, alone for one hour fifteen minutes, held the audience spellbound in the play \"Chitte\". It can truly be called the achievement of this young artist at such a young age.\nStarting the story as Papanna, acting through body language the lake, mother, father, sister, maths teacher, Shameena Teacher and the other characters, changing expressions in an instant to suit each situation, speaking in a manner suited to each character, using minimal props: bringing all this together, this boy who made me laugh now and then and brought tears here and there is, it would not be wrong to say, a perfect actor. The writing brought my own childhood and life before my eyes. I am always a fan of Beluru Raghunandan sir's writing that makes one listen again and again. Director Krishnamurthy Kavattar sir, the work you and the little one put in behind this performance needs no explanation after watching the play. The music that supported it cannot be forgotten either. Congratulations to everyone in the team. Thanks to my favourite teacher Prashanth Siddi sir, Nirmala Nadan akka and my team for giving me the chance to see it. This play is an inspiration for us. Do watch it, bless and nurture Beluru Raghunandan sir's son, the little artist."
+      },
+      "role": {
+        "kn": "ನಟಿ, ಎನ್.ಎಸ್.ಡಿ",
+        "en": "Actor, National School of Drama"
+      }
+    },
+    {
+      "id": "r22",
+      "play": "Chitte",
+      "who": {
+        "kn": "ನಿರ್ಮಲಾ ನಾದನ್",
+        "en": "Nirmala Nadan"
+      },
+      "date": "2021-04-05",
+      "t": {
+        "kn": "ಬೇಲೂರು ರಘುನಂದನ್ ಸರ್ ಅವರ ಕಂದ ಸಹೃದಯನ “ಚಿಟ್ಟೆ “ ನಾಟಕ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ... ಕೃಷ್ಣ ಮೂರ್ತಿ ಕವಾತರರ ನಿರ್ದೇಶನ, ಬೇಲೂರು ರಘುನಂದನ್ ಸರ್ ರವರ ಸಾಹಿತ್ಯ , ಸಹೃದಯ ನಟನೆ ಸವಿತಾ ಗಣೇಶ್ ಅವರ ರಂಗ ಸಂಗೀತ ನಿಜಕ್ಕೂ ತುಂಬಾ ಒಳ್ಳೆಯ ರಂಗ ಪ್ರಯೋಗ. ಸಹೃದಯ ರಂಗದ ಮೇಲೆ ಇಷ್ಟು ಪುಟ್ಟ ವಯಸ್ಸಿನಲ್ಲಿ 1.ಗಂಟೆ 15 ನಿಮಿಷಗಳ ಕಾಲ ನಮ್ಮೆಲ್ಲರ ಗಮನವನ್ನ ಹಿಡಿದಿಟ್ಪು ಅಲ್ಲಲ್ಲಿ ಅವನು ಅದೆಷ್ಟೋ ಬಾರಿ ಅರಿಯದೆ ನಮ್ಮ ಬಾಲ್ಯವನ್ನೂ ಕೂಡ ಕೆಣಕುತ್ತಲೇ ನಮ್ಮ ಹಳೆಯ ನೆನಪುಗಳೊಂದಿಗೆ ಚಿಟ್ಟೆ...ಚಿಟ್ಟೆಯ ಬಣ್ಣ ಅದರ ಭಾವನೆ ಕೆರೆಯೊಂದಿಗಿನ ಗೆಳೆತನ ... ಅಪ್ಪನ ಕಾರ್ಯ,,, ಅಮ್ಮನ ತಾಯ್ತನದ ಅಪ್ಪುಗೆ ತಂಗಿಯ ಮುಗ್ಧತೆ ಶಮೀನಾ ಮಿಸ್ ... ಸಂತೆ ಬೀದಿಯ ವ್ಯಾಪಾರಿ.. ಅವನ ಶಾಲಾದಿನಗಳು... ಸ್ಕೂಲ್ ಡೇ ನ ಸವಿನೆನಪು ಅಬ್ಬಾ ಹೇಳುತ್ತಾ ಹೋದರೆ ತುಂಬಾ ತುಂಬಾ ಇದೆ ... ಮಕ್ಕಳು ತುಂಬಾ ಮುದ್ದು ಮುದ್ದಾಗಿ ಏನೇ ಮಾಡಿದರೂ ರಂಗದಲ್ಲಿ ಅವರನ್ನು ನೋಡೋದೇ ಸಂತೋಷ .... ಆದರೆ ಈ ಮಗು ಮುದ್ದಾಗಿ ಗಂಭೀರವಾಗಿ ತುಂಟತನ ಭಾವುಕತೆ ಹೀಗೆ ಏನೇನೋ ಚಿಂತನೆಗಳನ್ನು ನಮ್ಮಲ್ಲಿಯೇ ಕೆಣಕಿಸುತ್ತಾ ಹೋಗುತ್ತಾನೆ ... ಹೊಗಳಿಕೆ ಅನ್ನಿಸಿದರೂ ಇದು ಸತ್ಯ ... ನಿರ್ದೇಶಕರು ಸಹೃದಯ ದಯವಿಟ್ಟು ಚಿಟ್ಟೆ ನಾಟಕ ಮಕ್ಕಳು ಮತ್ತು ತಂದೆ ತಾಯಿಯರೊಂದಿಗೆ ನೋಡಲೇ ಬೇಕಾದ ನಾಟಕ.... ಬೇಲೂರು ರಘುನಂದನ್ ಸರ್ ಅವರ ಈ ನಾಟಕದಲ್ಲಿ ಪಾಪಣ್ಣಿಯ ತಂದೆಯ ಕನಸು ನನಸಾಗಿದ್ದರೆ ?????? ಅನ್ನುವ ಪ್ರಶ್ನೆ ಅದರ ಉತ್ತರ ... ಹಾಗೂ ತಂದೆ ತಾಯಿ ತಂಗಿಯ ಆ ಭಾವನೆಗಳ ಬಣ್ಣದ ರೂಪಕ ಚಿಟ್ಟೆ ನಮ್ಮೊಂದಿಗೆ ಸಧ್ಬಾವನ ತಂಡ ... ಡಾ.ಸಿದ್ದಲಿಂಗಯ್ಯ ಪ್ರತಿಷ್ಠಾನ.... ಹೂವಿನೊಳೆ ಪ್ರತಿಷ್ಠಾನ .. ವೇಷ ರಂಗ ತಂಡ .... ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಚಿಟ್ಟೆ ನಾಟಕದ ಜೊತೆಗೆ ನಾವು ಪಯಣಿಸಬೇಕಿದೆ ಸಹೃದಯ ಲವ್ ಯೂ ಕಂದಾ ನಾಟಕ ಮಿಸ್ ಮಾಡಬೇಡಿ.",
+        "en": "Chitte, the play by Sahrudaya, the child of Beluru Raghunandan sir, is very good. With Krishnamurthy Kavattar's direction, Beluru Raghunandan sir's writing, Sahrudaya's acting and Savita Ganesh's stage music, it is truly a very good production. At such a young age Sahrudaya held our attention on stage for 1 hour 15 minutes, and many times, without knowing it, stirred our own childhoods and old memories: the butterfly, its colour and feelings, the friendship with the lake, the father's deeds, the mother's embrace, the sister's innocence, Shameena Miss, the vendor on the market street, his school days, the sweet memory of School Day. If I keep telling, there is a great deal.\nChildren are lovely whatever they do on stage, but this child, so sweetly and seriously, with mischief and emotion, keeps stirring all kinds of thoughts in us. It may sound like praise, but it is true. Chitte is a play that must be watched with children and parents. The question in Beluru Raghunandan sir's play, \"what if Papanni's father's dream had come true?\", and its answer, and the colourful metaphor of the feelings of father, mother and sister, are all there. The Sadbhavana team, the Dr. Siddalingaiah Pratishthana, the Hoovinole Pratishthana and the Vesha Ranga team are with us. In the coming days we have to travel with the play Chitte. Sahrudaya, love you, kanda. Do not miss the play."
+      }
+    },
+    {
+      "id": "r23",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಹಂಗು ರಾಜೇಶ್",
+        "en": "Hangu Rajesh"
+      },
+      "date": "2021-10-20",
+      "t": {
+        "kn": "ಅದ್ಭುತ ಪ್ರತಿಭೆ ಸರ್. ಅವನ ಸಾಮರ್ಥ್ಯ ಕಂಡು ಅಚ್ಚರಿ ಹುಟ್ಟಿಸಿತು. ಒಂದು ಗಂಟೆಗೂ ಹೆಚ್ಚು ಸಮಯ ಒಬ್ಬನೆ ಅಭಿನಯಿಸುವುದೆಂದರೆ ಈ ವಯಸ್ಸಿಗೆ ಮೀರಿದ ಸಾಧನೆ. ಹ್ಯಾಟ್ಸಾಪ್ .",
+        "en": "Amazing talent, sir. I was astonished to see his ability. To perform alone for more than an hour is an achievement beyond this age. Hats off."
+      }
+    },
+    {
+      "id": "r24",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಜಗದೀಶ್ ಡಿ.ಕೆ.",
+        "en": "Jagadish D. K."
+      },
+      "date": "2021-10-21",
+      "t": {
+        "kn": "ನಾಟಕ ನೋಡಿ ಬಹಳ ಖುಷಿ ಆಯ್ತು ನೀವು ಮೊದಲೇ ಹೇಳಿದ್ರಿ ನನ್ನ ನುಡಿಗಳನ್ನ ಆಶಯವನ್ನ ನಾಟಕದ ಮುಖಾಂತರ ನಾವೆಲ್ಲರೂ ತಿಳಿಯಬಹುದು ಅಂತ ನಾಟಕ ಅದ್ಭುತವಾಗಿತ್ತು ಮಕ್ಕಳ ಮನಸ್ಥಿತಿಗಳು ಯಾವ -ಯಾವ ತರ ಇರತ್ತೆ ಮತ್ತೆ ಪ್ರಕೃತಿಯೊಂದಿಗಿನ ನಂಟು, ಬಡತನ, ಆ ಬಿರಿಯಾನಿಯ ಸನ್ನಿವೇಶವಂತೂ ಬಹಳ ಚೆನ್ನಾಗಿತ್ತು ಮೊದಲ 5ನಿಮಿಷದಲ್ಲಿ ಇದ್ದಂತಹ ಒಂದ್ ರೀತಿಯ ಎನರ್ಜಿ ಅಥವಾ ಉತ್ಸಾಹ ಕೊನೇ ವರೆಗೂ ಕಾಪಾಡಿಕೊಂಡಂತಹದ್ದು ನನಗೆ ಬಹಳ ಆಶ್ಚರ್ಯ ಆಯ್ತು ನನಗೆ ಮೊದಲೇ ಸ್ವಲ್ಪ ಕಸಿ-ಬಿಸಿ ಶುರುವಾಯ್ತು ಮಳೆ ಬೇರೆ ಬರ್ತಿದೆ ತಡ ಆಯ್ತು ಹೆಂಗ್ ನೋಡೋದು ಅಂತ ಆದ್ರೆ ಗೋಕುಲ್ ವೇದಿಕೆಗೆ ಬಂದ ನಂತರ ಎಲ್ಲವೂ ಮರತೇ ಹೋಯ್ತು ಒಂದು ಗಂಟೆ ಹೋದದ್ದೇ ಗೊತ್ತಾಗ್ಲಿಲ್ಲ.",
+        "en": "I enjoyed the play very much. You had told me earlier that we can all understand my words and intentions through the play, and the play was wonderful: the many states of children's minds, the bond with nature, poverty, and the biryani scene in particular was very good. I was surprised that the energy and enthusiasm of the first five minutes was kept up until the end. I had been a bit restless at first, with the rain coming and being late and wondering how I would watch it, but once Gokul came on stage I forgot everything, and I did not even notice the hour pass."
+      }
+    },
+    {
+      "id": "r25",
+      "play": "Chitte",
+      "who": {
+        "kn": "ವೆಂಕಟೇಶ್ ಆರ್. ಶೆಟ್ಟಿ",
+        "en": "Venkatesh R. Shetty"
+      },
+      "date": "2021-10-28",
+      "t": {
+        "kn": "ಆತ್ಮೀಯ ಗುರುಗಳಾದ ಡಾ|| ಬೇಲೂರು ರಘುನಂದನ್ ರವರು ಸಿಕ್ಕಾಗಲೆಲ್ಲಾ ಹೇಳುತ್ತಿದ್ದರು ವೆಂಕಟೇಶ್ ಒಮ್ಮೆ #ಚಿಟ್ಟೆ ನಾಟಕ ನೋಡಿ ಅಂತ. ಬೆಂಗಳೂರಿನಲ್ಲಿ #ಚಿಟ್ಟೆ ನಾಟಕ ಬಹಳಷ್ಟು ಪ್ರದರ್ಶನ ಕಂಡಿದ್ದರೂ ಸಹ ಹೋಗಲು ಸಮಯ ಸಿಕ್ಕಿರಲಿಲ್ಲ ಆದರೆ ಇತ್ತೀಚೆಗೆ ಬೆಂಗಳೂರಿನ ನಯನ ಸಭಾಂಗಣದಲ್ಲಿ ಚಿಟ್ಟೆ ನಾಟಕದ ಪ್ರದರ್ಶನದ ವಿಚಾರ ತಿಳಿದು ಬಿಡುವುಮಾಡಿಕೊಂಡು ಹೋಗಿದ್ದೆ.\nನಾಟಕವೋ ಶುರುವಾಯ್ತು ಆದರೆ ಒಂದು ಗಂಟೆ ಐದು ನಿಮಿಷಗಳ ಏಕವ್ಯಕ್ತಿ ಪ್ರದರ್ಶನ ಸಮಯ ಕಳೆದದ್ದೇ ತಿಳಿಯಲಿಲ್ಲ. ಒಬ್ಬ ಸಣ್ಣ ವಯಸ್ಸಿನ ಬಾಲಕ ಒಂದು ಗಂಟೆಗಳ ಕಾಲ ಇಡೀ ಪ್ರೇಕ್ಷಕವೃಂದವನ್ನ ಅಲುಗಾಡದಂತೆ ಹಿಡಿದುಕೊಂಡುಬಿಡುತ್ತಾನೆ. ಇತ್ತೀಚಿನ ದಿನಗಳ ಮಕ್ಕಳಿಗೆ ಬಹುಷಃ ಚಿಟ್ಟೆ ನಾಟಕದ ಸನ್ನಿವೇಶಗಳ ಅನುಭವ ಕೊಂಚ ಕಡಿಮೆ ಎನ್ನಿಸಬಹುದು ಆದರೆ ಒಂದು ಕಾಲಘಟ್ಟದ ಅದೆಷ್ಟೋ ಮಕ್ಕಳ ಜೀವನಗಾಥೆಯೊಂದನ್ನು ಬಹಳ ಅದ್ಭುತವಾಗಿ ಪ್ರಸ್ತುತಪಡಿಸುತ್ತಾ ಹೋಗುವ ಆ ಪುಟ್ಟ ಬಾಲಕ ನಮ್ಮ ಬಾಲ್ಯಗಳನ್ನು ಕಣ್ಮುಂದೆ ತಂದಿರಿಸಿಬಿಡುತ್ತಾನೆ. ಪ್ರತೀ ಮಗುವಿನ ಭಾವನೆಗಳ ಜೊತೆ ಶುರುವಾಗುವ ಚಿಟ್ಟೆ ನಾಟಕ ಒಬ್ಬ ನೊಂದ ಬಾಲಕ ಮತ್ತು ಒಂದು ಕೊಳದ ಅಲೆಗಳನ್ನೇ, ಸಂಚಲನವನ್ನೇ ತನ್ನೊಟ್ಟಿಗಿನ ಸಂಭಾಷಣೆ ಎನ್ನುವಂತೆ ಮಾತನಾಡುತ್ತಾ ಬಣ್ಣ ಬಣ್ಣದ ಚಿಟ್ಟೆಗಳ ಜೊತೆಗಿನ ಮಾತುಕತೆಯಲ್ಲಿ ತನ್ನನ್ನು ತಾನು ಕಂಡುಕೊಳ್ಳುತ್ತಾ ತನ್ನ ಜೀವನದ ಸನ್ನಿವೇಶಗಳನ್ನು ಅಪ್ಪನ ಕ್ರೌರ್ಯಗಳನ್ನು, ಅಮ್ಮನ ಮಮತೆಯನ್ನು, ತಂಗಿಯ ಮುಗ್ಧತೆಯನ್ನು, ಗುರುಗಳ ಬೆಂಬಲವನ್ನು, ತನ್ನ ಕಲೆಯನ್ನು, ತನ್ನ ನೋವುಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುವ ಪ್ರತೀ ಸನ್ನಿವೇಶಗಳೂ ಸಹ ಪ್ರೇಕ್ಷಕನನ್ನು ಮಂತ್ರಮುಗ್ದನನ್ನಾಗಿಸಿಬಿಡುತ್ತವೆ. ಚಿಟ್ಟೆ ನಾಟಕದ ಪ್ರತೀ ಸನ್ನಿವೇಶಗಳೂ ಸಹ ಪ್ರತೀ ಮನುಷ್ಯನ ನಿತ್ಯ ಜೀವನದ ಕಥೆ, ವ್ಯಥೆಯನ್ನೇ ಒಳಗೊಂಡಿದೆ. ಮಧ್ಯದಲ್ಲೊಂದಷ್ಟು ಸಂತಸದ ಸನ್ನಿವೇಶಗಳು ಚಿಟ್ಟೆಗೆ ಬಹಳ ಮೆರುಗು ನೀಡುತ್ತವೆ. ಒಂದಷ್ಟು ಸನ್ನಿವೇಶಗಳಲ್ಲಿ ನಾ ಭಾವುಕನಾಗಿ ಕಣ್ಣು ಒದ್ದೆಯಾದದ್ದು ಉಂಟು. ಇನ್ನು ಚಿಟ್ಟೆ ನಾಟಕದ ನಾಯಕನ ಪಾತ್ರದ ಬಗ್ಗೆ ಒಂದಷ್ಟು ಹೇಳಲೇಬೇಕು. ಬೇಲೂರು ರಘನಂದನ್ ರವರ ಹಿರಿಯ ಮಗನಾದ ಗೋಕುಲ್ ಸಹೃದಯ ಅದೆಷ್ಟು ಮೃದು ಸ್ವಭಾವದ ಆ ಹುಡುಗ ಒಂದು ಗಂಟೆಗಳ ನಾಟಕವನ್ನು ಎಷ್ಟು ಸರಾಗವಾಗಿ ಪ್ರಸ್ತುತಪಡಿಸಿದ್ದನೆಂದರೆ ತಬ್ಬಿ ಮುತ್ತಿಡಬೇಕು ಎನಿಸಿದ್ದು ಸುಳ್ಳಲ್ಲ. ಇಡೀ ನಾಟಕದ ಜೀವಾಳು ಗೋಕುಲ್ ಸಹೃದಯ. ಬಹುಷಃ ಇಷ್ಟು ಸಣ್ಣ ವಯಸ್ಸಿಗೇ ನವರಸಗಳನ್ನೂ ಸಹ ಅರೆದು ಕುಡಿದುಬಿಟ್ಟಿದ್ದಾನೆ ಆ ಬಾಲಕ. ಇಡೀ ನಾಟಕದ ತುಂಬ ಸಂಪೂರ್ಣ ನವರಸಗಳ ಸನ್ನಿವೇಶಗಳಿಗೆ ಜೀವ ನೀಡಿದ್ದಾನೆ. ಇನ್ನು ನಾಟಕದ ಸೃಷ್ಠಿಕರ್ತರು ಖ್ಯಾತ ಕವಿಗಳು, ಪ್ರಾಧ್ಯಾಪಕರು ನಾಟಕ ರಚನೆಕಾರರಾದ ಶ್ರೀಯುತ ಬೇಲೂರು ರಘುನಂದನ್ ಅವರ ಪ್ರತೀ ನಾಟಕಗಳೂ ಸಹ ನನಗೆ ಇಷ್ಟವೇ. ಅವರ ನಾಟಕಗಳನ್ನು ವಿಮರ್ಷಿಸುವಷ್ಟು ಹಿರಿಯನಲ್ಲದಿದ್ದರೂ ಅವರ ಅಭಿಮಾನಿ ಯಾಗಿ ಈ ಬರಹವನ್ನು ಬರೆದಿದ್ದೇನೆ. ಇನ್ನು ಕೃಷ್ಣಮೂರ್ತಿ ಕವತ್ತಾರ್ ರವರ ನಿರ್ದೇಶನದ ಬಗ್ಗೆ ಹೆಚ್ಚೇನು ಹೇಳಬೇಕಿಲ್ಲ. ರಂಗಭೂಮಿಯ ಸದ್ಯದ ಸ್ಟಾರ್ ಕವತ್ತಾರ್ ರವರು. ಒಟ್ಟಿನಲ್ಲಿ ಚಿಟ್ಟೆ ನಾಟಕವು ಒಂದು ಅದ್ಭುತ ಸೃಷ್ಠಿ. ಪ್ರತಿಯೊಬ್ಬರೂ ನೋಡಬೇಕಾದ ನಾಟಕ. ಇಂದು ಸಂಜೆ ೬:೩೦ಕ್ಕೆ ಶಿವಮೊಗ್ಗದ ರಂಗಾಯಣದಲ್ಲಿ ಚಿಟ್ಟೆ ನಾಟಕದ ಪ್ರದರ್ಶನವಿದೆ ಸಾಧ್ಯವಾದವರು ಶಿವಮೊಗ್ಗದ ಸ್ನೇಹಿತರು ಹೋಗಿಬನ್ನಿ. ನಿಮಗೆ ಒಂದು ಅದ್ಭುತ ಅನುಭವವಾಗುವುದರಲ್ಲಿ ಎರಡು ಮಾತಿಲ್ಲ. ಅರಳುತ್ತಿರುವ ಪ್ರತಿಭೆ ಗೋಕುಲ್ ಸಹೃದಯನಿಗೆ ಬೆಂಬಲಿಸಿ ಇನ್ನೂ ಹೆಚ್ಚಿನ ಯಶಸ್ಸು ಸಾಧಿಸುವಂತೆ ಆಶೀರ್ವದಿಸಿ.",
+        "en": "My dear teacher Dr. Beluru Raghunandan would tell me whenever we met, \"Venkatesh, do watch Chitte once.\" Although Chitte has been staged many times in Bengaluru, I never found the time. But recently, when I learned of a show at the Nayana auditorium, I made time and went.\nThe play began, and I did not even notice the one hour five minutes of solo performance go by. A small boy holds the whole audience still for an hour. Children these days may find some of the situations in Chitte a little unfamiliar, but this little boy, who presents wonderfully the life story of the children of an era, brings our own childhoods before our eyes. The play begins with the feelings of every child: a hurting boy talks to the ripples of a pond as if in conversation, finds himself in his talks with the colourful butterflies, and shares the situations of his life, his father's cruelty, his mother's affection, his sister's innocence, his teachers' support, his art and his pain. Every one of these scenes mesmerises the audience. Every scene of Chitte holds the daily story and sorrow of every human being, and the joyful scenes in between add to its lustre. I became emotional in some scenes and my eyes grew wet.\nI must say something about the hero of the play. Gokul Sahrudaya, the elder son of Beluru Raghunandan, a boy of such gentle nature, presented the hour-long play so smoothly that it is no lie that I felt like hugging and kissing him. He is the life of the whole play. At such a young age he seems to have ground and drunk all nine rasas. I like every play by the writer Beluru Raghunandan; I am not senior enough to review them, but I have written this as a fan. Not much needs to be said about Krishnamurthy Kavattar's direction. He is the current star of theatre. All in all, Chitte is a wonderful creation, a play everyone should see. Today at 6:30 in the evening there is a show at Rangayana Shivamogga, so friends in Shivamogga, go if you can. You will certainly have a wonderful experience. Support Gokul Sahrudaya, a blossoming talent, and bless him to achieve even greater success."
+      },
+      "abr": true
+    },
+    {
+      "id": "r26",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಪದ್ಮಜಾ ಜೋಯಿಸ್",
+        "en": "Padmaja Joyis"
+      },
+      "date": "2021-12-04",
+      "t": {
+        "kn": "ಗೋಕುಲ ಸಹೃದಯನ ಅಭಿನಯ ನೋಡಲು ಮಾತ್ರ ಮರೆಯದಿರಿ, ಅದ್ಭುತ ಪ್ರತಿಭೆ, ಅವನಿಗೇ ಒಳ್ಳೊಳ್ಳೆ ಅವಕಾಶಗಳು, ವೇದಿಕೆಗಳು ದಕ್ಕಲಿ",
+        "en": "Do not forget to watch Gokula Sahrudaya's acting. A wonderful talent. May he get good opportunities and good stages."
+      }
+    },
+    {
+      "id": "r27",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಶ್ರೀನಿವಾಸ್",
+        "en": "Srinivas"
+      },
+      "date": "2021-11-08",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ ಹಸಿವಿನ ಅನುಭವದ ಮನೆಯಂಗಳದಲ್ಲಿ ಕಲಿಯುವ ಪಾಠ ಬಹು ದೊಡ್ಡದು. ಅದರಲ್ಲೂ ಬಡತನದ ನೆರಳಿನ ಹಸಿವಿನ ಅನುಭವ ಕಲಿಸುವ ಪಾಠ ಮತ್ತೂ ಮೌಲಿಕವಾದುದು. ಬಾಲ್ಯದ ಬಣ್ಣ ಬಣ್ಣದ ಕನಸು ಕಾಣುವ ಕಂಗಳು, ಸದಾ ಮಗನ ಶ್ರೇಯಸ್ಸು ಬಯಸುವ ತಾಯಿ ಹೃದಯ , ಕುಡಿತವೇ ಮುಖ್ಯ ಉಳಿದೆಲ್ಲವೂ ಶೂನ್ಯ ಅಂಬೋ ಕುಡುಕ ತಂದೆ , ತನ್ನ ಪ್ರಿಯ ವಿದ್ಯಾರ್ಥಿಯ ಸುಪ್ತ ಪ್ರತಿಭೆ ಗುರುತಿಸುವ ಮತ್ತು ಅದಕ್ಕೆ ಪ್ರೋತ್ಸಾಹಿಸುವ ಮಾತೃ ಹೃದಯಿ ಶಿಕ್ಷಕಿ , ಮುದ್ದಾದ ತಂಗಿ -- ಹೀಗೆ ಪ್ರತಿ ಪಾತ್ರವೂ ತನ್ನದೇ ಮಾತುಗಳಿಂದ ಪ್ರೇಕ್ಷಕರ ಮನದಾಳಕ್ಕೆ ಇಳಿಯುತ್ತವೆ.\nಆದರೆ, ಆ ಎಲ್ಲ ಪಾತ್ರಗಳ ಧ್ವನಿ ಮಾತ್ರ ಪಾಪಣ್ಣಿದು.\nಹೌದು .ಇದೊಂದು ಏಕವ್ಯಕ್ತಿ ರಂಗ ಪ್ರಯೋಗ. ಡಾ.ಬೇಲೂರು ರಘುನಂದನರವರ ರಚನೆ ಈ ನಾಟಕ ಏಕವ್ಯಕ್ತಿ ಪ್ರದರ್ಶನದ ನಾಟಕ.\nನಾಟಕದ ಪ್ರಮುಖ ಪಾತ್ರಧಾರಿ ಗೋಕುಲ ಸಹೃದಯ.\nಆತನ ಹೆಸರಿನಷ್ಟೇ ಅಭಿನಯವೂ ಆಕರ್ಷಣೀಯ.\nವಯಸ್ಸು ಇನ್ನೂ ಹತ್ತು , ಐದನೇ ತರಗತಿಯ ವಿದ್ಯಾರ್ಥಿ.\nಸರಿ ಸುಮಾರು ಒಂದು ಗಂಟೆ ಹತ್ತು ನಿಮಿಷಗಳ ಕಾಲ ಎಲ್ಲಾ ಪಾತ್ರಗಳೂ ತಾನೇ ಆಗಿ , ಆಯಾ ಪಾತ್ರಗಳ ಭಾವಕ್ಕೆ ತಕ್ಕಂತೆ ಧ್ವನಿಯ ಏರಿಳಿತ , ಭಾವನೆಗಳ ಸುತ್ತಾಟ , ಅಳು, ನಗು, ವಿಷಾದ, ಖುಷಿ, ಉಲ್ಲಾಸ , ಹಾಡು , ನೃತ್ಯ ಹೀಗೆ ಹಲವು ಭಾವನೆಗಳನ್ನು ಒಂದಿಷ್ಟು ತೂಕ ತಪ್ಪದಂತೆ ಸಂಪೂರ್ಣ ನಾಟಕವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ದಡ ತಲುಪಿಸಿದ ಪರಿ ಅನನ್ಯ, ಅಮೋಘ .\nಬಹಳ ದಿನಗಳ ಬಳಿಕ ಕಾಫಿ ನಾಡು ಚಿಕ್ಕಮಗಳೂರಿನ ಸಹೃದಯ ಕಲಾ ರಸಿಕರ ಪ್ರಯತ್ನದಲ್ಲಿ ಮೂಡಿ ಬಂದ ಏಕ ವ್ಯಕ್ತಿ ರಂಗ ಪ್ರಯೋಗ “ ಚಿಟ್ಟೆ “ .\nರಚನೆ : ಬಾ.ಬೇಲೂರು ರಘುನಂದನ್\nನಿರ್ದೇಶನ, ಸಂಗೀತ , ವಿನ್ಯಾಸ : ಕೃಷ್ಣಮೂರ್ತಿ ಕವತ್ತಾರ್\nಟಿ.ವಿ. , ಮೊಬೈಲ್ , ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಕಳೆದು ಹೋಗಿರುವ ಇಂದಿನ ಮಕ್ಕಳಿಗೆ ಇದೊಂದು ದಾರಿದೀಪ. ರಂಗಪ್ರಯೋಗಗಳಿಂದ ವಿಮುಖರಾಗಿರುವ ಯುವಜನತೆಗೆ ಪ್ರೇರಣಾ ಶಕ್ತಿಯಾಗಿ ಈ ರಂಗಪ್ರಯೋಗ ನಿಲ್ಲುತ್ತದೆ . ಕಲ್ಕಟ್ಟೆ ಪುಸ್ತಕ ಮನೆ, ಯುರೆಕಾ ಅಕಾಡೆಮಿ, ವಿಶ್ವ ಮಾನವ ಎಜುಕೇಷನ್ ಟ್ರಸ್ಟ್, ಕಲ್ಯಾಣ ನಗರ ಸಾಹಿತ್ಯ ವೇದಿಕೆ. ಇವುಗಳ ಆಶ್ರಯದಲ್ಲಿ ನಡೆದ ಈ ಏಕವ್ಯಕ್ತಿ ರಂಗ ಪ್ರಯೋಗ “ ಚಿಟ್ಟೆ ಬಹು ದಿನಗಳ ಬಳಿಕ ನಮ್ಮೂರಿನ ಕಲಾ ರಸಿಕರ ಮನತಣಿಸಿತು.\n“ಬೆಳೆಯುವ ಸಿರಿ ಮೊಳಕೆಯಲ್ಲಿ “ ಎಂಬ ಗಾದೆ ಮಾತಿಗೆ ತಾಜಾ ಹಾಗೂ ಗಟ್ಟಿಯಾದ ಉದಾಹರಣೆ “ ಗೋಕುಲ ಸಹೃದಯ” .\nಅಭಿನಂದನೆಗಳು ಗೋಕುಲ, ಅಭಿನಂದನೆಗಳು ಡಾ.ಬೇಲೂರು ರಘುನಂದನ್ ತುಂಬು ಹೃದಯದ ಧನ್ಯವಾದಗಳು. ನೀವು ನಮ್ಮೂರಿಗೆ ಬಂದು ಕಲಾ ರಸಿಕರ ಮನತಣಿಸಿದ್ದಕ್ಕೆ.",
+        "en": "The lesson that Chitte learns in the courtyard of the experience of hunger is very big, and the lesson taught by hunger in the shadow of poverty is even more valuable. Eyes that dream colourful childhood dreams, a mother's heart that always wants her son's welfare, a drunkard father for whom drink is everything and all else zero, a motherly teacher who recognises her dear student's hidden talent and encourages it, a cute little sister: each character enters the depths of the audience's hearts with its own words. But the voice of all of them is Papanni's alone.\nYes, it is a solo stage production, written by Dr. Beluru Raghunandan. The lead actor is Gokula Sahrudaya. His acting is as attractive as his name. He is only ten, a fifth standard student. For about an hour and ten minutes he becomes every character himself, with his voice rising and falling to each character's feeling, with the whirl of emotions, tears, laughter, sorrow, joy, exuberance, song and dance, and he carried the whole play to the shore without losing his balance. The way he did it is unique and superb.\nAfter a long time, a solo stage production came to the coffee country of Chikkamagaluru through the efforts of art lovers: \"Chitte\". Writing: Dr. Beluru Raghunandan. Direction, music, design: Krishnamurthy Kavattar. For today's children lost in TV, mobiles and social media, this is a guiding light. It stands as a source of inspiration for the young people who have turned away from theatre. Held under the auspices of Kalkatte Pustaka Mane, Eureka Academy, Vishwa Manava Education Trust and Kalyana Nagar Sahitya Vedike, this solo production pleased the art lovers of our town after a long time. \"A rich harvest is seen in the sprout\": Gokula Sahrudaya is a fresh and solid example of this proverb. Congratulations Gokula, congratulations Dr. Beluru Raghunandan, and heartfelt thanks for coming to our town and pleasing the art lovers."
+      },
+      "role": {
+        "kn": "ಚಿಕ್ಕಮಗಳೂರು",
+        "en": "Chikkamagaluru"
+      }
+    },
+    {
+      "id": "r28",
+      "play": "Chitte",
+      "who": {
+        "kn": "ರಾಜ್ ಗುರು",
+        "en": "Raj Guru"
+      },
+      "date": "2021-12-01",
+      "t": {
+        "kn": "ಒಬ್ಬ ಸಣ್ಣ ವಯಸ್ಸಿನ ಹುಡುಗ ಒಂದು ಗಂಟೆಗಳ ಕಾಲ ವೇದಿಕೆಯಲ್ಲಿ ಇಡೀ ಸಮೂಹವನ್ನು ಹಿಡದಿಡೋದು ಅಂದ್ರೆ ತಮಾಷೆಯ ವಿಷಯವಲ್ಲ. ಸ್ಟೇಜ್ ನಲ್ಲಿ ನಿಂತು 10 ನಿಮಿಷ ಜನರನ್ನ “ಎಂಗೇಜ್” ಮಾಡಿ ಅಂದ್ರೆ ಕಾಲು ನಡಗುತ್ತೆ. ಅಂತದ್ರಲ್ಲಿ ಲೆಕ್ಕ ಹಾಕಿ ಒಂದು ಘಂಟೆ....” ಚಿಟ್ಟೆ “ ಅನ್ನೋ ನಾಟಕದ ಮೂಲಕ ನಿಮ್ಮ ಮನ ಕಲಕುವಂತೆ ದೃಶ್ಯ ಕಟ್ಟಿಕೊಡಲಿದ್ದಾನೆ” ಗೋಕುಲ ಸಹೃದಯ” ಇಂದು ಸಂಜೆ 6.00 ಗಂಟೆಗೆ ಒಬ್ಬನೇ ವೇದಿಕೆ ನಡೆಸುವ ಮಹಾನ್ ಪ್ರತಿಭೆ ಇವತ್ತಾದ್ರು ಬನ್ನಿ....ಬೇಲೂರು ರಘುನಂದನ್ ಅವರ ರಚನೆ : ಚಿಟ್ಟೆ...ಕವತ್ತಾರ್ ಸರ್ ನಿದೇ೯ಶನ ದಲ್ಲಿ…",
+        "en": "It is no joke for a small boy to hold an entire crowd on stage for an hour. Ask anyone to stand on a stage and engage people for ten minutes and their legs will shake. Now count: one hour. Through the play \"Chitte\", Gokula Sahrudaya will build scenes that stir your heart. Today at 6:00 in the evening, a great talent who carries the stage alone. Come at least today. Written by Beluru Raghunandan: Chitte, directed by Kavattar sir."
+      }
+    },
+    {
+      "id": "r29",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಜೋಗೇಶ್, ಎಲ್.ಐ.ಸಿ.",
+        "en": "Jogesh, LIC"
+      },
+      "date": "2021-12-01",
+      "t": {
+        "kn": "ತುಂಬಾ ಚೆನ್ನಾಗಿತ್ತು.\nತುಂಬಾ ಆನಂದವಾ ಯ್ತು. ಹಾಗೆ ಕಣ್ಣೀರು ಬಂತು.\nಅಪ್ಪನ ನಾಟಕಕ್ಕೆ ಮಗ ಜೀವ ತುಂಬಿದ್ದ, ಕೊನೆಯಲ್ಲಿ ತಂದೆಯ ಭಾವುಕ ಅಪ್ಪುಗೆಯಲ್ಲಿ ಮಿಂದ ಪಾಪಣ್ಣ ನ ನೋಡಿ ನಾವು ಭಾವುಕ ರಾದೆವು. ಗೋಕುಲ್ ಸಹೃದಯಿ ಕರುನಾಡ ಸಹೃದಯ ಗಳನ್ನು ಗೆದ್ದಿದ್ದಾನೆ.... ಎಷ್ಟೋ ಮನೆಗಳ ನಿಜವಾದ ಕಥೆಗೆ ನಾಟಕದ ರೂಪ ಕೊಟ್ಟಿದ್ದೀರಿ, ತುಂಬಾ ಚೆನ್ನಾಗಿತ್ತು..... ಚಪ್ಪಾಳೆಯ ಹೊರತಾಗಿ ಇನ್ನೇನನ್ನೂ ಹೇಳದ ಸ್ಥಿತಿ ಅಲ್ಲಿತ್ತು. ತುಂಬಾ ಧನ್ಯವಾದಗಳೊಂದಿಗೆ., ತುಂಬು ಹೃದಯದ ಅಭಿನಂದನೆಗಳು",
+        "en": "It was very good. It gave great joy, and tears came too. The son gave life to the father's play, and we became emotional seeing Papanna bathed in his father's emotional embrace at the end. Gokul Sahrudayi has won the hearts of Karnataka. You have given theatrical form to the true story of so many homes, and it was very good. There was nothing to say except applause. With many thanks and heartfelt congratulations."
+      }
+    },
+    {
+      "id": "r30",
+      "play": "Chitte",
+      "who": {
+        "kn": "ರವಿ ವಿಠ್ಠಲ ಆಲಬಾಳ",
+        "en": "Ravi Vitthal Alabala"
+      },
+      "date": "2021-12-02",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆಗೆ ಹಲವು ಬಣ್ಣ, ಆದರೆ ಚೆಟ್ಟೆಯಂಥ ಮಗು ಮನಸ್ಸಿಗೆ ಹಲವು ಬಣ್ಣದ ಜೊತೆಗೆ ಹಲವು ಕನಸು, ಹಲವು ವಿಚಾರ ಜೊತೆಗೊಂದಿಷ್ಟು ಪ್ರಶ್ನೆಗಳು ಒಟ್ಟಿಗೆ ಹುಟ್ಟಿ ರೆಕ್ಕೆಬಿಚ್ಚಿಕೊಂಡು ಹಾರಲು ಶುರು ಹಚ್ಚಿಕೊಳ್ಳುತ್ತವೆ\nಈ ಎಲ್ಲ ರೂಪಾಂತರಗಳ ಭಾಗವೇ ಪ್ರತಿಭಾನ್ವಿತ ಬಾಲನಟ ಗೋಕುಲಸಹೃದಯ ಅಭಿನಯದ ಚಿಟ್ಟೆ .\nಅತ್ಯದ್ಭುತ ನಟನೆಯ ಜೊತೆಗೆ ಇವರು ಕೊಡುವ ಪ್ರತಿಯೊಂದು ದೃಶ್ಯ ಸಂದೇಶಗಳು ಮನಸ್ಸಿಗೆ ನಾಟದೇ ಇರದು.\nಆ ಮಗುಮನಸ್ಸಿನಲ್ಲಿರುವ ಹಂಬಲ,ಮೂಡುವ ಬಯಕೆಗಳು\nಅದನ್ನು ಹಾಗೇ ಎದೆಯೊಳಗೆ ಹುದುಗಿಟ್ಟು ಒದ್ದಾಡುವ ಪರಿ ಕಲ್ಪನೆಗೂ ನಿಲುಕಲಾಗದು\nಹಿರಿಯರು ಮಗುವಿನಾಸೆಗೆ ಮತ್ತು ಒಂದಿಷ್ಟು ವಿಷಯಗಳಿಗೆ ಅಡ್ಡಿಯಾದಾಗ ಆ ಮಗುವಿನ ಮನಸ್ಸು ಅದೆಷ್ಟು ನೋಯಬೇಡ ?\nಚಿಟ್ಟೆ ಅದೆಷ್ಟು ಸೂಕ್ಷ್ಮ ವೋ ಮಗುವಿನ ಮನಸ್ಸೂ ಸಹ ಚಿಟ್ಟೆ ಯಷ್ಟೇ ಸೂಕ್ಷ್ಮ ಎಂಬುದನ್ನು ಹೋಲಿಸುವಲ್ಲಿ ಈ ಚಿಟ್ಟೆ ನಾಟಕ ಯಶಸ್ವಿಯಾಗಿದೆ.\nಬಾಲನಟ ಗೋಕುಲಸಹೃದಯ ಇವರ ಏಕಪಾತ್ರಾಭಿನಯವಂತೂ ನೋಡುವ ಮನಸ್ಸುಗಳನ್ನು ಮಂತ್ರಮುಗ್ಧರನ್ನಾಗಿಸುತ್ತಾರೆ ,ಇವರ ಅಭಿನಯ,ಸಂಗತಿಗೆ ತಕ್ಕಹಾಗೆ ಇವರು ತೋರುವ ಮುಖದ ಭಾವಗಳನ್ನು ನೋಡುವ ಕಣ್ಣುಗಳಿಗೆ ಒಂದು ಕ್ಷಣ ವಾವ್ ಎನ್ನದೇ ಇರಲಾರವು .ಅಷ್ಟು ಸುಂದರ ಅಭಿನಯ ಮಾಡಿದ ಗೋಕುಲಸಹೃದಯಗೆ ವಿಶೇಷ ಅಭಿನಂದನೆಗಳು. ಮತ್ತಷ್ಟು ವಿಭಿನ್ನ ನಾಟಕಗಳು ತಮ್ಮ ಅಭಿನಯದ ಮೂಲಕ ಬರುವಂತಾಗಲಿ,ಜನಮನಗಳನ್ನು ತಲುಪುವಂತಾಗಲಿ ಎಂದು ಶುಭ ಹಾರೈಸುವೆ.\nಗೋಕುಲ ಸಹೃದಯಗೆ ಬೆಂಬಲ ವಾಗಿ ನಿಂತಿರುವ ಮತ್ತು ಈ ನಾಟಕವು ನೈಜ ಚಿತ್ರಣಗಳನ್ನು ಆಕರ್ಷಕವಾಗಿ ತೋರಿಸುವಂತೆ ಶ್ರಮಿಸಿದ ಕಲಾ ತಂಡಕ್ಕೆ ಅಭಿನಂದನೆಗಳು ...\nಈ ಎಲ್ಲಾ ಯಶಸ್ವಿಯ ಮೂಲ ಶಕ್ತಿ (BACK BONE) ಗುರುಗಳಾದ ಬೇಲೂರು ರಘುನಂದನ್ ಸರ್ ಕುರಿತು ಮಾತನಾಡಲು ಪದಗಳೇ ಇಲ್ಲ ,ಮುಟ್ಟಿದ್ದೆಲ್ಲವೂ ಚಿನ್ನ ಎಂಬಂತೆ ಇವರು ಪ್ರದರ್ಶಿಸಿದ ಅನೇಕ ನಾಟಕಗಳಾಗಿರಬಹುದು ಅಥವಾ ಇವರ ನೇತ್ರತ್ವದಲ್ಲಿ ನಡೆದ ಸಾಹಿತ್ಯದ ಕಾರ್ಯಕ್ರಮಗಳೆಲ್ಲವೂ ಯಶಸ್ವಿಯಾಗಿ ಜನಮಾನಸದಲ್ಲಿ ಸದಾ ಉಳಿದುಕೊಂಡಿವೆ,\nಇವರ ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಇವರ ರಚನೆಯ ನಾಟಕಗಳು ಸದಾ ಕನ್ನಡಿಗರ ಮನಸ್ಸನ್ನು ಗೆಲ್ಲಿಸುತ್ತಿರಲಿ ಎಂದಷ್ಟೇ ಹಾರೈಸಬಲ್ಲೆವು ನಾವು.",
+        "en": "A butterfly has many colours, but the mind of a child like a butterfly has many colours, many dreams, many thoughts and a few questions, all born together and spreading their wings to fly. Chitte, starring the talented child actor Gokula Sahrudaya, is part of all these transformations.\nBesides the wonderful acting, every visual message he gives is bound to touch the heart. The longing in that child's mind, the desires that arise, and the way he struggles to keep them hidden in his chest are beyond imagination. How much must a child's mind hurt when elders get in the way of a child's wishes! The play succeeds in comparing the two: as delicate as a butterfly is, a child's mind is just as delicate.\nGokula Sahrudaya's solo performance mesmerises those who watch, and no eye can help saying \"Wow\" at the expressions on his face. Special congratulations to Gokula Sahrudaya for such beautiful acting. I wish that more varied plays come through your acting and reach people's hearts. Congratulations to the art team that stood by Gokula Sahrudaya and worked so that the play shows real images attractively.\nAbout the backbone of all this success, my guru Beluru Raghunandan sir, there are no words. Whether it is the many plays he has staged or the literary events held under his leadership, everything he touches turns to gold and stays in people's minds. We can only wish that his programmes and his plays always keep winning the hearts of Kannadigas."
+      }
+    },
+    {
+      "id": "r31",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಸಂಯುಕ್ತ ಪುಲಿಗಲ್",
+        "en": "Samyukta Puligal"
+      },
+      "date": "2021-12-02",
+      "t": {
+        "kn": "ಸಾರ್ಥಕ ದಿನ!\nಶಂಕರನಾಗ್ ನಾಟಕೋತ್ಸವದ ‘ಅನು ಸಂಧಾನ’ ವಿಶೇಷ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಲಲಿತ ಸಿದ್ದಬಸವಯ್ಯ ಮೇಡಂ ಅವರ ಅತ್ಯುತ್ತಮ ಪದ್ಯ (ವಕ್ರೀಭವನ) ವಾಚನ ಮಾಡುವ, ಅದೇ ಪದ್ಯದ ವಿಭಿನ್ನ ಪ್ರಕಾರಗಳ (ನಟನೆ, ಗಾಯನ, ಯಕ್ಷಗಾನ, ನೃತ್ಯ!) ಪ್ರಯೋಗಗಳನ್ನೂ ನೋಡುವ ಸದವಕಾಶ ಇಂದು ನನ್ನದಾಗಿತ್ತು. ನಮ್ಮ ಮಾತುಗಳೇ ಎನಿಸುವಷ್ಟು ಪ್ರತಿ ಮಹಿಳೆಗೂ ಹತ್ತಿರವಾಗುವಂತಹ ಇಂತಹ ಪದ್ಯವನ್ನು ಆಯ್ಕೆ ಮಾಡಿದ್ದು ಮಿಸ್ಟರ್ ಸಹ್ಯಾದ್ರಿ.\nಅದ್ಭುತ ಕಾರ್ಯಕ್ರಮದ ಸಂಭ್ರಮವನ್ನು ಮುಗಿಸಿ ನಂತರ ಕರುಳಕೂಗು ಕೇಳಿ ಹೊರಡುವಷ್ಟರಲ್ಲಿ “ನಾಟಕ ನೋಡಿಕೊಂಡು ಹೋಗಿ” ಎಂದರು ಬೇಲೂರು ಮೇಷ್ಟ್ರು! ನಾಟಕೋತ್ಸವದ ಮುಂದಿನ ಕಾರ್ಯಕ್ರಮ ‘ಚಿಟ್ಟೆ’ ನಾಟಕ ಪ್ರದರ್ಶನವಾಗಿತ್ತು.\n“ಮಗು ಕಾಯ್ತಿದೆ ಸಾರ್” ಎಂದು ಎಳೆದ ರಾಗಕ್ಕೆ ಹತ್ತು ನಿಮಿಷ ಕೊಡಿ ಎಂದರು ಮೇಷ್ಟ್ರು.\nಆಗಲಿ ಎಂದು ಕೂತೆ... ಅಷ್ಟೆ...\nಸಮಯ ಕಳೆದದ್ದು ತಿಳಿಯಲೇ ಇಲ್ಲ!\nಬೇಲೂರು ರಘುನಂದನ್ ವಿರಚಿತ ನಾಟಕ ‘ಚಿಟ್ಟೆ’ಯ ಏಕವ್ಯಕ್ತಿ ಪ್ರದರ್ಶನ ಮಾಡಿದ್ದು ಅವರ ಮಗನಾದ ಗೋಕುಲನೇ. ಮೇಷ್ಟ್ರ ಕಥೆಯೇ ಕಾಡುವಂಥದ್ದು. ಅದನ್ನು ಗೋಕುಲ ಅತ್ಯುತ್ತಮವಾಗಿ ಗ್ರಹಿಸಿ ಪ್ರದರ್ಶಿಸಿದ್ದ. ಹಸಿವು, ಬಡತನ, ನೋವು, ದುಃಖಗಳ ನಡುವೆ ಚಿಟ್ಟೆ, ನದಿ ನೀರಿನ ಮೂಲಕ ಮುಗ್ಧ, ಚಿಟ್ಟೆಯಷ್ಷೇ ನವುರಾದ ಮಗುವಿನ ಉತ್ಸಾಹಭರಿತ ಮಾತುಗಳು ನನ್ನನ್ನು ಕರಗಿಸಿಬಿಟ್ಟವು. ಕೃಷ್ಣಮೂರ್ತಿ ಕವತ್ತಾರ್ ಅವರ ನಿರ್ದೇಶನದ ವಿಶೇಷತೆ ರಂಗಸಜ್ಜಿಕೆ, ನಟನೆಗಳಲ್ಲಿ ಕಂಡು ಬರುತ್ತಿತ್ತು. ಶಂಕರನಾಗ್ ನಾಟಕೋತ್ಸವದ ಮೂಲಕ ಈ ನಾಟಕವು ತನ್ನ 25ನೇ ಪ್ರದರ್ಶನವನ್ನು ಕಂಡಿತ್ತು.\nಹತ್ತು ವರ್ಷದ ಆ ಹುಡುಗನಲ್ಲಿ ಎಂತಹ ಪ್ರಬುದ್ಧ ನಟ ಅಡಗಿ ಕೂತಿದ್ದನೆಂದರೆ ಅವನ ಮಾತು, ನಟನೆ, ಹಾವಭಾವಗಳಿಂದ ನನ್ನ ಕಣ್ಣು ಪಸೆಯಾಡಿತ್ತು. ಕ್ಷಣಗಳಲ್ಲಿ ಸಂತಸದ ನಗು, ಇದ್ದಕ್ಕಿದ್ದಂತೆಯೇ ಗಂಭೀರಗೊಳ್ಳುವ ಮುಖದಲ್ಲಿ ಅಡಗಿರುವ ನೋವು, ಹಸಿವು, ಸಂಕಟಗಳ ಅಭಿವ್ಯಕ್ತಿ... ಮತ್ತೆ ತಕ್ಷಣವೇ ಮುಗ್ಧ ನಗು ಸಂಭ್ರಮ... ಎಲ್ಲವನ್ನೂ ಅದೆಷ್ಟು ಚೆನ್ನಾಗಿ ಪಳಗಿದ ನಟನಂತೆ ಅಭಿನಯಿಸಿದ್ದ.\nಈ ಸಂಭ್ರಮದಲ್ಲಿ ಭಾಗಿ ಆಗಿದ್ದಕ್ಕೆ ನನಗೆ ಖುಷಿ\nನನ್ನನ್ನು ಭಾಗವಾಗಿಸಿಕೊಂಡಿದ್ದಕ್ಕೆ ನಯನಾ, ರಾಜಗುರು ಮತ್ತು ತಂಡದವರಿಗೆ ಧನ್ಯವಾದ.",
+        "en": "A day well spent!\nAt the 'Anu Sandhana' special programme of the Shankar Nag Theatre Festival, I got the chance to hear Lalitha Siddabasavaiah madam's excellent poem (Vakribhavana) recital, and to see the same poem performed in different forms (acting, singing, Yakshagana, dance!). It was Mr Sahyadri who chose such a poem, one so close to every woman that it feels like our own words.\nAfter that wonderful programme, as I was leaving after listening to 'Karulakoogu', Beluru master said, \"Please watch the play before you go!\" The next item in the festival was the staging of 'Chitte'. \"The child is waiting, sir,\" I said, drawing out the words, and master asked for just ten minutes. I sat down... and that was all. I did not realise how the time passed!\nThe solo performance of the play 'Chitte', written by Beluru Raghunandan, was done by his own son Gokula. Master's story is a haunting one, and Gokula grasped it superbly and performed it. Amid hunger, poverty, pain and sorrow, the excited words of an innocent child as delicate as a butterfly, spoken through the butterfly and the river water, melted me. The special quality of Krishnamurthy Kavattar's direction showed in the stage design and the acting. Through the Shankar Nag Theatre Festival, this play completed its 25th performance.\nWhat a mature actor was hiding in that ten-year-old boy! My eyes grew moist at his speech, his acting and his expressions. In moments there was a joyful laugh, then suddenly the pain, hunger and anguish hidden in a serious face, then again an innocent laugh and joy. He performed it all as well as a seasoned actor. I am happy to have been part of this celebration, and I thank Nayana, Rajaguru and the team for making me a part of it."
+      }
+    },
+    {
+      "id": "r32",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಬಿ.ಎಸ್. ವಿದ್ಯಾರಣ್ಯ",
+        "en": "B. S. Vidyaranya"
+      },
+      "date": "2021-12-03",
+      "t": {
+        "kn": "ಅಭಿನಂದನೆಗಳು ಪ್ರತಿಭಾಶಾಲಿಯ ಹೊಸ ದಾಖಲೆ. ಹೊಸ ಅರಿವಿನ, ಹೊಸ ರಂಗ ಸಾಧ್ಯತೆಗಳ ಹೊಸ ಮಜಲಿನ ವಿಸ್ತಾರ.",
+        "en": "Congratulations. A new record by a talented one. A new expansion of new awareness and new theatre possibilities."
+      }
+    },
+    {
+      "id": "r33",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಚಂದ್ರಿಕಾ ಪುರಾಣಿಕ್",
+        "en": "Chandrika Puranik"
+      },
+      "date": "2021-12-03",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ ಮತ್ತು ತಂಡಕ್ಕೆ ಹಾರ್ದಿಕ ಅಭಿನಂದನೆಗಳು ಸರ್ ರಂಗಭೂಮಿಯ ಮೇಲೆ ಹೊಸ ಇತಿಹಾಸವನ್ನು , ಭರವಸೆಯನ್ನು ಮೂಡಿಸಿದ್ದಾನೆ ನಮ್ಮ ಪುಟ್ಟ ಪ್ರತಿಭಾನ್ವಿತ ಕಲಾವಿದ ಗೋಕುಲ್ ಸಹೃದಯ .....ನಿಮ್ಮ ಮಗ ದಾಖಲೆಗಳನ್ನು ಸೃಷ್ಟಿಸುವಲ್ಲಿ ನಿಮ್ಮನ್ನೂ ಮೀರಿಸುವನು ಸರ್ ....ನಾಡಿನ ಹೆಮ್ಮೆ ನಮ್ಮ ಚಿಟ್ಟೆ...",
+        "en": "Heartfelt congratulations to Chitte and the team, sir. Our little talented artist Gokula Sahrudaya has created new history and new hope in theatre. Your son will outdo even you in creating records, sir. Our Chitte, the pride of the land."
+      }
+    },
+    {
+      "id": "r34",
+      "play": "Chitte",
+      "who": {
+        "kn": "ರವಿಶಂಕರ್",
+        "en": "Ravishankar"
+      },
+      "date": "2021-12-03",
+      "t": {
+        "kn": "ಹೌದು ಸರ್ ನಮಗೂಕೂಡ ಕಣ್ಣು ತುಂಬಿಬಂತು ನಮ್ಮ ಬಾಲ್ಯವು ಕೂಡ ನಮಗೆ ನೆನಪಾಯಿತು,ಚಿಟ್ಟೆ ನಾಟಕವು ಎಲ್ಲಾ ಬಡವರ ಹಳ್ಳಿಗಾಡಿನ ಮಕ್ಕಳ ಜೀವನ ಚರಿತ್ರೆ ಎಂದು ಹೇಳಿದರೆ ತಪ್ಪಾಗಲಾರದು ಏಕೆಂದರೆ ನಮ್ಮ ಹಳ್ಳಿಗಾಡಿನಲ್ಲಿ ಇಂದಿಗೂಕೂಡ ಇಂತಹ ಮಕ್ಕಳು ಇದ್ದಾರೆ,ಈ ಚಿಟ್ಟೆ ನಾಟಕವು ಸಮಾಜದಲ್ಲಿರುವ ದುರ್ಬಲತೆಯನ್ನು ಹೇಳುತ್ತದೆ...ಈ ಚಿಟ್ಟೆ ನಾಟಕವನ್ನು ಪ್ರದರ್ಶನ ಮಾಡುವುದಕ್ಕೆ ಕಾರಣಿಬೂತರಾದ ನಿಮಗೆ ತುಂಬ ಹೃದಯದ ಧನ್ಯವಾದಗಳು.",
+        "en": "Yes sir, our eyes filled with tears too, and our own childhood came back to us. It would not be wrong to say that Chitte is the life story of all poor village children, because such children still exist in our villages even today. Chitte speaks of the weaknesses in society. Heartfelt thanks to you, who made it possible to stage Chitte."
+      }
+    },
+    {
+      "id": "r35",
+      "play": "Chitte",
+      "who": {
+        "kn": "ರಕ್ಷಿತ್ ದೇವರಾಜ (ದೇವಜ)",
+        "en": "Rakshit Devaraja (Devaja)"
+      },
+      "date": "2021-12-09",
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ, ಮೊಟ್ಟೆಯೊಂದು ಮರಿಯಾಗಿ, ಸಣ್ಣಗೆ ತೆವಳಿ, ಉದ್ದವಾಗಿ, ದಪ್ಪವಾಗಿ ಮತ್ತೆ ಗೂಡು ಕಟ್ಟಿ ಚಿಟ್ಟೆಯಾಗಿ ಬದಲಾಗುವ ಕ್ರಮ ರೂಪಾಂತರ ಇಂಗ್ಲಿಷ್ನಲ್ಲಿ Metamorphosis ಇದು ಜೀವಕ್ರಿಯೆ. ಇಲ್ಲೊಂದು ಚಿಟ್ಟೆ ರಂಗದ ಮೇಲೆ ಅರಳಿ ನಿಂತಿದೆ ಕಾವ್ಯ ಕುಸುರಿಗೆ ಜೀವದನಿಯಾಗಿದೆ, ರಂಗಶಕ್ತಿಗೆ ವಾಹಕವಾಗಿದೆ ಈ ಪುಟ್ಟ ಚಿಟ್ಟೆಯ ಹೆಸರು ಗೋಕುಲ ಸಹೃದಯ.\nಒಂದು ಮಹಾವೃಕ್ಷದ ಮೂಲ ಒಂದು ಚಿಕ್ಕ ಬೀಜವಂತೆ. ಬೇಲೂರು ರಘುನಂದನ್ ತಮ್ಮ ಜೀವನಾನುಭವ, ಕಾವ್ಯ ಪ್ರೀತಿ, ಜೀವ ಪರತೆಯನ್ನು ರಂಗ ಪಠ್ಯವಾಗಿಸಿದ್ದಾರೆ ಅದನ್ನು ನಾಡಿನ ರಂಗ ದಿಗ್ಗಜ ಕೃಷ್ಣಮೂರ್ತಿ ಕವತಾರ್ ನಿರ್ದೇಶಿಸಿದ್ದಾರೆ. ಗೋಕುಲನಿಗೆ ಜನ್ಮ ನೀಡಿರುವ ರಘುನಂದನ್ ರಂಗಕ್ಕೆ ಪರಿಚಯಿಸಿ ಮುಂದೊಂದು ದಿನ ಮಹಾವೃಕ್ಷವಾಗುವ ಅಸೀಮ ಶಕ್ತಿಯ ಕನಸಿನ ಚಿಲುಮೆಗೆ ನೀರೇರಿದಿದ್ದಾರೆ, ಧಾತುವಾಗಿದ್ದಾರೆ.\nನಟನೆ ಸಹಜವಲ್ಲ ಸಹಜತೆಯತ್ತ ನಡೆಯುವುದು ನಟನೆ ಎಂಬುದು ಕವತಾರ್ ಸರ್ ಹೇಳಿಕೊಟ್ಟ ಪಾಠ, ಅದರಂತೆಯೇ ಇಲ್ಲಿ ಗೋಕುಲ ತನ್ನದಲ್ಲದ ಪಾತ್ರವನ್ನು ಎಷ್ಟು ಸೊಗಸಾಗಿ ಅಭಿನಯಿಸಿದ್ದಾನೆ ಎಂದರೆ ನಾವು ನೋಡುವ ಕೆರೆ ಅದು ಕೆರೆಯಲ್ಲ,ಚಿಟ್ಟೆ ಚಿಟ್ಟೆಯಲ್ಲ ಆದರೆ 1 ಗಂಟೆಯ ಸಮಯ 10 ವರ್ಷದ ಈ ಬಾಲಕ ನಮ್ಮ ಬಾಲ್ಯಕ್ಕೆ, ಆಡಿ ಬೆಳೆದ ಕೆರೆಯಂಗ ಗಳಕ್ಕೆ, ಹಿಡಿಯಲು ಪ್ರಯತ್ನಿಸಿದ ಚಿಟ್ಟೆಗಳ ಗುಂಪಿನ ಸಾಮ್ರಾಜ್ಯಕ್ಕೆ ಕರೆದೊಯ್ಯುತ್ತಾನೆ.\nActing is reacting ಅಭಿನಯದ ಮೂಲವಿರುವೆದೆ ಸಂವಾದಿ ಕ್ರಿಯೆಯಾಗಿ. ಇಲ್ಲಿ ಗೋಕುಲನಿಗೆ ಇರುವ ಮಿತಿಯೆಂದರೆ ಏಕ ವ್ಯಕ್ತಿ ಅಭಿನಯ ಯಾವುದೇ ಸಹನಟರಿಲ್ಲ, ಆ ಮಿತಿಯನ್ನು ಮೀರಿ ಗೋಕುಲ ಪ್ರತಿ ಪ್ರೇಕ್ಷಕರನ್ನು ತನ್ನ ಚುಂಬಕ ಶಕ್ತಿಯಿಂದ ಸೆಳೆದುಕೊಳ್ಳುತ್ತಾನೆ, ತನ್ನ ಉಸಿರಿನ ಲಯಕ್ಕೆ, ಕಣ್ಣಿನ ನೋಟಕ್ಕೆ ಪ್ರೇಕ್ಷಕರೊಂದಿಗೆ ಸಂವಾದಿಯಾಗುತ್ತಾನೆ. ಪ್ರೇಕ್ಷಕರನ್ನು ಹಿಡಿದಿಟ್ಟು ತನ್ನ ಪಯಣದೊಂದಿಗೆ ಕರೆದೋಯ್ಯುವ ಶಕ್ತಿ ಎಳೆಯ ಗೆಳೆಯನಿಗೆ ಸಿದ್ದಿಸಿದೆ. ನಿಜಕ್ಕೂ ಇದೊಂದು ಬೆರಗು.\nಕವತಾರ್ ಸರ್ ನಿರ್ದೇಶನದ ಶಕ್ತಿಯಿರುವುದು ಅವರು ರಂಗಪರಿಕರಗಳನ್ನು ಬಳಸುವ ರೀತಿಯಲ್ಲಿ ಅದರೊಂದಿಗೆ ಹೇಳುವ ವಿಭಿನ್ನ ವಿಷಯದಲ್ಲಿ.ಕೆರೆಯನ್ನು ಕೇವಲ ಬೆಳಕಿನಲ್ಲಿ ತೋರಿಸಿ ಅದನ್ನು ಗೋಕುಲ ಅನುಭವಿಸುವ ರೀತಿ ನೋಡಿದರೆ,ಸುಳ್ಳನ್ನು ನಿಜ ಎಂದು ನಂಬಿಸುವವನು ಶ್ರೇಷ್ಠ ನಟ ಎಂಬ ಮಾತಿಗೆ ಪ್ರತ್ಯಕ್ಷ ಸಾಕ್ಷಿ ಸಿಕ್ಕುತ್ತದೆ. ಬಟ್ಟೆಯ ಕೊಡೆಯನ್ನು ಅವನು ಚಿಟ್ಟೆಯ ರೀತಿ ಅನುಭವಿಸುತ್ತಾನೆ, ಹಿಡಿದು ಸಂತಸ ಪಡುತ್ತಾನೆ, ಚಿಟ್ಟೆ ಹಿಡಿದಾಗ ಕೈಯಲ್ಲಿ ಉಂಟಾಗುವ ಅಂಟನ್ನು ಅಭಿನಯಿಸಿ ತೋರಿಸುತ್ತಾನೆ, ಇಲ್ಲಿ ಗೋಕುಲ ಅಭಿನಯಿಸುವುದಿಲ್ಲ ಅನುಭವಿಸುತ್ತಾನೆ, ಜೀವಿಸುತ್ತಾನೆ.\nಒಂದು ವಸ್ತು ವೇದಿಕೆಯಲ್ಲಿ ಇದೆ ಎಂದು ನಟ ನಂಬಿದರೆ ಪ್ರೇಕ್ಷಕನು ನಂಬುತ್ತಾನೆ ಆಗ ಆ ವಸ್ತು ಪಾತ್ರವಾಗುತ್ತದೆ ತನ್ನ ಇರುವಿಕೆಯನ್ನು ಸ್ಪಷ್ಟ ಪಡಿಸುತ್ತದೆ. ಹೀಗೆ material fantasy ಗಳಿಂದ ತುಂಬಿರುವ ಇಂದಿನ ಜೀವನದಲ್ಲಿ ಮತ್ತು ಅದನ್ನೇ ನಕಲು ಮಾಡುವ ಬೇರೆ ಬೇರೆ ಮಾಧ್ಯಮಗಳ ನಡುವೆ, ಗೋಕುಲ ನಂಬಿಕೆಗೆ ಜೀವ ಕೊಡುವ ಬರವಸೆಗೆ ಬಣ್ಣ ಕೊಡುವ ಪ್ರಪಂಚವನ್ನು ನಮ್ಮ ಮುಂದೆ ತೆರೆದಿಡುತ್ತಾನೆ. ಕವತಾರ್ ಸರ್ ರಂಗತರಭೇತಿಯಲ್ಲಿ ಹೇಳುವ ಮೂರು ಅಂಶಗಳು Conceive, Develop, Deliver ಯಾವುದೇ ಒಂದು ಪಾತ್ರ ನಮ್ಮೊಳಗೆ ಪ್ರವೇಶಿಸಬೇಕಾದರೆ ಒಂದು ಮಗುವಿನ ನಿಷ್ಕಲ್ಮಶ ಸ್ಥಿತಿ ಮೂಡಿದಾಗ ಪಾತ್ರ ನಮ್ಮಲ್ಲಿ ಬೆಳೆಯುತ್ತದೆ. ನಮ್ಮೊಳಗೆ ಬೆಳೆದು ರೂಪ ಪಡೆದು ವೇದಿಕೆಯ ಮೇಲೆ ಅನಾವರಣಗೊಳ್ಳುತ್ತದೆ\nರಘುನಂದನ್ ತಮ್ಮ ನೆನಪಿನ ತಿಜೋರಿಯಿಂದ ತೆಗೆದ ಕಥೆಯನ್ನು ಗೋಕುಲನಿಗೆ ನೀಡಿದ್ದಾರೆ, ಅದು ಗೋಕುಲನ ಅಂತರಂಗವನ್ನು ಪ್ರವೇಶಿಸಿ ರಂಗದ ಮೇಲೆ ಮುಖಾಮುಖಿಯಾಗಿ ನಮ್ಮ ಅಂತರಂಗವನ್ನು ಪ್ರವೇಶಿಸುತ್ತದೆ.\nಬಾಲ್ಯದಲ್ಲಿ ಒಬ್ಬ ತಂದೆ ಮಗನಿಗೆ ನೀಡಬಹುದಾದ ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ ಕಾಣಿಕೆಯಾಗಿ ಮತ್ತು ಲೇಖಕನಾಗಿ ಶಕ್ತಿಯುತ ರಂಗಪಠ್ಯವನ್ನು ನೀಡಿ ಗೆದ್ದಿದ್ದಾರೆ. ತಮ್ಮ ರಂಗ ಅನುಭವ ಮತ್ತು ಚಲನಶೀಲತೆಗೆ ಹೆಸರಾದ ಕವತಾರ್ ಸರ್ ಎಳೆಯನ ಮುಖೇನ ವಿಶಿಷ್ಟವಾದ ಜೀವಪರ ದನಿಯೊಂದನ್ನು ಕಟ್ಟಿಕೊಟ್ಟಿದ್ದಾರೆ.\nಕ್ರಿಯೆ, ಉದ್ದೇಶ, ಪರಿಣಾಮ ಈ ಮೂರು ರಂಗದ ಅಗತ್ಯಗಳು.ಗೋಕುಲ ರಂಗದ ಮೇಲೆ ನಡೆಸುವ ಕ್ರಿಯೆ ಲೇಖಕರ ಮತ್ತು ನಿರ್ದೇಶಕರ ಉದ್ದೇಶವನ್ನು ನೆರವೇರಿಸಿ ಒಂದು ಅದ್ಭುತ ಸಾತ್ವಿಕ ಪರಿಣಾಮವನ್ನು ಪ್ರೇಕ್ಷಕರಲ್ಲಿ ಮೂಡಿಸುತ್ತಾನೆ. ನಾಟಕ ನೋಡುವ ಪ್ರೇಕ್ಷಕ ಕೆರೆಯಾಗುತ್ತಾನೆ, ಚಿಟ್ಟೆಯಾಗುತ್ತಾನೆ, ಹಸಿವನ್ನು ಅನುಭವಿಸುತ್ತಾನೆ, ನಗೆಗಡಲಲ್ಲಿ ತೆಲುತ್ತಾನೆ, ಮತ್ತೆ ಬಾಲ್ಯಕ್ಕೆ ಮರಳುತ್ತಾನೆ.\nಅಕ್ಷರ ಸತ್ತು ದೃಶ್ಯ ಹುಟ್ಟಿದಾಗ ಒಂದು ಕೃತಿ ಹೆಚ್ಚು ಶಕ್ತಿ ಗೊಳ್ಳುತ್ತ ಹೋಗುತ್ತದೆ. ಲೇಖಕರ ಮನದ ಮಾತುಗಳು ನಿರ್ದೇಶಕರ ಕಲ್ಪನೆಯೊಂದಿಗೆ ಸಂಧಿಸಿ ನಟನ ಮುಖೇನ ಪ್ರೇಕ್ಷಕರ ಹೃದಯವನ್ನು ಸೇರಿ ಸಂವೇದೇನೆಯನ್ನು ಉಂಟು ಮಾಡುವುದನ್ನು ಗಮನಿಸಿದರೆ ಅಭಿನಯದಲ್ಲಿ ಅಡಗಿರುವ ವಿಜ್ಞಾನವನ್ನು ಅನುಭೂತಿಯನ್ನು ದಕ್ಕಿಸಿಕೊಳ್ಳಲು ಈ ಪುಟ್ಟ ಬಾಲಕ ಗಟ್ಟಿ ಹೆಜ್ಜೆಯನ್ನು ಇಟ್ಟಿದ್ದಾನೆ ಎಂಬ ಭರವಸೆ ಮೂಡಿದೆ.\nಎರಡು ಧೈತ್ಯ ಶಕ್ತಿಗಳ ಮಿಲನವಾಗಲು ನಿಯತಿಯಾಗಿರುತ್ತದೆ, ಅದು ಮೂರನೇ ಶಕ್ತಿಯ ಉಗಮಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ. ರಘುನಂದನ್ ಮತ್ತು ಕವತಾರ್ ಒಟ್ಟಾಗಿ ಗೋಕುಲನಂತಹ ಬೆಳಕೊಂದು ರಂಗದ ಮೇಲೆ ಮೂಡುತ್ತದೆ.\nನಿರ್ದೇಶಕ ಎಂದಿಗೂ ನಟನ ಮೂಲಕ ಮಾತನಾಡಬೇಕು, ನಟ ಗೆದ್ದರೆ ನಿರ್ದೇಶಕ ಗೆದ್ದಂತೆ ಎಂಬ ಕವತಾರ್ ಸರ್ ಮಾತನ್ನು ಗೋಕುಲ ನಿಜ ಗೊಳಿಸುತ್ತಾನೆ. ಕವತಾರ್ ಸರ್ ರಂಗಶಿಸ್ತು ರಂಗ ತರಭೇತಿಯನ್ನು ಗೋಕುಲ ದಕ್ಕಿಸಿಕೊಂಡಿದ್ದಾನೆ. ಅವ್ವ ಸಭಾಂಗಣದಲ್ಲಿ ನಾನು ನೋಡಿದ ಮೊದಲ ಪ್ರದರ್ಶನ ಸ್ಮರಣೀಯ ಗಳಿಗೆ ಎಂದು ಭಾವಿಸಿದ್ದೇನೆ. ಚಿಟ್ಟೆಯ ಹಾರಾಟ ರಂಗದ ಮೇಲೆ ಮತ್ತೆ ಸಂಭವಿಸಲಿ, ಚಿಟ್ಟೆಯನ್ನು ನಿರ್ಮಿಸಿರುವ ಕಾಜಾಣ, ಸಂಗೀತಕ್ಕೆ ಜೊತೆಯಾಗಿರುವ ಸವಿತಕ್ಕ, ಬೆಳಕಿನ ವಿನ್ಯಾಸ ಮಾಡಿರುವ ಮಂಜು ನಾರಾಯಣ್ ಎಲ್ಲರ ಶ್ರಮ ಸಾರ್ಥಕ ವಾಗಿದೆ.\nಗೋಕುಲ ಸಹೃದಯ ಸಣ್ಣ ಸೊಡರನ್ನು ನುಂಗಿ ಬೆಳಗುವ ಉಜ್ವಲ ಜ್ಯೋತಿಯಂತೆ ಬೆಳಗಲಿ.\nಎಲ್ಲಿಯೂ ನಿಲ್ಲದೆ ಕೊನೆಯನೆಂದು ಮುಟ್ಟದೆ ಅನಿಕೇತನವಾಗು ಕಂದ. ವಿಶ್ವಾಪ್ರಜ್ಞೆ ಯಾಗಿ ಮನೆ ಮನಗಳ ಬೆಳಗುವ ಮಗುವಾಗು ನಗುವಾಗು.\nಹಿಂದುಸ್ಥಾನವು ಎಂದು ಮರೆಯದ ಭಾರತ ರತ್ನವಾಗು.\nಪ್ರೀತಿಯಿಂದ",
+        "en": "Metamorphosis is the process by which an egg becomes a larva, crawls, grows long and thick, builds a cocoon and turns into a butterfly. Here a butterfly has bloomed on stage, a voice for poetic craft and a carrier of theatrical power. This little butterfly's name is Gokula Sahrudaya.\nA great tree begins as a tiny seed. Beluru Raghunandan has turned his life experience, his love of poetry and his life-affirming spirit into a stage text, and the stalwart of our theatre Krishnamurthy Kavatar has directed it. Raghunandan, who gave birth to Gokula, introduced him to the stage and watered the fountain of his dream of becoming a great tree one day.\n\"Acting is not natural; acting is walking towards naturalness\" is a lesson Kavatar sir taught, and Gokula performs a role that is not his own so beautifully that the lake we see is not a lake and the butterfly is not a butterfly, yet for one hour this ten-year-old takes us back to our childhood, to the lakeside courtyards where we played, and to the kingdom of butterflies we tried to catch. Acting is reacting, and here Gokula's limitation is that it is a solo performance with no co-actors. Gokula goes beyond that limit and draws in every member of the audience with his magnetic power, answering them with the rhythm of his breath and the look in his eyes. It is truly a wonder.\nThe strength of Kavatar sir's direction lies in how he uses props. Showing the lake only through light, and seeing how Gokula experiences it, is direct proof of the saying that the one who makes a lie believable is the greatest actor. He feels a cloth umbrella as a butterfly, catches it and rejoices, and shows the stickiness left on the hand when a butterfly is caught. Here Gokula does not act; he experiences, he lives. Raghunandan took the story from the safe of his memory and gave it to Gokula, and it entered Gokula's inner self and, face to face on stage, entered ours. As the greatest gift a father can give his son in childhood, and as a writer, he has won by giving a powerful stage text.\nAction, intention and effect are the three needs of theatre. The action Gokula performs on stage fulfils the intention of the writer and the director, and creates a wonderful sattvic effect in the audience. The viewer becomes the lake, becomes the butterfly, feels hunger, floats in a sea of laughter, and returns to childhood. When the written word dies and the visual is born, a work grows stronger. Seeing how the writer's inner words meet the director's imagination and reach the audience's hearts through the actor, there is hope that this little boy has taken a firm step towards grasping the science and the feeling hidden in acting.\nThe meeting of two giant forces is destined, and it gives rise to a third force: together, Raghunandan and Kavatar bring a light like Gokula onto the stage. \"A director must always speak through the actor; if the actor wins, the director wins,\" said Kavatar sir, and Gokula makes it true. I consider the first performance I saw at the Avva auditorium a memorable moment. May the flight of Chitte happen again and again on stage. Thanks to Kaajaana, who produced it, Savitakka, who accompanied it with music, Manju Narayan, who designed the lights, and everyone else.\nMay Gokula Sahrudaya shine like a bright flame that swallows a small lamp. Never stopping anywhere, never touching an end, become homeless, my child. Become a universal consciousness that enters homes and hearts. Become a Bharat Ratna that India never forgets.\nWith love."
+      },
+      "abr": true
+    },
+    {
+      "id": "r36",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಗುರುದೇವ ನಾಗರಾಜ",
+        "en": "Gurudev Nagaraja"
+      },
+      "date": "2023-03-27",
+      "t": {
+        "kn": "ರಂಗಭೂಮಿಯು ಬದುಕು, ಸಮಾಜ ಮತ್ತು ನಮ್ಮ ಸುತ್ತಲಿನ ಎಲ್ಲದರ ಬಗ್ಗೆ ಅರಿವು ಮೂಡಿಸುವಲ್ಲಿ ಮುಖ್ಯ ಪಾತ್ರ ವಹಿಸುತ್ತದೆ. ರಂಗಭೂಮಿಯ ಎಲ್ಲ ಕಲಾವಿದರಿಗೆ, ಆಸಕ್ತರಿಗೆ, ಶಿಕ್ಷಕರಿಗೆ, ಮಾರ್ಗದರ್ಶಕರಿಗೆ ಮತ್ತು ರಂಗದ ಹಿಂದೆ ಕೆಲಸ ಮಾಡುವ ಎಲ್ಲರಿಗೂ ವಿಶ್ವ ರಂಗಭೂಮಿ ದಿನದ ಶುಭಾಶಯಗಳು.\nಸರಿಯಾದ ತರಬೇತಿ ಮತ್ತು ಪೋಷಣೆ ಮಗುವಿಗೆ ಬದುಕಿನ ಎಲ್ಲ ಆಯಾಮಗಳಲ್ಲಿ ಹೇಗೆ ನೆರವಾಗುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಚಿಟ್ಟೆ ನಾಟಕ ಒಂದು ಯಶೋಗಾಥೆ.\nಈ ನಾಟಕ ಈಗಾಗಲೇ 75 ಪ್ರದರ್ಶನಗಳನ್ನು ಪೂರೈಸಿದ್ದು, ದಿನೇ ದಿನೇ ಜನಪ್ರಿಯವಾಗುತ್ತಿದೆ. ಈ ಯುವ ನಟನ ಪರಿಶ್ರಮ ಮತ್ತು ಪೋಷಕರ ಬೆಂಬಲ ಅವನನ್ನು ಒಬ್ಬ ಅದ್ಭುತ ವ್ಯಕ್ತಿಯಾಗಿ ರೂಪಿಸುತ್ತಿರುವುದನ್ನು ಇದು ತೋರಿಸುತ್ತದೆ.\nಗೋಕುಲ ಸಹೃದಯ ಅದ್ಭುತ ನಟ. ಅವನ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ ಅತ್ಯದ್ಭುತವಾಗಿದೆ.\nಫೆಬ್ರವರಿಯಲ್ಲಿ ನಾನು ಬೆಂಗಳೂರಿನಲ್ಲಿದ್ದಾಗ ಈ ಪ್ರದರ್ಶನಕ್ಕೆ ಆಹ್ವಾನಿಸಿದ ಅವನ ತಂದೆ ಬೇಲೂರು ರಘುನಂದನ್ ಅವರಿಗೆ ಧನ್ಯವಾದಗಳು. ನಾನು ಹತ್ತು ವರ್ಷದವನಿದ್ದಾಗ ಅಲ್ಲಿ ಅಭಿನಯಿಸಿದ್ದನ್ನು ನನ್ನ ಪೋಷಕರು ನೆನಪಿಸಿಕೊಳ್ಳುವಂತೆ ಅವರನ್ನು ರವೀಂದ್ರ ಕಲಾಕ್ಷೇತ್ರಕ್ಕೆ ಕರೆದೊಯ್ಯಲು ಸಾಧ್ಯವಾಗಿದ್ದು ಸಂತಸ.\nಇದನ್ನು ಮೊದಲೇ ಹಂಚಿಕೊಳ್ಳಬೇಕೆಂದಿದ್ದೆ. ಆದರೆ ಈ ಶುಭ ದಿನವಾದ ವಿಶ್ವ ರಂಗಭೂಮಿ ದಿನದಂದು ಹಂಚಿಕೊಳ್ಳಲು ಇಂದಿನವರೆಗೆ ಕಾದೆ.\nಪ್ರತಿ ಮಗುವೂ ರಂಗತರಬೇತಿ ಪಡೆಯಬೇಕು. ಇದು ಮಗುವಿನ ಸರ್ವಾಂಗೀಣ ಬೆಳವಣಿಗೆಗೆ ನೆರವಾಗುತ್ತದೆ.\nಅಭಿನಂದನೆಗಳು. ಇದನ್ನು ಅನುಭವಿಸಿದ ಎಲ್ಲರಿಗೂ, ಮತ್ತು ಮಕ್ಕಳು ತಮ್ಮ ಆಸಕ್ತಿಗಳನ್ನು ಅನ್ವೇಷಿಸಲು ಹಾಗೂ ರಂಗಭೂಮಿಗೆ ಕೊಡುಗೆ ನೀಡಲು ಬೆಂಬಲ ಮತ್ತು ಪ್ರೋತ್ಸಾಹ ನೀಡುವ ಎಲ್ಲ ಪೋಷಕರಿಗೂ ಧನ್ಯವಾದಗಳು.",
+        "en": "Theater plays an important role in creating awareness about life, society and everything around us. Happy World Theatre Day to all theatre practitioners, enthusiasts, teachers, mentors and everyone behind the stage as well.\nThe play Chitte is one of the success story to showcase how proper training and nurturing helps a child do well in all aspects of life.\nThe Chitte play has already completed 75 stage shows, becoming popular day by day, showcasing this young actor's efforts and parent's support helping in building him as a brilliant person.\nGokula Sahrudaya is a fantastic actor and his one man play is absolutely brilliant.\nThank you to his dad Beluru Raghunandan for inviting me to this show while I was in Bangalore in February. Happy I could take my parents to Ravindra Kalakshetra. They could reminisce seeing me perform there as a 10 year old.\nI wanted to post this sooner but decided to wait until today so I could share it on this auspicious day - World Theatre Day.\nEvery child should go through Theatre training and this helps him/her with overall development.\nCongrats to all those that have experienced this and thanks to all those parents for supporting and encouraging children to explore their interests and also contribute to Theatre."
+      },
+      "q": {
+        "kn": "ಗೋಕುಲ ಸಹೃದಯ ಅದ್ಭುತ ನಟ. ಅವನ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ ಅತ್ಯದ್ಭುತವಾಗಿದೆ.",
+        "en": "Gokula Sahrudaya is a fantastic actor and his one man play is absolutely brilliant."
+      }
+    },
+    {
+      "id": "r37",
+      "play": "Chitte",
+      "who": {
+        "kn": "ವಿ. ಆರ್. ಕಾರ್ಪೆಂಟರ್",
+        "en": "V R Carpenter"
+      },
+      "date": "2023-02-15",
+      "t": {
+        "kn": "ನಿನ್ನೆ ಚಿಟ್ಟೆ ನೋಡಿದೆ!\nವಾಹ್ ಅದೆಂಥ ಅದ್ಭುತ ಪ್ರತಿಭೆ ಈತ... ರಂಗಭೂಮಿ ಮತ್ತು ಚಿತ್ರರಂಗಕ್ಕೆ ದೊಡ್ಡ asset ಆಗುವುದರಲ್ಲಿ ಡೌಟಿಲ್ಲ.",
+        "en": "I saw Chitte yesterday! Wow, what a wonderful talent. There is no doubt he will become a big asset to theatre and cinema."
+      }
+    },
+    {
+      "id": "r38",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಮಧು ಅಕ್ಷರಿ",
+        "en": "Madhu Akshari"
+      },
+      "date": "2023-02-08",
+      "t": {
+        "kn": "ನಾಟಕ ಪ್ರಯೋಗ ಆರಂಭವಾಯಿತು. ಬಣ್ಣ ಬಣ್ಣದ ಛತ್ರಿಗಳು ಚಿಟ್ಟೆಗಳಾದವು. ಪುಟ್ಟ ವೇದಿಕೆ ಕೆರೆ ತಟವಾಯ್ತು. ಕೆರೆಯ ಜುಳು ಜುಳು ಹಕ್ಕಿಗಳ ಚಿಲಿಪಿಲಿ ಎಲ್ಲಾ ಅವತರಿಸಿ ಪ್ರೇಕ್ಷಕರು ನೇರಾ ನಾಟಕಕಾರನ ಕಲ್ಪನೆಯೂರಿಗೇ ಸ್ಥಳಾಂತರಿಸಲ್ಪಟ್ಟು ಪಾಪಣ್ಣಿಯ ಜೊತೆ ಚಿಟ್ಟೆ ಹಿಡಿಯಲಾರಂಭಿಸಿದ್ದೆವು. ಕೆರೆ ನಮಗೂ ಗೆಳೆಯನಾಯಿತು. ಮಾತಿಗಿಳಿಯಿತು. ಗಾಳಿ ಅಲ್ಲಿಯೂ ಬೀಸಿತು. ಕುಡುಕ ಅಪ್ಪ, ಕೆಟ್ಟ ಹಸಿವು, ಅಸಹಾಯಕ ಅಮ್ಮ, ಕಟ್ಟುನಿಟ್ಟಿನ ಟೀಚರು, ಅಮ್ಮನಂತ ಶಪಿತಾ ಟೀಚರ್ ‍, ಶಾಲಾ ವಾರ್ಷಿಕೋತ್ಸವ, ಶಿಕ್ಷಕರ ಪರಿಪಾಟಲು, ಮಕ್ಕಳ ಆಸೆ, ಕನಸು, ಅಪ್ಪನೆಂಬವನೊಬ್ಬನ ಬೇಜವಬ್ದಾರಿತನ, ಮತ್ತೆ ಹಸಿವು, ಕಳ್ಳತನದ ಹಿಂದಿನ ವ್ಯಾಕುಲತೆ, ತಪ್ಪು ಒಪ್ಪಿತವಾಗಿಬಿಡುವ ಸಮಯ, ಮತ್ತದೇ ಕೆರೆ, ಮತ್ತೆ ಹಣವಿಲ್ಲದವರೂರಿನ ಖಾಲಿ ಹೊಟ್ಟೆಯ ಸಂಭ್ರಮ, ಕದ್ದ ಬಿಂದಿಗೆ, ಪಶ್ಚಾತ್ತಾಪದ ಬಿರಿಯಾನಿ, ಕಳ್ಳತನದ ಪಶ್ಚಾತಾಪದ ಹೊರೆ ಇಳಿಸುವ ಕೃಷ್ಣ. ಹೀಗೆ ನಾಟಕ ಹಲವು ದೃಶ್ಯಗಳನ್ನು, ಪಾತ್ರಗಳನ್ನು ಹೊತ್ತು ತಂದರೂ ಅಲ್ಲಿದ್ದದ್ದು ಪಾಪಣ್ಣಿ ಮಾತ್ರ. ಏಕೆಂದರೆ ಅದು ಏಕವ್ಯಕ್ತಿ ರಂಗಪ್ರಯೋಗ. ಹಸಿವೆಂಬುದು ಈಗಿನ ಕಾಲಕ್ಕೆ ಬಹುಶಃ ಅಪ್ರಸ್ತುತ ಎಂದೆನ್ನಿಸಿದರೂ, ಬಾಲ್ಯದ ನೆನಪುಗಳನ್ನು ಕೆಣಕದೇ ಬಿಡುವುದಿಲ್ಲ. ಅಮ್ಮನ ಮಮತೆ, ಕುಡುಕನೊಬ್ಬನಿಂದ ಇಡೀ ಕುಟುಂಬ ಅನುಭವಿಸುವ ನೋವು ನಿಮ್ಮನ್ನು ಕಾಡದೇ ಬಿಡದು. ಇಷ್ಟೆಲ್ಲಾ ವಿಚಾರಗಳನ್ನು ಒಂದು ತಾಸಿನೊಳಗೇ ತನ್ನ ಅದ್ಬುತ ನಟನೆಯ ಮೂಲಕ ಸರಿದೂಗಿಸಿಕೊಂಡು ಹೋಗಿ ನ್ಯಾಯ ಒದಗಿಸಿದ್ದು ಗೋಕುಲ ಸಹೃದಯನ ನಟನೆ. ಹನ್ನೆರಡು ವರ್ಷದ ಈ ಹುಡುಗ ನಿಜಕ್ಕೂ ನಟನೆಯ ವರವನ್ನು ಪಡೆದು ಜನಿಸಿದವನು. ಅದೆಷ್ಟು‌ ಸುಲಭವಾಗಿ ಭಾವನೆಗಳನ್ನು ಬದಲಿಸಬಲ್ಲ, ಜೀವಿಸಬಲ್ಲ ಎಂದೆನ್ನಿಸದಿರಲಾರದು. ನವರಸಗಳಷ್ಟನ್ನೂ ಪ್ರಯೋಗಿಸುವುದನ್ನು ಕಲಿತಿದ್ದಾನೆ. ಇನ್ನಷ್ಟು ಪಕ್ವವಾಗಬೇಕು. ನೃತ್ಯ ಕಲಿತರೆ ಅವನಿಗವನೇ ಸಾಟಿ. ಇನ್ನು ಸವೀತಕ್ಕನ ಹಾಡು ಹೃದಯ ಕಲಕಿತು, ಜೋಗುಳ ಹಾಡಿತು, ಭಾವ ಜಿನುಗಿಸಿತು, ಕುಣಿಸಿತು, ಅಳಿಸಿತು. ಮಕ್ಕಳ ನಾಟಕದ ರಚನೆ ಮತ್ತು ಕಥಾ ಪ್ರಸ್ತುತತೆ ಹಾಗೂ ನಾಟಕ ರಚನೆಯಲ್ಲಿ ಬೇಲೂರು ರಘುನಂದನ್ ಸರ್ ಗೆದ್ದಿದ್ದಾರೆ. ಕೃಷ್ಣಮೂರ್ತಿ ಕವತಾರ್ ಸರ್ ಅವರ ನಿರ್ದೇಶನ, ಸಂಗೀತ ಅದ್ಬುತವೆನ್ನಿಸದಿರಲಾರದು. ಬೆಳಕಿನ ವಿನ್ಯಾಸ ಪಾತ್ರಗಳನ್ನು ರೂಪಿಸಿ ಭಾವಗಳನ್ನು ಬದುಕಿಸಿತು. ಪಾಪಣ್ಣಿ ಶಾಲಾ ಸಮವಸ್ತ್ರ ಧರಿಸಿದ್ರೆ ಇನ್ನಷ್ಟು ಚಂದ ಇರ್ತಿತ್ತು ಅನ್ನಿಸ್ತು. ಈಗಿನ ನಾಟಕ ಆದ್ರಿಂದ ಬಿಸಿಯೂಟದ ಪ್ರಸ್ತಾವನೆ ಸಾಧ್ಯವಿತ್ತೇನೋ. ತಾಯಿ ದುಡಿಯಲಿಲ್ಲ ಏಕೆ ಎಂಬ ಪ್ರಶ್ನೆ ಕಾಡ್ತಾನೇ ಇತ್ತು. ಇದೆಲ್ಲದರ ನಡುವೆ ಒಂದದ್ಬುತ ನಾಟಕ ಅನ್ನೋದಂತೂ ನಿಜ. ಮುಂದಿನ ಪ್ರದರ್ಶನವಿದ್ದಾಗ ತಪ್ಪದೇ ನಿಮ್ಮ ಮಕ್ಕಳೊಡನೆ ಭಾಗವಹಿಸಿ, ಅದ್ಬುತವಾ ರಂಗಪ್ರಯೋಗಕ್ಕೆ ಸಾಕ್ಷಿಯಾಗಿ.",
+        "en": "The play began. Colourful umbrellas became butterflies. The small stage became the bank of a lake. The ripple of the lake and the chirping of the birds all came alive, and the audience was carried straight to the playwright's imagined village and began to catch butterflies with Papanni. The lake became our friend too. It spoke. The wind blew there as well.\nThe drunken father, terrible hunger, the helpless mother, the strict teacher, the motherly Shapita Teacher, the school annual day, the teachers' troubles, the children's wishes and dreams, the irresponsibility of a man called father, hunger again, the anguish behind theft, the time when a wrong becomes accepted, the same lake again, the empty-stomach joy of a town without money, the stolen pot, the biryani of repentance, Krishna who lightens the burden of remorse for the theft. Though the play brought so many scenes and characters, only Papanni was there, because it was a solo stage production.\nHunger may seem irrelevant in this day and age, but it will not fail to stir childhood memories. A mother's affection, and the pain a whole family suffers because of one drunkard, will not leave you. Gokula Sahrudaya's acting handled all these themes within an hour and did them justice. This twelve-year-old boy is truly born with the gift of acting. One cannot help feeling how easily he can change emotions and live them. He has learned to use all nine rasas. He needs to mature a little more. If he learns dance, he will have no equal.\nSavitakka's songs stirred the heart, sang a lullaby, brought out feeling, made us dance and made us cry. Beluru Raghunandan sir has won in the writing, relevance and story of a children's play. Krishnamurthy Kavatar sir's direction and music cannot but feel wonderful. The lighting design shaped the characters and made the feelings live.\nI felt it would have been even nicer if Papanni had worn a school uniform. As it is a play of the present day, perhaps the mid-day meal could have been mentioned. The question of why the mother did not work kept haunting me. Amid all this, it is certainly a wonderful play. The next time there is a show, do go with your children and witness this wonderful stage production."
+      }
+    },
+    {
+      "id": "r39",
+      "play": "Chitte",
+      "who": {
+        "kn": "ನಾಗತಿಹಳ್ಳಿ ರಮೇಶ್",
+        "en": "Nagatihalli Ramesh"
+      },
+      "date": "2023-02-08",
+      "t": {
+        "kn": "\"ಚಿಟ್ಟೆ\" ನಾಟಕ ಪ್ರದರ್ಶನ\nನೋಡಿ ಎದೆ ಕಲಕಿತು ... ಅಪಾರದೊಳಗಿನ ವಿಸ್ತಾರ, ಸಹೃದಯಿ ಗೋಕುಲನ ಏಕ ವ್ಯಕ್ತಿ ಅಭಿನಯದ ಅಭಿವ್ಯಕ್ತಿ ಅಪಾರದೊಳಗಿನ ವಿಸ್ತಾರದಿ ಬೆಳ್ಳಕ್ಕಿಯಂತೆ ಕಾಡಿ ಕಾಡುತ್ತಿರುವುದು.\nನೆಲದೊಡಲ ಹಾಡುಗಾರ್ತಿ ಸವಿತವ್ವಳ ಹಾಡು, ಸಂಗೀತ ಅನನ್ಯ.\nನಾಟಕದಲ್ಲಿ ಗೋಕುಲ ಸಹೃದಯನ ಅದ್ಭುತ ಅಭಿನಯ ನೋಡ ನೋಡುತ್ತಾ ನನ್ನ ಬಾಲ್ಯದ ಬದುಕು ಬಡತನದ ಹಸಿವು, ಸಂಕಟ ನೋವು ತಾಪ ಎಲ್ಲಾ ನೆನಪಾಗಿ ಕಣ್ಣುಗಳು ಒದ್ದೆಯಾದವು...\nಚಿಟ್ಟೆಯ 75 ನೂರಾರು ಜೀವನದಿಯಾಗಿ ಹರಿಯಲು ದಯಮಾಡಿ ಎಲ್ಲರೂ ಈ ನಾಟಕ ನೋಡಿ ಪ್ರೋತ್ಸಾಹ ,ಒತ್ತಾಸೆ ನೀಡಿ.",
+        "en": "The play \"Chitte\" (written by Dr. Beluru Raghunandana; direction and music by Krishnamurthy Kavatar).\nIt stirred my heart. Sahrudaya Gokula's solo expression haunts me like a white egret in the vastness within the infinite. The songs and music of Savitavva, the singer of the earth's womb, are unique.\nWatching Gokula Sahrudaya's wonderful acting in the play, I remembered my own childhood, the hunger of poverty, the anguish and the pain, and my eyes became wet.\nSo that Chitte's 75 shows may flow on like hundreds of life rivers, please everyone watch this play and give it encouragement and support."
       }
     }
   ]

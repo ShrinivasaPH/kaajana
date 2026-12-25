@@ -570,6 +570,32 @@ collections:
           fields:
           - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
           - {label: English, name: en, widget: string, required: false}
+      - label: ವಿಮರ್ಶೆ ವಿಭಾಗ · Reviews section
+        name: reviews
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Heading
+          name: h
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Sub text
+          name: sub
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
       - label: ಕಾರ್ಯಕ್ರಮ ವಿಭಾಗ · Programmes section
         name: programmes
         widget: object
@@ -1098,6 +1124,52 @@ collections:
           widget: string
           required: false
       summary: '{{fields.w.en}}'
+    - label: 💬 ವಿಮರ್ಶೆಗಳು · Public reviews
+      name: reviews
+      widget: list
+      collapsed: true
+      summary: '{{fields.who.en}} · {{fields.play}}'
+      fields:
+      - {label: 'Review id (short, unique, e.g. r40)', name: id, widget: string}
+      - {label: 'Play (English title exactly as in Plays, e.g. Chitte)', name: play, widget: string}
+      - label: ಹೆಸರು · Name
+        name: who
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - label: ಪರಿಚಯ · Role or place (optional)
+        name: role
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - {label: 'Date (optional)', name: date, widget: string, required: false, hint: 'Format YYYY-MM-DD, e.g. 2021-12-03'}
+      - {label: 'Source link (optional)', name: src, widget: string, required: false}
+      - label: ಶೀರ್ಷಿಕೆ · Title (optional)
+        name: h
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - label: ವಿಮರ್ಶೆ · Review text (blank line = new paragraph)
+        name: t
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
+        - {label: English, name: en, widget: text, required: false}
+      - label: ಮುಖಪುಟದ ಆಯ್ದ ಸಾಲು · Short quote for home page (optional)
+        name: q
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
+        - {label: English, name: en, widget: text, required: false}
+      - {label: 'English is an abridged translation', name: abr, widget: boolean, default: false, required: false}
     - label: 🖼 ಚಿತ್ರ ಆಲ್ಬಮ್ · Gallery albums
       name: gallery
       widget: list
