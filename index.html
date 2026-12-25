@@ -440,7 +440,7 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 .callbox .cl{font-size:12.5px; color:var(--ink2)}
 .callbox .cn{font-weight:700; font-size:17px; letter-spacing:.02em; color:var(--ink)}
 .callbox .cb{display:flex; gap:8px}
-.callbox .btn-c{display:inline-flex; align-items:center; gap:7px; height:40px; padding:0 17px; border-radius:999px; font:600 14px/1 inherit; font-family:inherit; cursor:pointer; border:1.5px solid var(--violet); color:var(--violet); background:transparent; transition:.2s var(--ease); text-decoration:none}
+.callbox .btn-c{display:inline-flex; align-items:center; gap:7px; height:40px; padding:0 17px; border-radius:999px; font-size:14px; font-weight:600; line-height:1; font-family:inherit; cursor:pointer; border:1.5px solid var(--violet); color:var(--violet); background:transparent; transition:.2s var(--ease); text-decoration:none}
 .callbox .btn-c svg{width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round}
 .callbox .btn-c.go{background:var(--violet); color:#fff}
 .callbox .btn-c.ok{background:#1E8E5A; border-color:#1E8E5A; color:#fff}
@@ -1359,9 +1359,9 @@ const UI = {
   'nav.journey':   {kn:'ಪ್ರಯಾಣ', en:'Journey'},
   'nav.plays':     {kn:'ನಾಟಕಗಳು', en:'Plays'},
   'nav.team':      {kn:'ತಂಡ', en:'Team'},
-  'call.go':       {kn:'ಕರೆ', en:'Call'},
-  'call.copy':     {kn:'ನಕಲಿಸಿ', en:'Copy'},
-  'call.done':     {kn:'ನಕಲಾಯಿತು', en:'Copied'},
+  'call.go':       {kn:'Call', en:'Call'},
+  'call.copy':     {kn:'Copy', en:'Copy'},
+  'call.done':     {kn:'Copied', en:'Copied'},
   'plays.all':     {kn:'ಎಲ್ಲ', en:'All'},
   'plays.soon':    {kn:'ಶೀಘ್ರದಲ್ಲಿ', en:'Coming soon'},
   'preview':       {kn:'ಕಾಜಾಣ ರಂಗ ತಂಡ.</b>', en:'Kaajaana Ranga Tanda.</b>'},
@@ -1613,6 +1613,9 @@ function paintCall(){
 }
 
 function paintReach(){
+  const has = REACH.length > 0;
+  document.getElementById('contact').style.display = has ? '' : 'none';
+  document.querySelectorAll('#nav a[href="#contact"]').forEach(a => a.style.display = has ? '' : 'none');
   document.getElementById('reach').innerHTML = REACH.map(r => `
     <a href="${r.href}" ${/^https?:/i.test(r.href) ? 'target="_blank" rel="noopener noreferrer"' : ''}>
       ${BRAND[r.icon]
