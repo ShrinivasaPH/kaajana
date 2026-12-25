@@ -171,6 +171,10 @@
       "sub": {
         "kn": "ಯಾವುದೇ ನಾಟಕದ ಮೇಲೆ ಒತ್ತಿದರೆ ಕಥೆ, ತಂಡ ಮತ್ತು ವೇದಿಕೆಗಳ ವಿವರ ಸಿಗುತ್ತದೆ.",
         "en": "Tap any play for the story, the credits and where it travelled."
+      },
+      "more": {
+        "kn": "ಇವುಗಳ ಜೊತೆಗೆ: ಮುದ್ದು ಮಗಳೇ, ಆದಿಶಕ್ತಿ, ಮೂಲ, ಬೆಂಕಿರೂಟು, ಪಂಚಗವ್ಯ, ವೃಷಾಲಿ, ನಾಗಸಂಪಿಗೆ, ದರ್ಪಣ ಸುಂದರಿ ಮತ್ತು ಡಾಲ್ ಹೌಸ್.",
+        "en": "Also staged: Muddu Magale, Adishakti, Moola, Bendkiroottu, Panchagavya, Vrushali, Nagasampige, Darpana Sundari and Doll House."
       }
     },
     "team": {
@@ -259,12 +263,40 @@
   ],
   "plays": [
     {
+      "img": "",
+      "y": "",
+      "tag": "",
+      "cast": "",
+      "time": "",
+      "shows": 138,
+      "t": {
+        "kn": "ಚಿಟ್ಟೆ",
+        "en": "Chitte"
+      },
+      "line": {
+        "kn": "ಕಾಜಾಣದ ಹೆಗ್ಗುರುತಿನ ನಾಟಕ.",
+        "en": "Kaajaana’s landmark production."
+      },
+      "story": {
+        "kn": "ಕರ್ನಾಟಕದ ಜೊತೆಗೆ ಮಧ್ಯಪ್ರದೇಶ, ತೆಲಂಗಾಣ, ತಮಿಳುನಾಡು, ಉತ್ತರ ಪ್ರದೇಶ, ರಾಜಸ್ಥಾನ, ಮಹಾರಾಷ್ಟ್ರ, ದೆಹಲಿ, ಹರಿಯಾಣ ಮತ್ತು ಅಂಡಮಾನ್ ನಿಕೋಬಾರ್ ದ್ವೀಪಗಳಲ್ಲಿ 138ಕ್ಕೂ ಹೆಚ್ಚು ಪ್ರದರ್ಶನಗಳನ್ನು ಕಂಡ ನಾಟಕ. ಕನ್ನಡ ರಂಗಭೂಮಿಯ ಸೃಜನಶೀಲತೆಯನ್ನು ರಾಷ್ಟ್ರಮಟ್ಟದಲ್ಲಿ ಪರಿಚಯಿಸಿದೆ.",
+        "en": "A play that has been staged more than 138 times across Karnataka, Madhya Pradesh, Telangana, Tamil Nadu, Uttar Pradesh, Rajasthan, Maharashtra, Delhi, Haryana and the Andaman and Nicobar Islands, introducing the creativity of Kannada theatre at the national level."
+      },
+      "writer": {
+        "kn": "",
+        "en": ""
+      },
+      "dir": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
       "img": "images/plays/maatha.jpg",
       "y": 2024,
       "tag": "original",
       "cast": 1,
       "time": 120,
-      "shows": "ಕರ್ನಾಟಕದಾದ್ಯಂತ",
+      "shows": 28,
       "venues": {
         "kn": [
           "ರಂಗ ಶಂಕರ",
@@ -303,12 +335,40 @@
       }
     },
     {
+      "img": "",
+      "y": "",
+      "tag": "",
+      "cast": "",
+      "time": "",
+      "shows": 45,
+      "t": {
+        "kn": "ಅಕ್ಕಯ್",
+        "en": "Akkai"
+      },
+      "line": {
+        "kn": "ಲಿಂಗ ವೈವಿಧ್ಯ ಮತ್ತು ಮಾನವ ಹಕ್ಕುಗಳ ಕುರಿತ ನಾಟಕ.",
+        "en": "A play on gender diversity and human rights."
+      },
+      "story": {
+        "kn": "ಲಿಂಗ ವೈವಿಧ್ಯ, ಲೈಂಗಿಕ ಅಲ್ಪಸಂಖ್ಯಾತರ ಬದುಕು, ಮಾನವ ಹಕ್ಕುಗಳು ಮತ್ತು ಸಾಮಾಜಿಕ ಒಳಗೊಳ್ಳುವಿಕೆಯ ಆಶಯಗಳನ್ನು ಸಂವೇದನಾಶೀಲವಾಗಿ ರಂಗದ ಮೇಲೆ ತರುತ್ತದೆ.",
+        "en": "It brings the questions of gender diversity, the lives of sexual minorities, human rights and social inclusion to the stage with sensitivity."
+      },
+      "writer": {
+        "kn": "",
+        "en": ""
+      },
+      "dir": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
       "img": "images/plays/timmakka.jpg",
       "y": 2023,
       "tag": "adaptation",
       "cast": 5,
       "time": 55,
-      "shows": 64,
+      "shows": 15,
       "dir": {
         "kn": "ಡಾ. ಬೇಲೂರು ರಘುನಂದನ್",
         "en": "Dr. Beluru Raghunandan"
@@ -357,6 +417,34 @@
       "story": {
         "kn": "ಈ ನಾಟಕವು, ಐವರು ಪತಿಯರನ್ನು ಮದುವೆಯಾಗಿದ್ದ ದ್ರೌಪದಿಯ ತೊಳಲಾಟಗಳು, ಎದುರಿಸಿದ ಸವಾಲುಗಳು, ಟೀಕೆಗಳು, ಮಾನಸಿಕ ಹಿಂಸೆ ಇತ್ಯಾದಿಗಳನ್ನು ತೋರಿಸುತ್ತಾ, ಇಂದಿನ ಕಾಲದಲ್ಲಿ ಹೆಣ್ಣಿನ ಪರಿಸ್ಥಿತಿಯನ್ನು ಸುಂದರವಾಗಿ ಪ್ರಸ್ತುತಪಡಿಸುತ್ತದೆ.",
         "en": "This play beautifully portrays the plight of women in contemporary times by depicting the inner struggles, challenges, criticisms, and mental anguish faced by Draupadi, who was married to five husbands."
+      }
+    },
+    {
+      "img": "",
+      "y": 2019,
+      "tag": "",
+      "cast": "",
+      "time": "",
+      "shows": 4,
+      "t": {
+        "kn": "ಮೋಹನ ತರಂಗಿಣಿ",
+        "en": "Mohana Tarangini"
+      },
+      "line": {
+        "kn": "ಕಾಜಾಣದ ರಂಗಯಾನ ಆರಂಭವಾದ ನಾಟಕ.",
+        "en": "The play that began Kaajaana’s theatre journey."
+      },
+      "story": {
+        "kn": "2019ರಲ್ಲಿ ಈ ನಾಟಕದ ಮೂಲಕ ಕಾಜಾಣ ತನ್ನ ರಂಗಯಾನವನ್ನು ಆರಂಭಿಸಿತು.",
+        "en": "Kaajaana began its theatre journey with this play in 2019."
+      },
+      "writer": {
+        "kn": "",
+        "en": ""
+      },
+      "dir": {
+        "kn": "",
+        "en": ""
       }
     }
   ],

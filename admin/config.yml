@@ -465,6 +465,18 @@ collections:
             name: en
             widget: text
             required: false
+        - label: Line under the plays grid (other plays)
+          name: more
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: text
+            required: false
+          - label: English
+            name: en
+            widget: text
+            required: false
       - label: ತಂಡ ವಿಭಾಗ · Team section
         name: team
         widget: object
