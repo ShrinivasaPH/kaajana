@@ -244,25 +244,26 @@
   },
   "ledger": [
     {
-      "n": "150+",
-      "kn": "ವೇದಿಕೆಗೆ ಬಂದ ನಾಟಕಗಳು",
-      "en": "plays staged"
-    },
-    {
-      "n": "1000",
+      "n": "255",
       "suffix": "+",
-      "kn": "ಪ್ರದರ್ಶನಗಳು",
-      "en": "performances"
+      "kn": "ರಂಗ ಪ್ರದರ್ಶನಗಳು",
+      "en": "stage performances"
     },
     {
-      "n": "500+",
-      "kn": "ಊರುಗಳು ಮತ್ತು ಉತ್ಸವಗಳು",
-      "en": "cities and festivals"
+      "n": "15",
+      "suffix": "+",
+      "kn": "ನಾಟಕಗಳ ನಿರ್ಮಾಣ",
+      "en": "plays produced"
     },
     {
-      "n": "100+",
-      "kn": "ಕಲಾವಿದರು ಮತ್ತು ತಂತ್ರಜ್ಞರು",
-      "en": "artists and technicians"
+      "n": "10",
+      "kn": "ಕುಪ್ಪಳ್ಳಿಯ ಕಮ್ಮಟಗಳು",
+      "en": "workshops at Kuppalli"
+    },
+    {
+      "n": "9",
+      "kn": "ಪ್ರಕಟಿತ ಪುಸ್ತಕಗಳು",
+      "en": "books published"
     }
   ],
   "upcoming": [
@@ -492,45 +493,122 @@
     {
       "y": 2007,
       "h": {
-        "kn": "ಕಾಜಾಣದ ಸ್ಥಾಪನೆ",
-        "en": "Kaajaana is founded"
+        "kn": "ಮೊದಲ ಹೆಜ್ಜೆ, ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ",
+        "en": "The first step, at Kuppalli"
       },
       "p": {
-        "kn": "ಒಂದು ಹಕ್ಕಿಯ ಹೆಸರು ತಂಡದ ಹೆಸರಾಯಿತು.",
-        "en": "The name of a bird becomes the name of a company."
+        "kn": "ಡಾ. ಬೇಲೂರು ರಘುನಂದನ್ ಅವರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಕಾಜಾಣ ಹುಟ್ಟಿತು. ಕುವೆಂಪು ಅವರ ಹುಟ್ಟೂರಿನಲ್ಲಿ ಮೊದಲ ಸಭೆ ಮತ್ತು ಕಾವ್ಯಾನುಸಂಧಾನ ನಡೆಯಿತು.",
+        "en": "Kaajaana began under the guidance of Dr. Beluru Raghunandan, with its first meeting and a poetry gathering, Kavyanusandhana, in Kuvempu’s birthplace."
+      }
+    },
+    {
+      "y": 2009,
+      "h": {
+        "kn": "ಕಾವ್ಯ ಕಮ್ಮಟ",
+        "en": "A poetry workshop"
+      },
+      "p": {
+        "kn": "ಕಾವ್ಯ ಕಮ್ಮಟಗಳ ಪರಂಪರೆ ಇಲ್ಲಿಂದ ಮುಂದುವರಿಯಿತು.",
+        "en": "The tradition of Kaajaana’s poetry workshops carries on."
+      }
+    },
+    {
+      "y": 2013,
+      "h": {
+        "kn": "ಉಮಾಶ್ರೀ ಸಿನಿಮೋತ್ಸವ",
+        "en": "Umashree Cinemotsava"
+      },
+      "p": {
+        "kn": "ಸಿನಿಮಾ ಲೋಕದೊಂದಿಗೆ ಕಾಜಾಣದ ಒಡನಾಟ ಆರಂಭ.",
+        "en": "Kaajaana’s bond with cinema takes shape."
+      }
+    },
+    {
+      "y": 2014,
+      "h": {
+        "kn": "ಕರ್ನಾಟಕದ ಊರೂರಿನಲ್ಲಿ ಕಾವ್ಯ ಕಾಜಾಣ",
+        "en": "Kavya Kaajaana across Karnataka"
+      },
+      "p": {
+        "kn": "ಹಾಸನ, ಧಾರವಾಡ, ಮೈಸೂರು ಮತ್ತು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಕವಿಗೋಷ್ಠಿಗಳು, ಮಹಿಳಾ ಕವಿಗೋಷ್ಠಿ, ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ ಕಮ್ಮಟ. ಮೊದಲ ಕಾಜಾಣ ಯುವ ಪುರಸ್ಕಾರವೂ ಇದೇ ವರ್ಷ.",
+        "en": "Poetry gatherings in Hassan, Dharwad, Mysuru and Bengaluru, a gathering of women poets, and a poetry workshop at Kuppalli. The first Kaajaana Yuva Puraskara was also given this year."
+      }
+    },
+    {
+      "y": 2015,
+      "h": {
+        "kn": "ಮಕ್ಕಳ ಬಳಿಗೆ, ಬಾಗಲಕೋಟೆಯ ಕಮ್ಮಟಕ್ಕೆ",
+        "en": "To the children, and to Bagalkot"
+      },
+      "p": {
+        "kn": "ಗೌರಿಬಿದನೂರಿನಲ್ಲಿ ಚಿಣ್ಣರ ಕಾಜಾಣ, ಬಾಗಲಕೋಟೆಯಲ್ಲಿ ಸತ್ಯಕಾಮ ಪ್ರತಿಷ್ಠಾನದ ಜೊತೆ ಕಾವ್ಯ ಕಮ್ಮಟ, ಹಂಪಿನಗರ ಉದ್ಯಾನವನದಲ್ಲಿ ಕಾವ್ಯ ಕಾಜಾಣ.",
+        "en": "Chinnara Kaajaana at Gauribidanur, a poetry workshop with Satyakama Pratishthana in Bagalkot, and Kavya Kaajaana in a Hampinagar park."
+      }
+    },
+    {
+      "y": 2017,
+      "h": {
+        "kn": "ಕಾಜಾಣ (ರಿ.) ಆಗಿ ನೋಂದಣಿ",
+        "en": "Registered as Kaajaana (Regd.)"
+      },
+      "p": {
+        "kn": "ಹತ್ತು ವರ್ಷಗಳ ಕಾರ್ಯಕ್ರಮಗಳ ನಂತರ ಸಂಸ್ಥೆಯಾಗಿ ನೋಂದಣಿ. ಅದೇ ವರ್ಷ ಅಭಿನವ ಕಾಜಾಣ.",
+        "en": "After ten years of programmes, Kaajaana registers as an organisation. Abhinava Kaajaana is held the same year."
+      }
+    },
+    {
+      "y": 2018,
+      "h": {
+        "kn": "ಮೊದಲ ಪುಸ್ತಕ",
+        "en": "The first book"
+      },
+      "p": {
+        "kn": "ಅಪ್ಪನ ಗಿಲಾಸು ಕವನ ಸಂಕಲನದೊಂದಿಗೆ ಕಾಜಾಣ ಪ್ರಕಾಶನ ಆರಂಭ.",
+        "en": "Kaajaana starts publishing with the poetry collection Appana Gilaasu."
+      }
+    },
+    {
+      "y": 2019,
+      "h": {
+        "kn": "ರಂಗಯಾನ ಆರಂಭ",
+        "en": "The theatre journey begins"
+      },
+      "p": {
+        "kn": "ಮೋಹನ ತರಂಗಿಣಿ ನಾಟಕದೊಂದಿಗೆ ರಂಗಭೂಮಿಗೆ ಪಯಣ. ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ ಕುರಿತ ಕಾವ್ಯ ಕಮ್ಮಟ.",
+        "en": "The first play, Mohana Tarangini, opens the way to theatre. A poetry workshop on people’s culture and democracy is held."
       }
     },
     {
       "y": 2023,
       "h": {
-        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
-        "en": "Saalu Maragala Taayi Timmakka"
+        "kn": "ಯುವ ರಂಗ ಪುರಸ್ಕಾರ",
+        "en": "The Yuva Ranga Puraskara"
       },
       "p": {
-        "kn": "ವೃಕ್ಷಮಾತೆಯ ಕಥೆ ವೇದಿಕೆಗೆ.",
-        "en": "The tree mother’s story comes to the stage."
+        "kn": "ಕಾಜಾಣ ಯುವ ರಂಗ ಪುರಸ್ಕಾರ ಮತ್ತು ಉದಯೋನ್ಮುಖ ಪ್ರಶಸ್ತಿಗಳ ಮೂಲಕ ಯುವ ರಂಗಕರ್ಮಿಗಳಿಗೆ ಗೌರವ.",
+        "en": "Young theatre people are honoured with the Kaajaana Yuva Ranga Puraskara and the Udayonmukha Prashasti."
       }
     },
     {
-      "y": 2024,
+      "y": 2025,
       "h": {
-        "kn": "ಮಾತಾ ಮತ್ತು ಪಂಚವರ್ಣೆ",
-        "en": "Maatha and Panchavarne"
+        "kn": "ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ",
+        "en": "Poetry, theatre and cinema workshop"
       },
       "p": {
-        "kn": "ಜೋಗತಿ ಮಂಜಮ್ಮ ಅವರ ಬದುಕು ಮತ್ತು ದ್ರೌಪದಿಯ ಮೂಲಕ ಸ್ತ್ರೀ ಜಗತ್ತು: ಎರಡು ಹೊಸ ಪ್ರಯೋಗಗಳು.",
-        "en": "Two new productions: Manjamma’s life, and women’s lives seen through Draupadi."
+        "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ. ಹೊಸ ಪುಸ್ತಕ: ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ.",
+        "en": "A poetry, theatre and cinema workshop at Kuppalli. A new book, Devaru Karubida Preeti, is published."
       }
     },
     {
       "y": 2026,
       "h": {
-        "kn": "ಹೊಸ ರಿಹರ್ಸಲ್ ಜಾಗ",
-        "en": "A rehearsal space of our own"
+        "kn": "ರಿಹರ್ಸಲ್ ಜಾಗ, ಹೊಸ ಪುಸ್ತಕಗಳು",
+        "en": "A rehearsal space, new books"
       },
       "p": {
-        "kn": "ನಾಗರಬಾವಿಯಲ್ಲಿ ರಿಹರ್ಸಲ್ ಹಾಲ್. ಹೊಸಜಾಗ. ಹೊಸ ನಾಟಕಗಳು.",
-        "en": "A rehearsal hall in Nagarabhavi. New space. New plays."
+        "kn": "ನಾಗರಬಾವಿಯಲ್ಲಿ ರಿಹರ್ಸಲ್ ಹಾಲ್. ಹೊಸ ಜಾಗ, ಹೊಸ ನಾಟಕಗಳು, ಮೂರು ಹೊಸ ಪುಸ್ತಕಗಳು.",
+        "en": "A rehearsal hall in Nagarabhavi. A new space, new plays and three new books."
       }
     },
     {
