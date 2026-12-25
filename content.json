@@ -344,7 +344,7 @@
         "kn": "",
         "en": ""
       },
-      "album": "children"
+      "album": "children, records"
     },
     {
       "img": "images/plays/maatha.jpg",
@@ -389,7 +389,7 @@
         "kn": "ಪದ್ಮಶ್ರೀ ಪುರಸ್ಕೃತೆ, ಕರ್ನಾಟಕ ಜಾನಪದ ಅಕಾಡೆಮಿಯ ಮಾಜಿ ಅಧ್ಯಕ್ಷೆ, ಜೋಗತಿ ಕಲಾವಿದೆ ಮಾತಾ ಬಿ. ಮಂಜಮ್ಮ ಜೋಗತಿ ಅವರ ಜೀವನವನ್ನು ಆಧರಿಸಿದ ನಾಟಕ. ಅವರ ಛಲ, ಕಲಾ ಶ್ರೇಷ್ಠತೆ ಮತ್ತು ಸಾಮಾಜಿಕ ಪರಿವರ್ತನೆಯ ಪಯಣವನ್ನು ಸಂಭ್ರಮಿಸುತ್ತದೆ.",
         "en": "A play based on the life of Padma Shri awardee Matha B. Manjamma Jogathi, a renowned Jogathi folk artist and former President of the Karnataka Janapada Academy. It celebrates her journey of resilience, artistic excellence and social change."
       },
-      "album": "inclusion"
+      "album": "inclusion@Maatha"
     },
     {
       "img": "images/plays/akkai.jpg",
@@ -418,7 +418,7 @@
         "kn": "",
         "en": ""
       },
-      "album": "inclusion"
+      "album": "inclusion@Akkai"
     },
     {
       "img": "images/plays/doll-house.jpg",
@@ -427,7 +427,7 @@
       "cast": "",
       "time": "",
       "shows": "",
-      "album": "inclusion",
+      "album": "inclusion@Doll",
       "t": {
         "kn": "ಡಾಲ್ ಹೌಸ್",
         "en": "Doll House"
@@ -583,7 +583,7 @@
         "kn": "ಹಾಸನ, ಧಾರವಾಡ, ಮೈಸೂರು ಮತ್ತು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಕವಿಗೋಷ್ಠಿಗಳು, ಮಹಿಳಾ ಕವಿಗೋಷ್ಠಿ, ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ ಕಮ್ಮಟ. ಮೊದಲ ಕಾಜಾಣ ಯುವ ಪುರಸ್ಕಾರವೂ ಇದೇ ವರ್ಷ.",
         "en": "Poetry gatherings in Hassan, Dharwad, Mysuru and Bengaluru, a gathering of women poets, and a poetry workshop at Kuppalli. The first Kaajaana Yuva Puraskara was also given this year."
       },
-      "album": "kavya"
+      "album": "kavya, kammata@Kuppalli"
     },
     {
       "y": 2015,
@@ -595,7 +595,7 @@
         "kn": "ಗೌರಿಬಿದನೂರಿನಲ್ಲಿ ಚಿಣ್ಣರ ಕಾಜಾಣ, ಬಾಗಲಕೋಟೆಯಲ್ಲಿ ಸತ್ಯಕಾಮ ಪ್ರತಿಷ್ಠಾನದ ಜೊತೆ ಕಾವ್ಯ ಕಮ್ಮಟ, ಹಂಪಿನಗರ ಉದ್ಯಾನವನದಲ್ಲಿ ಕಾವ್ಯ ಕಾಜಾಣ.",
         "en": "Chinnara Kaajaana at Gauribidanur, a poetry workshop with Satyakama Pratishthana in Bagalkot, and Kavya Kaajaana in a Hampinagar park."
       },
-      "album": "kavya"
+      "album": "kavya@Hampinagar, kammata@Bagalkote, children"
     },
     {
       "y": 2017,
@@ -607,7 +607,7 @@
         "kn": "ಹತ್ತು ವರ್ಷಗಳ ಕಾರ್ಯಕ್ರಮಗಳ ನಂತರ ಸಂಸ್ಥೆಯಾಗಿ ನೋಂದಣಿ. ಅದೇ ವರ್ಷ ಅಭಿನವ ಕಾಜಾಣ.",
         "en": "After ten years of programmes, Kaajaana registers as an organisation. Abhinava Kaajaana is held the same year."
       },
-      "album": "kammata"
+      "album": "kammata@Abhinava"
     },
     {
       "y": 2018,
@@ -631,7 +631,7 @@
         "kn": "ಮೋಹನ ತರಂಗಿಣಿ ನಾಟಕದೊಂದಿಗೆ ರಂಗಭೂಮಿಗೆ ಪಯಣ. ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ ಕುರಿತ ಕಾವ್ಯ ಕಮ್ಮಟ.",
         "en": "The first play, Mohana Tarangini, opens the way to theatre. A poetry workshop on people’s culture and democracy is held."
       },
-      "album": "kammata"
+      "album": "plays, kammata@2019"
     },
     {
       "y": 2022,
@@ -643,7 +643,7 @@
         "kn": "ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್ ಕಟ್ಟಡದಲ್ಲಿ ಪ್ರದರ್ಶನ ಕಂಡ ಮೊದಲ ನಾಟಕ ಎಂದು ವರದಿಯಾದ ಅಕ್ಕಯ್.",
         "en": "Akkai is staged at the Karnataka High Court building, reported as the first play ever performed there."
       },
-      "album": "inclusion"
+      "album": "inclusion@Akkai"
     },
     {
       "y": 2023,
@@ -655,7 +655,7 @@
         "kn": "ಕಾಜಾಣ ಯುವ ರಂಗ ಪುರಸ್ಕಾರ ಮತ್ತು ಉದಯೋನ್ಮುಖ ಪ್ರಶಸ್ತಿಗಳ ಮೂಲಕ ಯುವ ರಂಗಕರ್ಮಿಗಳಿಗೆ ಗೌರವ.",
         "en": "Young theatre people are honoured with the Kaajaana Yuva Ranga Puraskara and the Udayonmukha Prashasti."
       },
-      "album": "honours"
+      "album": "honours@2023"
     },
     {
       "y": 2025,
@@ -667,7 +667,7 @@
         "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ. ಹೊಸ ಪುಸ್ತಕ: ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ.",
         "en": "A poetry, theatre and cinema workshop at Kuppalli. A new book, Devaru Karubida Preeti, is published."
       },
-      "album": "kammata"
+      "album": "kammata@2025, books"
     },
     {
       "y": 2026,
@@ -679,7 +679,7 @@
         "kn": "ನಾಗರಬಾವಿಯಲ್ಲಿ ರಿಹರ್ಸಲ್ ಹಾಲ್, ಮೂರು ಹೊಸ ಪುಸ್ತಕಗಳು ಮತ್ತು ಕಾಜಾಣ ರಂಗ ಗೌರವ ಪುರಸ್ಕಾರ.",
         "en": "A rehearsal hall in Nagarabhavi, three new books and the Kaajaana Ranga Gaurava awards."
       },
-      "album": "honours"
+      "album": "books, honours@2026"
     },
     {
       "y": 2027,
@@ -1228,7 +1228,11 @@
           "k": "press"
         }
       ],
-      "cover": "images/gallery/t01.jpg"
+      "cover": "images/gallery/t01.jpg",
+      "short": {
+        "kn": "ಸಿನಿಮೋತ್ಸವ",
+        "en": "Film festival"
+      }
     },
     {
       "id": "kammata",
@@ -1332,7 +1336,11 @@
           }
         }
       ],
-      "cover": "images/gallery/t28.jpg"
+      "cover": "images/gallery/t28.jpg",
+      "short": {
+        "kn": "ಕಮ್ಮಟ",
+        "en": "Kammata"
+      }
     },
     {
       "id": "kavya",
@@ -1490,7 +1498,11 @@
           }
         }
       ],
-      "cover": "images/gallery/t06.jpg"
+      "cover": "images/gallery/t06.jpg",
+      "short": {
+        "kn": "ಕಾವ್ಯ ಕಾಜಾಣ",
+        "en": "Kavya Kaajaana"
+      }
     },
     {
       "id": "plays",
@@ -1630,7 +1642,11 @@
           }
         }
       ],
-      "cover": "images/gallery/t49.jpg"
+      "cover": "images/gallery/t49.jpg",
+      "short": {
+        "kn": "ಪೋಸ್ಟರ್‌ಗಳು",
+        "en": "Posters"
+      }
     },
     {
       "id": "books",
@@ -1725,7 +1741,11 @@
           }
         }
       ],
-      "cover": "images/gallery/t64.jpg"
+      "cover": "images/gallery/t64.jpg",
+      "short": {
+        "kn": "ಪುಸ್ತಕಗಳು",
+        "en": "Books"
+      }
     },
     {
       "id": "honours",
@@ -1873,7 +1893,11 @@
           }
         }
       ],
-      "cover": "images/gallery/t41.jpg"
+      "cover": "images/gallery/t41.jpg",
+      "short": {
+        "kn": "ಪುರಸ್ಕಾರಗಳು",
+        "en": "Awards"
+      }
     },
     {
       "id": "children",
@@ -1924,7 +1948,11 @@
           }
         }
       ],
-      "cover": "images/gallery/t68.jpg"
+      "cover": "images/gallery/t68.jpg",
+      "short": {
+        "kn": "ಮಕ್ಕಳ ರಂಗ",
+        "en": "Children’s theatre"
+      }
     },
     {
       "id": "records",
@@ -1965,7 +1993,11 @@
           }
         }
       ],
-      "cover": "images/gallery/t73.jpg"
+      "cover": "images/gallery/t73.jpg",
+      "short": {
+        "kn": "ದಾಖಲೆಗಳು",
+        "en": "Records"
+      }
     },
     {
       "id": "inclusion",
@@ -2095,7 +2127,11 @@
           }
         }
       ],
-      "cover": "images/gallery/t81.jpg"
+      "cover": "images/gallery/t81.jpg",
+      "short": {
+        "kn": "ಎಲ್ಲರಿಗಾಗಿ ರಂಗ",
+        "en": "Theatre for all"
+      }
     }
   ]
 }

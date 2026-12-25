@@ -471,14 +471,15 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 .cp-addr:empty{display:none}
 .cp-addr b{display:block; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.6); font-weight:600; margin-bottom:4px}
 /* gallery */
-.alb-link{display:inline-flex; align-items:center; gap:7px; margin-top:14px; height:34px; padding:0 14px 0 11px; border-radius:999px; border:1.5px solid rgba(91,60,196,.35); background:rgba(255,255,255,.6); color:var(--violet); font:600 13px/1 inherit; font-family:inherit; cursor:pointer; transition:.2s var(--ease)}
+.alb-links{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px}
+.alb-link{display:inline-flex; align-items:center; gap:7px; height:34px; padding:0 14px 0 11px; border-radius:999px; border:1.5px solid rgba(91,60,196,.35); background:rgba(255,255,255,.6); color:var(--violet); font:600 13px/1 inherit; font-family:inherit; cursor:pointer; transition:.2s var(--ease)}
 .alb-link svg{width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round}
 @media (hover:hover){.alb-link:hover{background:var(--violet); color:#fff; border-color:var(--violet); transform:translateY(-1px)}}
 .alb-link:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:2px}
-.stop .alb-link{margin-top:10px}
+.stop .alb-links{margin-top:10px}
 .shelf-act:empty{display:none}
 .shelf-act{padding:2px 0 14px}
-.sheet-alb{margin-top:20px; padding-bottom:6px}
+.sheet-alb{padding-bottom:6px}.sheet-alb .alb-links{margin-top:20px}
 .alb-rail{display:flex; gap:18px; overflow-x:auto; scroll-snap-type:x proximity; padding:6px 2px 18px; margin-inline:-2px; scrollbar-width:thin; scrollbar-color:rgba(91,60,196,.35) transparent}
 .alb-card{flex:0 0 clamp(220px,24vw,270px); scroll-snap-align:start; text-align:left; display:flex; flex-direction:column; gap:4px; padding:0 0 16px; border-radius:var(--r); background:var(--paper); border:1px solid var(--line); box-shadow:var(--shadow-s); cursor:pointer; font-family:inherit; color:var(--ink); transition:.25s var(--ease)}
 .alb-cov{position:relative; display:block; aspect-ratio:4/3; overflow:hidden; border-radius:var(--r) var(--r) 0 0; background:var(--stage); margin-bottom:10px}
@@ -521,6 +522,46 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 .lb-n.l{left:16px}.lb-n.r{right:16px}
 @media (max-width:700px){.alb-grid{column-width:150px; column-gap:12px}.alb-th{margin-bottom:12px; border-radius:12px}.lb-n{width:42px; height:42px; top:auto; bottom:18px; transform:none}.lb-n.l{left:22%}.lb-n.r{right:22%}.lb-f img{max-height:calc(100vh - 190px)}.alb-x{width:40px; height:40px}}
 @media (prefers-reduced-motion:reduce){.alb,.lb{transition:none}.alb-th img,.alb-cov img{transition:none}}
+
+/* album page polish */
+.alb{background:#120E33; overflow:hidden}
+.alb::before{content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
+  background:
+    radial-gradient(60% 50% at 88% -8%,rgba(255,176,84,.34),transparent 62%),
+    radial-gradient(55% 45% at 6% 12%,rgba(124,92,255,.42),transparent 65%),
+    radial-gradient(70% 50% at 50% 118%,rgba(214,70,160,.28),transparent 62%),
+    linear-gradient(180deg,#1C1553 0%,#130F38 55%,#0E0B2A 100%)}
+.alb::after{content:""; position:absolute; inset:0; pointer-events:none; z-index:0; opacity:.55;
+  background-image:radial-gradient(1.2px 1.2px at 12% 22%,rgba(255,255,255,.7),transparent),radial-gradient(1px 1px at 78% 14%,rgba(255,255,255,.55),transparent),radial-gradient(1.4px 1.4px at 38% 64%,rgba(255,226,180,.6),transparent),radial-gradient(1px 1px at 91% 58%,rgba(255,255,255,.5),transparent),radial-gradient(1.2px 1.2px at 24% 88%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 63% 80%,rgba(255,226,180,.5),transparent);
+  background-size:520px 520px}
+.alb>*{position:relative; z-index:1}
+.alb-top{position:relative; overflow:hidden; align-items:flex-end; padding-top:max(26px,env(safe-area-inset-top)); padding-bottom:22px; border-bottom:0; background:linear-gradient(180deg,rgba(18,14,51,.2),rgba(18,14,51,.85))}
+.alb-top>*{position:relative; z-index:1}
+.alb-top .alb-bg{position:absolute; inset:-30px; width:calc(100% + 60px); height:calc(100% + 60px); object-fit:cover; filter:blur(34px) saturate(1.5); opacity:.38; z-index:0; transform:scale(1.1)}
+.alb-top::after{content:""; position:absolute; left:0; right:0; bottom:0; height:1px; z-index:1; background:linear-gradient(90deg,transparent,rgba(255,208,138,.8),transparent)}
+.alb-eb{display:inline-flex; align-items:center; gap:10px}
+.alb-eb::before{content:""; width:26px; height:2px; background:#FFD08A; border-radius:2px}
+.alb-hd h2{font-size:clamp(26px,4.2vw,44px); line-height:1.15; text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.alb-hd p{font-size:15.5px; color:rgba(255,255,255,.8)}
+.alb-chips{display:flex; gap:8px; overflow-x:auto; padding:14px clamp(18px,4vw,48px) 4px; scrollbar-width:none; flex:none}
+.alb-chips::-webkit-scrollbar{display:none}
+.alb-chips button{flex:none; height:34px; padding:0 14px; border-radius:999px; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.07); color:#fff; font:600 13px/1 inherit; font-family:inherit; cursor:pointer; backdrop-filter:blur(6px); transition:.2s var(--ease); white-space:nowrap}
+@media (hover:hover){.alb-chips button:hover{background:#FFD08A; color:#2E1A06; border-color:#FFD08A}}
+.alb-chips button:focus-visible{outline:3px solid #FFD08A; outline-offset:2px}
+.alb-body{position:relative}
+.alb-g{margin:34px 0 16px; font-size:14px; color:#FFE3B8; letter-spacing:.06em; text-transform:none}
+.alb-g::before{content:""; width:8px; height:8px; border-radius:50%; background:#FFD08A; box-shadow:0 0 0 4px rgba(255,208,138,.2), 0 0 16px 2px rgba(255,208,138,.55); flex:none}
+.alb-th{border:1px solid rgba(255,255,255,.14); background:#fff; box-shadow:0 18px 34px -18px rgba(0,0,0,.85), 0 0 0 1px rgba(0,0,0,.25); animation:albIn .55s var(--ease) both; animation-delay:calc(var(--i) * 40ms)}
+@keyframes albIn{from{opacity:0; transform:translateY(14px) scale(.98)}to{opacity:1; transform:none}}
+.alb-more{margin-top:44px; padding-top:26px; border-top:1px solid rgba(255,255,255,.12)}
+.alb-more h3{margin:0 0 14px; font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:#FFD08A; font-weight:700}
+.alb-more>div{display:flex; flex-wrap:wrap; gap:10px}
+.alb-mc{display:inline-flex; align-items:center; gap:10px; padding:5px 16px 5px 5px; border-radius:999px; border:1px solid rgba(255,255,255,.18); background:rgba(255,255,255,.07); color:#fff; font:600 13.5px/1 inherit; font-family:inherit; cursor:pointer; transition:.2s var(--ease)}
+.alb-mc img{width:34px; height:34px; border-radius:50%; object-fit:cover}
+@media (hover:hover){.alb-mc:hover{background:rgba(255,255,255,.16); transform:translateY(-2px)}}
+.alb-mc:focus-visible{outline:3px solid #FFD08A; outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.alb-th{animation:none}}
+@media (max-width:700px){.alb-top{padding-bottom:16px}.alb-g{margin-top:26px}}
 /* contact panel */
 .cpanel{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); border-radius:30px; overflow:hidden; color:#fff; position:relative; isolation:isolate;
   background:radial-gradient(120% 90% at 0% 0%,#3B2A86 0%,#241B57 48%,#17123A 100%); box-shadow:0 40px 70px -34px rgba(23,18,58,.75), 0 0 0 1px rgba(255,255,255,.08) inset}
@@ -1477,9 +1518,11 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
 <!-- Album viewer -->
 <div class="alb" id="alb" role="dialog" aria-modal="true" aria-labelledby="albT" hidden>
   <div class="alb-top">
+    <img class="alb-bg" id="albBg" alt="" aria-hidden="true">
     <div class="alb-hd"><div class="alb-eb" id="albEb"></div><h2 class="display" id="albT"></h2><p id="albS"></p></div>
     <button class="alb-x" id="albX" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
+  <div class="alb-chips" id="albChips" role="group" aria-label="Sections"></div>
   <div class="alb-body" id="albBody"></div>
 </div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo" hidden>
@@ -1550,6 +1593,7 @@ const UI = {
   'g.view':        {kn:'ಚಿತ್ರಗಳನ್ನು ನೋಡಿ', en:'View photos'},
   'g.open':        {kn:'ಆಲ್ಬಮ್ ತೆರೆಯಿರಿ', en:'Open album'},
   'g.items':       {kn:'ಚಿತ್ರಗಳು', en:'items'},
+  'g.more':        {kn:'ಇನ್ನಷ್ಟು ಆಲ್ಬಮ್‌ಗಳು', en:'More albums'},
   'g.album':       {kn:'ಆಲ್ಬಮ್', en:'Album'},
   'g.close':       {kn:'ಮುಚ್ಚಿ', en:'Close'},
   'k.invite':      {kn:'ಆಹ್ವಾನ', en:'Invitation'},
@@ -1828,8 +1872,17 @@ function paintAddr(){
 /* ── gallery: album hub, album viewer, lightbox ─────────────── */
 let ALBUMS = [], curAlb = null, albOpener = null, lbList = [], lbI = 0;
 const albById = id => ALBUMS.find(a => a.id === id);
-const albBtn = (id, label) => albById(id)
-  ? `<button class="alb-link" type="button" data-album="${esc(id)}"><svg viewBox="0 0 24 24"><path d="${icon('images')}"/></svg>${esc(label || t('g.view'))}</button>` : '';
+const albBtn = ref => {
+  const refs = String(ref || '').split(',').map(x => x.trim()).filter(Boolean)
+    .map(x => { const k = x.split('@'); return {id: k[0].trim(), key: (k[1] || '').trim()}; })
+    .filter(r => albById(r.id));
+  if (!refs.length) return '';
+  const multi = refs.length > 1;
+  return `<div class="alb-links">` + refs.map(r => {
+    const a = albById(r.id), label = multi ? (L(a.short) || L(a.t)) : t('g.view');
+    return `<button class="alb-link" type="button" data-album="${esc(r.id)}" data-key="${esc(r.key)}"><svg viewBox="0 0 24 24"><path d="${icon('images')}"/></svg>${esc(label)}</button>`;
+  }).join('') + `</div>`;
+};
 
 function paintHub(){
   const sec = document.getElementById('gallery');
@@ -1851,35 +1904,49 @@ function paintAlbum(){
   const a = curAlb; if (!a) return;
   document.getElementById('albEb').textContent = t('g.album');
   document.getElementById('albT').textContent = L(a.t);
-  document.getElementById('albS').textContent = (L(a.sub) || '') + ' · ' + n(a.items.length) + ' ' + t('g.items');
+  document.getElementById('albS').textContent = L(a.sub) || '';
+  document.getElementById('albBg').src = a.cover || (a.items[0] && a.items[0].th) || '';
   document.getElementById('albX').setAttribute('aria-label', t('g.close'));
-  let html = '', lastG = null;
+  let html = '', lastG = null, gi = 0; const groups = [];
   const mixed = new Set(a.items.map(x => x.k)).size > 1;
   a.items.forEach((it, i) => {
     const g = it.g ? L(it.g) : '';
     if (g !== lastG){
       if (lastG !== null) html += '</div>';
-      html += (g ? `<h3 class="alb-g">${esc(g)}</h3>` : '') + '<div class="alb-grid">';
+      if (g){ html += `<h3 class="alb-g" id="alg${gi}" data-en="${esc((it.g && it.g.en) || g)}">${esc(g)}</h3>`; groups.push({id: 'alg' + gi, t: g}); gi++; }
+      html += '<div class="alb-grid">';
       lastG = g;
     }
     const cap = L(it.c) || '', kind = (it.k && mixed) ? t('k.' + it.k) : '';
-    html += `<button class="alb-th" type="button" data-i="${i}" aria-label="${esc(cap || kind || String(i + 1))}">
-      <img src="${esc(it.th || it.src)}" alt="${esc(cap || kind)}" loading="lazy" decoding="async">
+    html += `<button class="alb-th" type="button" data-i="${i}" style="--i:${Math.min(i, 12)}" aria-label="${esc(cap || kind || String(i + 1))}">
+      <img src="${esc(it.th || it.src)}" alt="${esc(cap || kind)}" decoding="async">
       ${kind ? `<span class="alb-k">${esc(kind)}</span>` : ''}${cap ? `<span class="alb-c">${esc(cap)}</span>` : ''}</button>`;
   });
-  document.getElementById('albBody').innerHTML = html + (lastG !== null ? '</div>' : '');
+  html += (lastG !== null ? '</div>' : '');
+  const others = ALBUMS.filter(x => x.id !== a.id);
+  html += `<div class="alb-more"><h3>${esc(t('g.more'))}</h3><div>${others.map(o => `<button type="button" data-album="${esc(o.id)}" class="alb-mc"><img src="${esc(o.cover || '')}" alt="" loading="lazy"><span>${esc(L(o.short) || L(o.t))}</span></button>`).join('')}</div></div>`;
+  document.getElementById('albBody').innerHTML = html;
+  const chips = document.getElementById('albChips');
+  chips.style.display = groups.length > 1 ? '' : 'none';
+  chips.innerHTML = groups.length > 1 ? groups.map(g => `<button type="button" data-g="${g.id}">${esc(g.t)}</button>`).join('') : '';
+  chips.querySelectorAll('button').forEach(b => b.onclick = () => albGo(document.getElementById(b.dataset.g)));
   document.querySelectorAll('#albBody .alb-th').forEach(b => b.onclick = () => openLb(+b.dataset.i));
 }
+function albGo(el){
+  const body = document.getElementById('albBody'); if (!el) { body.scrollTop = 0; return; }
+  body.scrollTo({top: el.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - 14, behavior: 'smooth'});
+}
 
-function showAlbum(id, push){
+function showAlbum(id, push, key){
   const a = albById(id); if (!a) return;
   curAlb = a;
   paintAlbum();
   const box = document.getElementById('alb');
   box.hidden = false; requestAnimationFrame(() => box.classList.add('open'));
-  document.getElementById('albBody').scrollTop = 0;
+  const body = document.getElementById('albBody'); body.scrollTop = 0;
+  if (key){ const k = key.toLowerCase(); const el = [...body.querySelectorAll('.alb-g')].find(h => (h.dataset.en || '').toLowerCase().includes(k)); if (el){ const imgs = [...body.querySelectorAll('.alb-th img')]; Promise.race([Promise.all(imgs.map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r; }))), new Promise(r => setTimeout(r, 2500))]).then(() => { const t0 = body.getBoundingClientRect().top; body.scrollTop = el.getBoundingClientRect().top - t0 + body.scrollTop - 14; }); } }
   document.body.style.overflow = 'hidden';
-  if (push) history.pushState({alb: id}, '', '#album=' + id);
+  if (push){ if (history.state && history.state.alb) history.replaceState({alb: id}, '', '#album=' + id); else history.pushState({alb: id}, '', '#album=' + id); }
   setTimeout(() => document.getElementById('albX').focus({preventScroll:true}), 60);
 }
 function hideAlbum(){
@@ -1918,7 +1985,7 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-album]'); if (!b) return;
   e.preventDefault(); albOpener = b;
   if (sheet.classList.contains('open')) closeSheet();
-  showAlbum(b.dataset.album, true);
+  showAlbum(b.dataset.album, true, b.dataset.key);
 });
 document.getElementById('albX').onclick = closeAlbum;
 document.getElementById('lbX').onclick = closeLb;

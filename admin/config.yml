@@ -856,7 +856,7 @@ collections:
           name: en
           widget: list
           required: false
-      - {label: 'View photos button: album id (e.g. kammata, kavya, books, honours; leave empty for none)', name: album, widget: string, required: false}
+      - {label: 'View photos buttons. Album id(s), comma separated. Optional: id@word jumps to the group with that word (e.g. kavya, kammata@2019, books). Leave empty for none', name: album, widget: string, required: false}
       summary: '{{fields.t.en}}'
     - label: ಮುಖ್ಯಸ್ಥರು · Leads
       name: leads
@@ -1027,7 +1027,7 @@ collections:
           name: en
           widget: text
           required: false
-      - {label: 'View photos button: album id (e.g. kammata, kavya, books, honours; leave empty for none)', name: album, widget: string, required: false}
+      - {label: 'View photos buttons. Album id(s), comma separated. Optional: id@word jumps to the group with that word (e.g. kavya, kammata@2019, books). Leave empty for none', name: album, widget: string, required: false}
       summary: '{{fields.y}} {{fields.h.en}}'
     - label: ಕಾರ್ಯಾಗಾರ · What we offer
       name: services
@@ -1116,6 +1116,13 @@ collections:
         fields:
         - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
         - {label: English, name: en, widget: string, required: false}
+      - label: Short name for buttons
+        name: short
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
       - {label: Cover thumbnail, name: cover, widget: image, required: false, allow_multiple: false}
       - label: ಚಿತ್ರಗಳು · Photos
         name: items
@@ -1173,7 +1180,7 @@ collections:
           name: en
           widget: text
           required: false
-      - {label: 'View photos button: album id (e.g. kammata, kavya, books, honours; leave empty for none)', name: album, widget: string, required: false}
+      - {label: 'View photos buttons. Album id(s), comma separated. Optional: id@word jumps to the group with that word (e.g. kavya, kammata@2019, books). Leave empty for none', name: album, widget: string, required: false}
       summary: '{{fields.t.en}}'
     - label: ಪುಸ್ತಕಗಳು · Books
       name: books
