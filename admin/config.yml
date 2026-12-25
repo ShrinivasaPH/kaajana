@@ -958,6 +958,41 @@ collections:
         widget: string
         required: false
         hint: '81234 07755'
+    - label: ಕಚೇರಿ ನಕ್ಷೆ · Office location (footer)
+      name: office
+      widget: object
+      collapsed: true
+      fields:
+      - label: Show on the site?
+        name: show
+        widget: boolean
+        default: true
+      - label: ಲೇಬಲ್ · Label
+        name: label
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: string
+          required: false
+        - label: English
+          name: en
+          widget: string
+          required: false
+      - label: Place name shown
+        name: name
+        widget: string
+        required: false
+      - label: Google Maps link (opens when tapped)
+        name: mapUrl
+        widget: string
+        required: false
+        hint: 'The share link, e.g. https://maps.app.goo.gl/...'
+      - label: Map embed link
+        name: mapEmbed
+        widget: string
+        required: false
+        hint: 'Google Maps → Share → Embed a map → copy ONLY the address inside src="..." (starts with https://www.google.com/maps/embed?)'
     - label: ಸಾಮಾಜಿಕ ಜಾಲತಾಣ · Social links
       name: social
       widget: list

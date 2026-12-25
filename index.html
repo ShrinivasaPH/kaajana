@@ -430,6 +430,25 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 .play:active,.person:active{transform:scale(.985)}
 .btn:active{transform:translateY(1px)}
 /* ── social row + scroll to top ─────────────────────────── */
+/* office */
+.office-row{display:flex; justify-content:center; padding-bottom:30px}
+.office-row:empty{display:none}
+.office{display:grid; grid-template-columns:minmax(0,300px) minmax(0,1fr); align-items:stretch; gap:0; width:100%; max-width:720px; background:var(--bg); border:1px solid var(--line); border-radius:var(--r); overflow:hidden; box-shadow:var(--shadow-s)}
+.office .om{position:relative; min-height:170px; background:var(--stage)}
+.office iframe{position:absolute; inset:0; width:100%; height:100%; border:0; pointer-events:none; filter:saturate(.9)}
+.office .om.live iframe{pointer-events:auto}
+.office .ov{position:absolute; inset:0; display:grid; place-items:end start; padding:12px; background:none; border:0; cursor:pointer}
+.office .ov span{font-size:12px; font-weight:600; color:var(--violet); background:rgba(255,255,255,.92); padding:6px 12px; border-radius:999px; box-shadow:0 4px 12px -4px rgba(30,20,80,.35)}
+.office .om.live .ov{display:none}
+.office .oi{display:flex; flex-direction:column; justify-content:center; gap:4px; padding:20px 24px}
+.office .ol{font-size:12.5px; color:var(--ink2); display:flex; align-items:center; gap:7px}
+.office .ol svg{width:16px; height:16px; fill:none; stroke:var(--violet); stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round}
+.office .on{font-weight:700; font-size:19px; color:var(--ink)}
+.office .oa{align-self:flex-start; margin-top:12px; display:inline-flex; align-items:center; gap:7px; height:40px; padding:0 18px; border-radius:999px; background:var(--violet); color:#fff; font-size:14px; font-weight:600; text-decoration:none; transition:.2s var(--ease)}
+.office .oa svg{width:15px; height:15px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+@media (hover:hover){.office .oa:hover{transform:translateY(-2px); box-shadow:0 10px 18px -10px rgba(91,60,196,.7)}}
+.office .oa:focus-visible,.office .ov:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:-3px}
+@media (max-width:600px){.office{grid-template-columns:1fr}.office .om{min-height:190px}.office .oi{padding:18px 20px 22px}}
 /* call + copy */
 .call-row{display:flex; justify-content:center; padding-block:14px 26px}
 .call-row:empty{display:none}
@@ -1293,6 +1312,7 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
 <footer>
   <div class="wrap social-row" id="social"></div>
   <div class="wrap call-row" id="callRow"></div>
+  <div class="wrap office-row" id="officeRow"></div>
   <div class="wrap foot">
     <span data-i18n="foot.left"></span>
     <span data-i18n="foot.right"></span>
@@ -1362,6 +1382,8 @@ const UI = {
   'call.go':       {kn:'Call', en:'Call'},
   'call.copy':     {kn:'Copy', en:'Copy'},
   'call.done':     {kn:'Copied', en:'Copied'},
+  'office.open':   {kn:'ಗೂಗಲ್ ಮ್ಯಾಪ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ', en:'Open in Google Maps'},
+  'office.tap':    {kn:'ನಕ್ಷೆ ಬಳಸಲು ಒತ್ತಿ', en:'Tap to explore'},
   'plays.all':     {kn:'ಎಲ್ಲ', en:'All'},
   'plays.soon':    {kn:'ಶೀಘ್ರದಲ್ಲಿ', en:'Coming soon'},
   'preview':       {kn:'ಕಾಜಾಣ ರಂಗ ತಂಡ.</b>', en:'Kaajaana Ranga Tanda.</b>'},
@@ -1440,6 +1462,7 @@ function applyContent(C){
   SOCIAL   = C.social     || [];
   REACH    = C.reach      || [];
   CALLUS   = C.callus     || null;
+  OFFICE   = C.office     || null;
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -1584,6 +1607,24 @@ function paintVoices(){
       <p>${esc(L(v.q))}</p>
       <div class="who">${esc(L(v.w))}</div>
     </div>`).join('');
+}
+
+let OFFICE = null;
+function paintOffice(){
+  const box = document.getElementById('officeRow'), o = OFFICE;
+  const emb = o ? String(o.mapEmbed || '').trim() : '', url = o ? String(o.mapUrl || '').trim() : '';
+  if (!o || o.show === false || (!MAP_OK.test(emb) && !/^https:\/\//i.test(url))){ box.innerHTML = ''; box.dataset.src = ''; return; }
+  const label = L(o.label) || '', name = o.name || '';
+  const mapHtml = MAP_OK.test(emb)
+    ? `<div class="om"><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="${esc(label)}" src="${esc(emb)}"></iframe><button class="ov" type="button" aria-label="${esc(t('office.tap'))}"><span>${esc(t('office.tap'))}</span></button></div>`
+    : '';
+  box.innerHTML = `<div class="office">${mapHtml}<div class="oi">
+      <span class="ol"><svg viewBox="0 0 24 24"><path d="${icon('location')}"/></svg>${esc(label)}</span>
+      <span class="on">${esc(name)}</span>
+      ${/^https:\/\//i.test(url) ? `<a class="oa" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(t('office.open'))}<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a>` : ''}
+    </div></div>`;
+  const ov = box.querySelector('.ov');
+  if (ov) ov.onclick = () => box.querySelector('.om').classList.add('live');
 }
 
 let CALLUS = null;
@@ -2050,7 +2091,7 @@ async function boot(){
 
 function render(){
   paintStatic(); paintTicker(); paintKammata(); paintLedger(); paintChips(); paintPlays();
-  paintSocial(); paintCall();
+  paintSocial(); paintCall(); paintOffice();
   paintJourney(); paintTeam(); paintSvc(); paintVoices(); paintReach();
   document.title = lang === 'kn' ? 'ಕಾಜಾಣ ರಂಗತಂಡ · ಬೆಂಗಳೂರು' : 'Kaajaana Theatre · Bengaluru';
 }
