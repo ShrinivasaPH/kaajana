@@ -455,6 +455,18 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 @media (max-width:900px){.svc.prog{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.svc.prog{grid-template-columns:1fr}}
 .plays-more{margin:26px 0 0; color:var(--ink2); font-size:15.5px; max-width:70ch}
+.shelf{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:24px; align-items:start}
+.shelf-col{background:var(--paper); border:1px solid var(--line); border-radius:var(--r); padding:26px 26px 14px; box-shadow:var(--shadow-m)}
+.shelf-col h3{margin:0 0 6px; font-size:22px}
+.shelf-note{margin:0 0 8px; color:var(--ink2); font-size:14.5px}
+.dl{margin-top:10px}
+.dl-row{display:grid; grid-template-columns:54px minmax(0,1fr); gap:14px; padding:13px 0; border-top:1px dashed var(--line)}
+.dl-row:first-child{border-top:0}
+.dl-y{font-size:13px; font-weight:700; letter-spacing:.08em; color:var(--violet); padding-top:3px}
+.dl-t{font-weight:600; font-size:16.5px; line-height:1.4}
+.dl-s{color:var(--ink2); font-size:14px; margin-top:2px}
+@media (max-width:900px){.shelf{grid-template-columns:1fr}}
+@media (max-width:520px){.shelf-col{padding:20px 18px 8px}.dl-row{grid-template-columns:46px minmax(0,1fr); gap:10px}}
 /* contact panel */
 .cpanel{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); border-radius:30px; overflow:hidden; color:#fff; position:relative; isolation:isolate;
   background:radial-gradient(120% 90% at 0% 0%,#3B2A86 0%,#241B57 48%,#17123A 100%); box-shadow:0 40px 70px -34px rgba(23,18,58,.75), 0 0 0 1px rgba(255,255,255,.08) inset}
@@ -1328,6 +1340,26 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
     <div class="crew rise" id="crew"></div>
   </section>
 
+  <!-- BOOKS + HONOURS -->
+  <section class="sect wrap" id="shelf">
+    <div class="sect-head rise">
+      <div class="eyebrow" data-i18n="shelf.eyebrow"></div>
+      <h2 class="display" data-i18n="shelf.h"></h2>
+      <p data-i18n="shelf.sub"></p>
+    </div>
+    <div class="shelf rise">
+      <div class="shelf-col">
+        <h3 class="display" data-i18n="shelf.booksH"></h3>
+        <div class="dl" id="bookList"></div>
+      </div>
+      <div class="shelf-col">
+        <h3 class="display" data-i18n="shelf.honoursH"></h3>
+        <p class="shelf-note" data-i18n="shelf.honoursNote"></p>
+        <div class="dl" id="honourList"></div>
+      </div>
+    </div>
+  </section>
+
   <!-- INVITE -->
   <section class="sect wrap" id="invite">
     <div class="invite rise">
@@ -1520,6 +1552,8 @@ function applyContent(C){
   CREW     = C.crew       || [];
   SVCS     = C.services   || [];
   PROGS    = C.programmes || [];
+  BOOKS    = C.books      || [];
+  HONOURS  = C.honours    || [];
   VOICES   = C.voices     || [];
   SOCIAL   = C.social     || [];
   REACH    = C.reach      || [];
@@ -1670,6 +1704,16 @@ function paintProg(){
       <h3>${esc(L(s.t))}</h3>
       <p>${esc(L(s.d))}</p>
     </div>`).join('');
+}
+
+function paintShelf(){
+  document.getElementById('shelf').style.display = (BOOKS.length || HONOURS.length) ? '' : 'none';
+  document.getElementById('bookList').innerHTML = BOOKS.map(b => `
+    <div class="dl-row"><span class="dl-y">${n(b.y)}</span>
+      <div><div class="dl-t">${esc(L(b.t))}</div><div class="dl-s">${esc([L(b.by), L(b.k)].filter(Boolean).join(' · '))}</div></div></div>`).join('');
+  document.getElementById('honourList').innerHTML = HONOURS.map(h => `
+    <div class="dl-row"><span class="dl-y">${n(h.y)}</span>
+      <div><div class="dl-t">${esc(L(h.who))}</div>${L(h.a) ? `<div class="dl-s">${esc(L(h.a))}</div>` : ''}</div></div>`).join('');
 }
 
 function paintVoices(){

@@ -214,6 +214,32 @@
         "kn": "ಕಾವ್ಯ, ರಂಗಭೂಮಿ, ಸಿನಿಮಾ, ಜಾನಪದ, ಪರಿಸರ ಮತ್ತು ಮಕ್ಕಳ ಸೃಜನಶೀಲತೆ: ಎಲ್ಲವೂ ಇಲ್ಲಿ ಒಂದೇ ಕುಟುಂಬ.",
         "en": "Poetry, theatre, cinema, folk arts, the environment and children’s creativity, all in one family."
       }
+    },
+    "shelf": {
+      "eyebrow": {
+        "kn": "ಪುಸ್ತಕ ಮತ್ತು ಗೌರವ",
+        "en": "Books and honours"
+      },
+      "h": {
+        "kn": "ಬರಹವನ್ನೂ ಬರಹಗಾರರನ್ನೂ ಬೆಳೆಸುತ್ತಾ",
+        "en": "Growing writing and writers"
+      },
+      "sub": {
+        "kn": "ಕಾಜಾಣ ಪ್ರಕಟಿಸಿದ ಪುಸ್ತಕಗಳು ಮತ್ತು ಪ್ರತಿ ವರ್ಷ ಯುವ ಪ್ರತಿಭೆಗಳಿಗೆ ನೀಡುವ ಪುರಸ್ಕಾರ.",
+        "en": "The books Kaajaana has published, and the awards it gives to young talent."
+      },
+      "booksH": {
+        "kn": "ಕಾಜಾಣದ ಪ್ರಕಟಣೆಗಳು",
+        "en": "Kaajaana publications"
+      },
+      "honoursH": {
+        "kn": "ಕಾಜಾಣ ಯುವ ಪುರಸ್ಕಾರ",
+        "en": "Kaajaana Yuva Puraskara"
+      },
+      "honoursNote": {
+        "kn": "ಕಾವ್ಯ, ರಂಗಭೂಮಿ ಮತ್ತು ಸಿನಿಮಾ ಕ್ಷೇತ್ರದ ಪ್ರತಿಭಾವಂತ ಯುವ ಮಿತ್ರರಿಗೆ ಪ್ರತಿ ವರ್ಷ. ಪ್ರಶಸ್ತಿ, ಕುವೆಂಪು ಅವರ ಪುತ್ಥಳಿ ಮತ್ತು ಐದು ಸಾವಿರ ರೂಪಾಯಿ ನಗದು.",
+        "en": "Given each year to promising young people in poetry, theatre and cinema, from Karnataka and beyond. It carries a citation, a bust of Kuvempu and ₹5,000 in cash."
+      }
     }
   },
   "ledger": [
@@ -753,6 +779,244 @@
       "d": {
         "kn": "ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರನ್ನು ಕೇಂದ್ರದಲ್ಲಿಟ್ಟ ಹಲವು ಕಾರ್ಯಕ್ರಮಗಳು. ಅಕ್ಕಯ್, ಮಾತಾ ಮತ್ತು ಡಾಲ್ ಹೌಸ್ ನಾಟಕಗಳಲ್ಲೂ ಇದೇ ಆಶಯ.",
         "en": "Programmes centred on gender minorities, and the same spirit in the plays Akkai, Maatha and Doll House."
+      }
+    }
+  ],
+  "books": [
+    {
+      "y": 2018,
+      "t": {
+        "kn": "ಅಪ್ಪನ ಗಿಲಾಸು",
+        "en": "Appana Gilaasu"
+      },
+      "k": {
+        "kn": "ಕಾವ್ಯ",
+        "en": "Poetry"
+      },
+      "by": {
+        "kn": "ನಾಗರಾಜ ಪೂಜಾರ",
+        "en": "Nagaraja Poojar"
+      }
+    },
+    {
+      "y": 2020,
+      "t": {
+        "kn": "ಮುದ್ದು ಮಗಳೇ",
+        "en": "Muddu Magale"
+      },
+      "k": {
+        "kn": "ಅನುಭವ ಕಥನ",
+        "en": "Memoir"
+      },
+      "by": {
+        "kn": "ಲತಾ ಶ್ರೀನಿವಾಸ್",
+        "en": "Lata Srinivas"
+      }
+    },
+    {
+      "y": 2020,
+      "t": {
+        "kn": "ಕರುಳ ಬಳ್ಳಿ ಮತ್ತು ಜೀವ ಕಾರುಣ್ಯ",
+        "en": "Karula Balli mattu Jeeva Karunya"
+      },
+      "k": {
+        "kn": "ಕಾವ್ಯ",
+        "en": "Poetry"
+      },
+      "by": {
+        "kn": "ಶಿವಶಂಕರ ಸೀಗೆಹಟ್ಟಿ",
+        "en": "Shivashankara Seegehatti"
+      }
+    },
+    {
+      "y": 2021,
+      "t": {
+        "kn": "ರೂಬಿಕ್ಸ್ ಕ್ಯೂಬ್ ಮತ್ತಿತರ ನಾಟಕಗಳು",
+        "en": "Rubik’s Cube mattitara Natakagalu"
+      },
+      "k": {
+        "kn": "ನಾಟಕಗಳು",
+        "en": "Plays"
+      },
+      "by": {
+        "kn": "ಡಾ. ಬೇಲೂರು ರಘುನಂದನ್",
+        "en": "Dr. Beluru Raghunandan"
+      }
+    },
+    {
+      "y": 2021,
+      "t": {
+        "kn": "ಹುದುಗಿಟ್ಟ ಭಾವಗಳ ಮತ್ತೆ ನುಡಿಸಿ",
+        "en": "Hudugitta Bhavagala Matte Nudisi"
+      },
+      "k": {
+        "kn": "ಕಾವ್ಯ",
+        "en": "Poetry"
+      },
+      "by": {
+        "kn": "ಶಾಂತ ಜಯಾನಂದ್",
+        "en": "Shantha Jayanand"
+      }
+    },
+    {
+      "y": 2025,
+      "t": {
+        "kn": "ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ",
+        "en": "Devaru Karubida Preeti"
+      },
+      "k": {
+        "kn": "ಪ್ರಬಂಧ",
+        "en": "Essays"
+      },
+      "by": {
+        "kn": "ಹಳ್ಳಿ ವೆಂಕಟೇಶ್",
+        "en": "Halli Venkatesh"
+      }
+    },
+    {
+      "y": 2026,
+      "t": {
+        "kn": "ಹಣತೆ ಹಚ್ಚಿಬಿಡಿ ಹೆಜ್ಜೆ ಹೆಜ್ಜೆಗೂ",
+        "en": "Hanate Hachchibidi Hejje Hejjegu"
+      },
+      "k": {
+        "kn": "ಕಾವ್ಯ",
+        "en": "Poetry"
+      },
+      "by": {
+        "kn": "ಮುರ್ತುಜಾಬೇಗಂ ಕೊಡಗಲಿ",
+        "en": "Murtujabegam Kodagali"
+      }
+    },
+    {
+      "y": 2026,
+      "t": {
+        "kn": "ಗಿಲಿಗಿಂಚಿ 2",
+        "en": "Giligimchi 2"
+      },
+      "k": {
+        "kn": "ಚುಟುಕುಗಳು",
+        "en": "Short verses"
+      },
+      "by": {
+        "kn": "ಮುರ್ತುಜಾಬೇಗಂ ಕೊಡಗಲಿ",
+        "en": "Murtujabegam Kodagali"
+      }
+    },
+    {
+      "y": 2026,
+      "t": {
+        "kn": "ಅಂಚೆ ಅಣ್ಣ ರಂಗ ಚಂದ್ರಣ್ಣ",
+        "en": "Anche Anna Ranga Chandranna"
+      },
+      "k": {
+        "kn": "ಜೀವನ ಚರಿತ್ರೆ",
+        "en": "Biography"
+      },
+      "by": {
+        "kn": "ಡಾ. ಬೇಲೂರು ರಘುನಂದನ್",
+        "en": "Dr. Beluru Raghunandan"
+      }
+    }
+  ],
+  "honours": [
+    {
+      "y": 2014,
+      "who": {
+        "kn": "ಟಿ.ಎಸ್. ಗೊರವರ",
+        "en": "T.S. Gorava"
+      },
+      "a": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
+      "y": 2015,
+      "who": {
+        "kn": "ಟಿ.ಕೆ. ದಯಾನಂದ್",
+        "en": "T.K. Dayanand"
+      },
+      "a": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
+      "y": 2017,
+      "who": {
+        "kn": "ಹಳ್ಳಿ ವೆಂಕಟೇಶ್",
+        "en": "Halli Venkatesh"
+      },
+      "a": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
+      "y": 2018,
+      "who": {
+        "kn": "ಮಂಜುನಾಯಕ ಚಳ್ಳೂರು",
+        "en": "Manjunayaka Challur"
+      },
+      "a": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
+      "y": 2019,
+      "who": {
+        "kn": "ಭುವನಾ ಹಿರೇಮಠ",
+        "en": "Bhuvana Hiremath"
+      },
+      "a": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
+      "y": 2021,
+      "who": {
+        "kn": "ರಾಜಗುರು ಹೊಸಕೋಟೆ",
+        "en": "Rajaguru Hosakote"
+      },
+      "a": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
+      "y": 2023,
+      "who": {
+        "kn": "ರವಿಶಂಕರ್ ಎಸ್., ತನುಜ್ ಆರಾಧ್ಯ",
+        "en": "Ravishankar S., Tanuj Aradhya"
+      },
+      "a": {
+        "kn": "ಯುವ ರಂಗ ಪುರಸ್ಕಾರ",
+        "en": "Yuva Ranga Puraskara"
+      }
+    },
+    {
+      "y": 2023,
+      "who": {
+        "kn": "ಅರುಣ್ ಕುಮಾರ್ ಆರ್., ಪ್ರಿಯಾಂಕ ಡಿ.ಎಸ್., ಪ್ರಜ್ವಲ್ ಗೌಡ ಕೆ.ಎಸ್.",
+        "en": "Arun Kumar R., Priyanka D.S., Prajwal Gowda K.S."
+      },
+      "a": {
+        "kn": "ಉದಯೋನ್ಮುಖ ಪ್ರಶಸ್ತಿ",
+        "en": "Udayonmukha Prashasti"
+      }
+    },
+    {
+      "y": 2025,
+      "who": {
+        "kn": "ಅಜಯ್ ಮಂಕೇನಪಲ್ಲಿ",
+        "en": "Ajay Mankenapalli"
+      },
+      "a": {
+        "kn": "",
+        "en": ""
       }
     }
   ],

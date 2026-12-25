@@ -588,6 +588,83 @@ collections:
             name: en
             widget: text
             required: false
+      - label: ಪುಸ್ತಕ ಮತ್ತು ಗೌರವ ವಿಭಾಗ · Books and honours section
+        name: shelf
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: string
+            required: false
+          - label: English
+            name: en
+            widget: string
+            required: false
+        - label: Heading
+          name: h
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: string
+            required: false
+          - label: English
+            name: en
+            widget: string
+            required: false
+        - label: Sub-heading
+          name: sub
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: text
+            required: false
+          - label: English
+            name: en
+            widget: text
+            required: false
+        - label: Books heading
+          name: booksH
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: string
+            required: false
+          - label: English
+            name: en
+            widget: string
+            required: false
+        - label: Honours heading
+          name: honoursH
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: string
+            required: false
+          - label: English
+            name: en
+            widget: string
+            required: false
+        - label: Honours note
+          name: honoursNote
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: text
+            required: false
+          - label: English
+            name: en
+            widget: text
+            required: false
     - label: ಅಂಕಿ ಅಂಶ · Numbers strip
       name: ledger
       widget: list
@@ -1031,6 +1108,80 @@ collections:
           widget: text
           required: false
       summary: '{{fields.t.en}}'
+    - label: ಪುಸ್ತಕಗಳು · Books
+      name: books
+      widget: list
+      collapsed: true
+      fields:
+      - {label: Year, name: y, widget: string, required: false}
+      - label: ಶೀರ್ಷಿಕೆ · Title
+        name: t
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: string
+          required: false
+        - label: English
+          name: en
+          widget: string
+          required: false
+      - label: ಲೇಖಕರು · Author
+        name: by
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: string
+          required: false
+        - label: English
+          name: en
+          widget: string
+          required: false
+      - label: ಪ್ರಕಾರ · Kind (poetry, essays...)
+        name: k
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: string
+          required: false
+        - label: English
+          name: en
+          widget: string
+          required: false
+      summary: '{{fields.y}} {{fields.t.en}}'
+    - label: ಯುವ ಪುರಸ್ಕಾರ · Yuva Puraskara recipients
+      name: honours
+      widget: list
+      collapsed: true
+      fields:
+      - {label: Year, name: y, widget: string, required: false}
+      - label: ಹೆಸರು · Name(s)
+        name: who
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: string
+          required: false
+        - label: English
+          name: en
+          widget: string
+          required: false
+      - label: ಪ್ರಶಸ್ತಿ ಹೆಸರು · Award name (optional)
+        name: a
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: string
+          required: false
+        - label: English
+          name: en
+          widget: string
+          required: false
+      summary: '{{fields.y}} {{fields.who.en}}'
     - label: ಕರೆ ಬಟನ್ · Call and copy number (footer)
       name: callus
       widget: object
