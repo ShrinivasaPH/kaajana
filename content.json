@@ -1929,6 +1929,10 @@
           "c": {
             "kn": "ಚಿಟ್ಟೆ",
             "en": "Chitte"
+          },
+          "g": {
+            "kn": "ಚಿಟ್ಟೆ",
+            "en": "Chitte"
           }
         },
         {
@@ -1938,23 +1942,39 @@
           "c": {
             "kn": "ಚಿಟ್ಟೆ, ೧೦೦ನೇ ಪ್ರದರ್ಶನ",
             "en": "Chitte, the 100th show"
+          },
+          "g": {
+            "kn": "ಚಿಟ್ಟೆ",
+            "en": "Chitte"
           }
         },
         {
           "src": "images/gallery/g69.jpg",
           "th": "images/gallery/t69.jpg",
-          "k": "photo"
+          "k": "photo",
+          "g": {
+            "kn": "ಚಿಟ್ಟೆ",
+            "en": "Chitte"
+          }
         },
         {
           "src": "images/gallery/g70.jpg",
           "th": "images/gallery/t70.jpg",
-          "k": "photo"
+          "k": "photo",
+          "g": {
+            "kn": "ಚಿಟ್ಟೆ",
+            "en": "Chitte"
+          }
         },
         {
           "src": "images/gallery/g19.jpg",
           "th": "images/gallery/t19.jpg",
           "k": "invite",
           "c": {
+            "kn": "ಚಿಣ್ಣರ ಕಾಜಾಣ, ಗೌರಿಬಿದನೂರು, ೨೦೧೫",
+            "en": "Chinnara Kaajaana, Gauribidanur, 2015"
+          },
+          "g": {
             "kn": "ಚಿಣ್ಣರ ಕಾಜಾಣ, ಗೌರಿಬಿದನೂರು, ೨೦೧೫",
             "en": "Chinnara Kaajaana, Gauribidanur, 2015"
           }
