@@ -1605,8 +1605,7 @@ function openSheet(idx){
     ${story ? `<h3 class="display" style="font-size:21px;margin:0 0 8px">${esc(t('sheet.story'))}</h3>
     <p style="margin:0 0 22px;color:var(--ink2);font-size:17px">${esc(story)}</p>` : ''}
     ${venues.length ? `<h3 class="display" style="font-size:21px;margin:0 0 4px">${esc(t('sheet.venues'))}</h3>
-    <div class="venues">${venues.map(v => `<span>${esc(v)}</span>`).join('')}</div>` : ''}
-    <div class="strip">${[1,2,3,4].map(() => `<div class="frame">${esc(t('sheet.photos'))}</div>`).join('')}</div>`;
+    <div class="venues">${venues.map(v => `<span>${esc(v)}</span>`).join('')}</div>` : ''}`;
   sheet.classList.add('open');
   document.body.style.overflow = 'hidden';
   sheet.querySelector('.close').focus();
