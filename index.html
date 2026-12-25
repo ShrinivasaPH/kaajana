@@ -1467,7 +1467,8 @@ function paintLedger(){
 function paintChips(){
   const box = document.getElementById('chips');
   box.innerHTML = '';
-  [{id:'all', kn:t('plays.all'), en:t('plays.all')}, ...TAGS].forEach(tag => {
+  const used = new Set(PLAYS.filter(p => !p.soon).map(p => p.tag));
+  [{id:'all', kn:t('plays.all'), en:t('plays.all')}, ...TAGS.filter(x => used.has(x.id))].forEach(tag => {
     const b = el('button', 'chip', esc(tag.id === 'all' ? t('plays.all') : L(tag)));
     b.type = 'button';
     b.setAttribute('aria-pressed', String(filter === tag.id));
@@ -1554,6 +1555,7 @@ function paintSvc(){
 }
 
 function paintVoices(){
+  document.getElementById('voices').style.display = VOICES.length ? '' : 'none';
   document.getElementById('voiceGrid').innerHTML = VOICES.map(v => `
     <div class="voice">
       <div class="voice-mark">“</div>
