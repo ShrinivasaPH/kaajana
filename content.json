@@ -468,66 +468,9 @@
         "kn": "ಲ",
         "en": "L"
       }
-  ],
-  "crew": [
-    {
-      "img": "images/raviteja.jpg",
-      "n": {
-        "kn": "ರವಿತೇಜ",
-        "en": "Raviteja"
-      },
-      "r": {
-        "kn": "ರಂಗದ ಹಿಂದೆ",
-        "en": "Backstage"
-      },
-      "b": {
-        "kn": "ಬೆಳಕು, ಧ್ವನಿ, ಸೆಟ್ ಅಥವಾ ರಂಗ ವ್ಯವಸ್ಥೆ.",
-        "en": "Light, sound, set, stage management."
-      },
-      "mono": {
-        "kn": "ರ",
-        "en": "R"
-      }
-    },
-    {
-      "img": "images/pavan.jpg",
-      "n": {
-        "kn": "ಪವನ್ ಸಿಹಿಮೊಗ್ಗೆ",
-        "en": "Pavan Sihimogge"
-      },
-      "r": {
-        "kn": "ರಂಗದ ಹಿಂದೆ",
-        "en": "Backstage"
-      },
-      "b": {
-        "kn": "ಬೆಳಕು, ಧ್ವನಿ, ಸೆಟ್ ಅಥವಾ ರಂಗ ವ್ಯವಸ್ಥೆ.",
-        "en": "Light, sound, set, stage management."
-      },
-      "mono": {
-        "kn": "ಪ",
-        "en": "P"
-      }
-    },
-    {
-      "img": "images/anitha.jpg",
-      "n": {
-        "kn": "ಅನಿತಾ",
-        "en": "Anitha"
-      },
-      "r": {
-        "kn": "ರಂಗದ ಹಿಂದೆ",
-        "en": "Backstage"
-      },
-      "b": {
-        "kn": "ಬೆಳಕು, ಧ್ವನಿ, ಸೆಟ್ ಅಥವಾ ರಂಗ ವ್ಯವಸ್ಥೆ.",
-        "en": "Light, sound, set, stage management."
-      },
-      "mono": {
-        "kn": "ಅ",
-        "en": "A"
-      }
     }
   ],
+  "crew": [],
   "services": [
     {
       "t": {
