@@ -467,6 +467,9 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 .dl-s{color:var(--ink2); font-size:14px; margin-top:2px}
 @media (max-width:900px){.shelf{grid-template-columns:1fr}}
 @media (max-width:520px){.shelf-col{padding:20px 18px 8px}.dl-row{grid-template-columns:46px minmax(0,1fr); gap:10px}}
+.cp-addr{margin-top:18px; font-size:14px; line-height:1.6; color:rgba(255,255,255,.78); white-space:pre-line}
+.cp-addr:empty{display:none}
+.cp-addr b{display:block; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.6); font-weight:600; margin-bottom:4px}
 /* contact panel */
 .cpanel{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); border-radius:30px; overflow:hidden; color:#fff; position:relative; isolation:isolate;
   background:radial-gradient(120% 90% at 0% 0%,#3B2A86 0%,#241B57 48%,#17123A 100%); box-shadow:0 40px 70px -34px rgba(23,18,58,.75), 0 0 0 1px rgba(255,255,255,.08) inset}
@@ -1389,6 +1392,7 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
         <h2 class="display" data-i18n="contact.h"></h2>
         <p class="cp-sub" data-i18n="contact.sub"></p>
         <div class="call-row" id="callRow"></div>
+        <div class="cp-addr" id="regAddr"></div>
         <div class="cp-cap" data-i18n="contact.follow"></div>
         <div class="social-row" id="social"></div>
       </div>
@@ -1554,6 +1558,7 @@ function applyContent(C){
   PROGS    = C.programmes || [];
   BOOKS    = C.books      || [];
   HONOURS  = C.honours    || [];
+  REGADDR  = C.regaddr    || null;
   VOICES   = C.voices     || [];
   SOCIAL   = C.social     || [];
   REACH    = C.reach      || [];
@@ -1714,6 +1719,11 @@ function paintShelf(){
   document.getElementById('honourList').innerHTML = HONOURS.map(h => `
     <div class="dl-row"><span class="dl-y">${n(h.y)}</span>
       <div><div class="dl-t">${esc(L(h.who))}</div>${L(h.a) ? `<div class="dl-s">${esc(L(h.a))}</div>` : ''}</div></div>`).join('');
+}
+
+function paintAddr(){
+  const b = document.getElementById('regAddr');
+  b.innerHTML = REGADDR && L(REGADDR.text) ? `<b>${esc(L(REGADDR.label) || '')}</b>${esc(L(REGADDR.text))}` : '';
 }
 
 function paintVoices(){

@@ -1020,5 +1020,14 @@
       }
     }
   ],
+  "regaddr": {
+    "label": {
+      "kn": "ನೋಂದಾಯಿತ ವಿಳಾಸ",
+      "en": "Registered address"
+    },
+    "text": {
+      "kn": "ಕಾಜಾಣ (ರಿ.)\n216, 5ನೇ ಮುಖ್ಯ ರಸ್ತೆ, ಕೆನರಾ ಬ್ಯಾಂಕ್ ಬಡಾವಣೆ\nಕೊಡಿಗೇಹಳ್ಳಿ, ವಿದ್ಯಾರಣ್ಯಪುರ ಅಂಚೆ\nಬೆಂಗಳೂರು 560097",
+      "en": "Kaajaana (Regd.)\n216, 5th Main Road, Canara Bank Layout\nKodigehalli, Vidyaranyapura Post\nBengaluru 560097"
+    }
   }
 }

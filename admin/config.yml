@@ -1182,6 +1182,35 @@ collections:
           widget: string
           required: false
       summary: '{{fields.y}} {{fields.who.en}}'
+    - label: ನೋಂದಾಯಿತ ವಿಳಾಸ · Registered address (contact panel)
+      name: regaddr
+      widget: object
+      collapsed: true
+      fields:
+      - label: ಲೇಬಲ್ · Label
+        name: label
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: string
+          required: false
+        - label: English
+          name: en
+          widget: string
+          required: false
+      - label: ವಿಳಾಸ · Address (one line per line)
+        name: text
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: text
+          required: false
+        - label: English
+          name: en
+          widget: text
+          required: false
     - label: ಕರೆ ಬಟನ್ · Call and copy number (footer)
       name: callus
       widget: object
