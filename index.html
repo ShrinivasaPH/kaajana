@@ -449,6 +449,39 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 @media (hover:hover){.office .oa:hover{transform:translateY(-2px); box-shadow:0 10px 18px -10px rgba(91,60,196,.7)}}
 .office .oa:focus-visible,.office .ov:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:-3px}
 @media (max-width:600px){.office{grid-template-columns:1fr}.office .om{min-height:190px}.office .oi{padding:18px 20px 22px}}
+/* contact panel */
+.cpanel{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); border-radius:30px; overflow:hidden; color:#fff; position:relative; isolation:isolate;
+  background:radial-gradient(120% 90% at 0% 0%,#3B2A86 0%,#241B57 48%,#17123A 100%); box-shadow:0 40px 70px -34px rgba(23,18,58,.75), 0 0 0 1px rgba(255,255,255,.08) inset}
+.cpanel::before{content:""; position:absolute; z-index:-1; width:420px; height:420px; left:-120px; top:-140px; border-radius:50%; background:radial-gradient(closest-side,rgba(255,196,120,.28),transparent); pointer-events:none}
+.cp-l{padding:clamp(28px,4vw,52px); display:flex; flex-direction:column; align-items:flex-start}
+.cp-l .eyebrow{color:#FFD08A}
+.cp-l .eyebrow::before{background:#FFD08A}
+.cp-l h2{color:#fff; margin:10px 0 0}
+.cp-sub{color:rgba(255,255,255,.72); margin:12px 0 0; max-width:34em}
+.cpanel .call-row{padding:0; margin-top:26px; justify-content:flex-start; width:100%}
+.cpanel .callbox{background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.16); box-shadow:none; backdrop-filter:blur(6px); border-radius:22px; padding:14px 14px 14px 20px; justify-content:space-between; width:100%; max-width:440px}
+.cpanel .callbox .cl{color:rgba(255,255,255,.65)}
+.cpanel .callbox .cn{color:#fff; font-size:21px}
+.cpanel .callbox .btn-c{border-color:rgba(255,255,255,.35); color:#fff}
+.cpanel .callbox .btn-c.go{background:linear-gradient(180deg,#FFE3A6,#E8B04A); color:#3A2410; border-color:transparent}
+.cpanel .callbox .btn-c.ok{background:#1E8E5A; border-color:#1E8E5A; color:#fff}
+.cp-cap{margin-top:28px; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.6); font-weight:600}
+.cpanel .social-row{padding:0; margin-top:12px; justify-content:flex-start}
+.cp-r{position:relative; min-height:360px; background:#241B57}
+.cp-r:empty{display:none}
+.cpanel:has(.cp-r:empty){grid-template-columns:1fr}
+.cp-r .office{position:absolute; inset:0; display:block; max-width:none; border:0; border-radius:0; box-shadow:none; background:none; overflow:visible}
+.cp-r .om{position:absolute; inset:0; min-height:0}
+.cp-r .oi{position:absolute; left:16px; right:16px; bottom:16px; padding:16px 18px; border-radius:20px; background:rgba(23,18,58,.78); backdrop-filter:blur(10px); border:1px solid rgba(255,255,255,.14); z-index:2; pointer-events:none}
+.cp-r .oi .oa{pointer-events:auto}
+.cp-r .ol{color:rgba(255,255,255,.7)}
+.cp-r .ol svg{stroke:#FFD08A}
+.cp-r .on{color:#fff; font-size:18px}
+.cp-r .oa{background:linear-gradient(180deg,#FFE3A6,#E8B04A); color:#3A2410; margin-top:10px; height:38px}
+.cp-r .ov{place-items:start end; z-index:1}
+.cp-r .ov span{background:rgba(255,255,255,.94)}
+@media (max-width:900px){.cpanel{grid-template-columns:1fr}.cp-r{min-height:340px}}
+@media (max-width:520px){.cpanel{border-radius:24px}.cpanel .callbox{flex-direction:row; flex-wrap:wrap; border-radius:20px; padding:14px 16px}.cpanel .callbox>span:first-child{text-align:left; flex-basis:100%}.cpanel .callbox .cb{width:100%}.cpanel .callbox .btn-c{flex:1}}
 /* call + copy */
 .call-row{display:flex; justify-content:center; padding-block:14px 26px}
 .call-row:empty{display:none}
@@ -1300,19 +1333,21 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
 
   <!-- CONTACT -->
   <section class="sect wrap" id="contact">
-    <div class="sect-head rise">
-      <div class="eyebrow" data-i18n="contact.eyebrow"></div>
-      <h2 class="display" data-i18n="contact.h"></h2>
-      <p data-i18n="contact.sub"></p>
+    <div class="cpanel rise">
+      <div class="cp-l">
+        <div class="eyebrow" data-i18n="contact.eyebrow"></div>
+        <h2 class="display" data-i18n="contact.h"></h2>
+        <p class="cp-sub" data-i18n="contact.sub"></p>
+        <div class="call-row" id="callRow"></div>
+        <div class="cp-cap" data-i18n="contact.follow"></div>
+        <div class="social-row" id="social"></div>
+      </div>
+      <div class="cp-r" id="officeRow"></div>
     </div>
-    <div class="rise"><div class="reach" id="reach"></div></div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap social-row" id="social"></div>
-  <div class="wrap call-row" id="callRow"></div>
-  <div class="wrap office-row" id="officeRow"></div>
   <div class="wrap foot">
     <span data-i18n="foot.left"></span>
     <span data-i18n="foot.right"></span>
@@ -1379,6 +1414,7 @@ const UI = {
   'nav.journey':   {kn:'ಪ್ರಯಾಣ', en:'Journey'},
   'nav.plays':     {kn:'ನಾಟಕಗಳು', en:'Plays'},
   'nav.team':      {kn:'ತಂಡ', en:'Team'},
+  'contact.follow':{kn:'ನಮ್ಮನ್ನು ಅನುಸರಿಸಿ', en:'Follow us'},
   'call.go':       {kn:'Call', en:'Call'},
   'call.copy':     {kn:'Copy', en:'Copy'},
   'call.done':     {kn:'Copied', en:'Copied'},
@@ -1653,18 +1689,7 @@ function paintCall(){
   };
 }
 
-function paintReach(){
-  const has = REACH.length > 0;
-  document.getElementById('contact').style.display = has ? '' : 'none';
-  document.querySelectorAll('#nav a[href="#contact"]').forEach(a => a.style.display = has ? '' : 'none');
-  document.getElementById('reach').innerHTML = REACH.map(r => `
-    <a href="${r.href}" ${/^https?:/i.test(r.href) ? 'target="_blank" rel="noopener noreferrer"' : ''}>
-      ${BRAND[r.icon]
-        ? `<span class="bchip" style="--bg:${BRAND[r.icon].bg}"><svg viewBox="0 0 24 24"><path d="${BRAND[r.icon].p}"/></svg></span>`
-        : `<svg viewBox="0 0 24 24"><path d="${icon(r.icon)}"/></svg>`}
-      <span><span class="k">${esc(L(r.k))}</span><span class="v">${esc(L(r.v))}</span></span>
-    </a>`).join('');
-}
+function paintReach(){ /* contact details now live in the contact panel */ }
 
 /* play detail sheet */
 const sheet = document.getElementById('sheet');
