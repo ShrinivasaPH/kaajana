@@ -931,6 +931,33 @@ collections:
           widget: string
           required: false
       summary: '{{fields.w.en}}'
+    - label: ಕರೆ ಬಟನ್ · Call and copy number (footer)
+      name: callus
+      widget: object
+      collapsed: true
+      fields:
+      - label: ಲೇಬಲ್ · Label
+        name: label
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: string
+          required: false
+        - label: English
+          name: en
+          widget: string
+          required: false
+      - label: Phone number (with +91, no spaces)
+        name: num
+        widget: string
+        required: false
+        hint: '+918123407755. Leave empty to hide the call box.'
+      - label: Number as shown
+        name: display
+        widget: string
+        required: false
+        hint: '81234 07755'
     - label: ಸಾಮಾಜಿಕ ಜಾಲತಾಣ · Social links
       name: social
       widget: list
