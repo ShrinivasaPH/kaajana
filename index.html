@@ -1538,6 +1538,7 @@ const UI = {
   'c.cast':        {kn:'ಪಾತ್ರವರ್ಗ', en:'Cast'},
   'c.dir':         {kn:'ನಿರ್ದೇಶನ', en:'Directed by'},
   'c.lang':        {kn:'ಭಾಷೆ', en:'Language'},
+  'c.details':     {kn:'ವಿವರಗಳು', en:'Details'},
   'c.shows':       {kn:'ಪ್ರದರ್ಶನಗಳು', en:'Performances'},
   'c.time':        {kn:'ಅವಧಿ', en:'Runtime'},
   'c.writer':      {kn:'ರಚನೆ', en:'Written by'},
@@ -1750,7 +1751,7 @@ function paintPlays(){
         <span class="tagline">${esc(L(p.line))}</span>
         <span class="play-foot">
           ${tag ? `<span class="pill">${esc(L(tag))}</span>` : ''}
-          <span class="more">${p.soon ? esc(t('plays.soon')) : `${n(p.shows)} ${esc(t('c.shows'))} →`}</span>
+          <span class="more">${p.soon ? esc(t('plays.soon')) : `${p.shows ? n(p.shows) + ' ' + esc(t('c.shows')) : esc(t('c.details'))} →`}</span>
         </span>
       </span>`;
     if (!p.soon) card.onclick = () => openSheet(PLAYS.indexOf(p));
