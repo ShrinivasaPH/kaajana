@@ -79,8 +79,8 @@
         "en": "Kaajaana took its first step in 2007 under the guidance of Dr. Beluru Raghunandan, and its first meeting was held at Kuppalli, the birthplace of the national poet Kuvempu. It took the drongo, a bird Kuvempu loved dearly, as its emblem, and registered as Kaajaana (Regd.) in 2017."
       },
       "p3": {
-        "kn": "ಯುವಜನತೆ, ಮಹಿಳೆಯರು, ಮಕ್ಕಳು ಮತ್ತು ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರೂ ಸೇರಿದಂತೆ ಸಾಹಿತ್ಯ, ರಂಗಭೂಮಿ ಹಾಗೂ ಇತರ ಕಲೆಗಳ ಆಸಕ್ತರನ್ನು ಕಾಜಾಣ ಒಂದೆಡೆ ಸೇರಿಸುತ್ತಾ ಬಂದಿದೆ. ಇಲ್ಲಿ ನಿರ್ಮಾಣವಾದ ನಾಟಕಗಳು ಇಂಡಿಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್, ಕಲಾಂ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್ ಮತ್ತು ಏಷ್ಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್‌ನಲ್ಲಿ ದಾಖಲಾಗಿವೆ.",
-        "en": "Kaajaana brings together young people, women, children and gender minorities, and everyone who loves literature, theatre and the other arts. Plays produced here have been entered in the India Book of Records, the Kalam Book of Records and the Asia Book of Records."
+        "kn": "ಯುವಜನತೆ, ಮಹಿಳೆಯರು, ಮಕ್ಕಳು ಮತ್ತು ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರೂ ಸೇರಿದಂತೆ ಸಾಹಿತ್ಯ, ರಂಗಭೂಮಿ ಹಾಗೂ ಇತರ ಕಲೆಗಳ ಆಸಕ್ತರನ್ನು ಕಾಜಾಣ ಒಂದೆಡೆ ಸೇರಿಸುತ್ತಾ ಬಂದಿದೆ. ಚಿಟ್ಟೆ ನಾಟಕ ಇಂಡಿಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್ ಮತ್ತು ಕಲಾಂ ವರ್ಲ್ಡ್ ರೆಕಾರ್ಡ್ಸ್‌ನಲ್ಲಿ, ಪಂಚಗವ್ಯ ನಾಟಕ ಏಷ್ಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್‌ನಲ್ಲಿ ದಾಖಲಾಗಿವೆ.",
+        "en": "Kaajaana brings together young people, women, children and gender minorities, and everyone who loves literature, theatre and the other arts. The play Chitte is recorded in the India Book of Records and Kalam’s World Records, and Panchagavya in the Asia Book of Records."
       }
     },
     "bell": {
@@ -173,8 +173,8 @@
         "en": "Tap any play for the story, the credits and where it travelled."
       },
       "more": {
-        "kn": "ಇವುಗಳ ಜೊತೆಗೆ: ಮುದ್ದು ಮಗಳೇ, ಆದಿಶಕ್ತಿ, ಮೂಲ, ಬೆಂಕಿರೂಟು, ಪಂಚಗವ್ಯ, ವೃಷಾಲಿ, ನಾಗಸಂಪಿಗೆ, ದರ್ಪಣ ಸುಂದರಿ ಮತ್ತು ಡಾಲ್ ಹೌಸ್.",
-        "en": "Also staged: Muddu Magale, Adishakti, Moola, Bendkiroottu, Panchagavya, Vrushali, Nagasampige, Darpana Sundari and Doll House."
+        "kn": "ಇವುಗಳ ಜೊತೆಗೆ: ಮುದ್ದು ಮಗಳೇ, ಆದಿಶಕ್ತಿ, ಮೂಲ, ಬೆಂಕಿರೂಟು, ಪಂಚಗವ್ಯ, ವೃಷಾಲಿ, ನಾಗಸಂಪಿಗೆ ಮತ್ತು ದರ್ಪಣ ಸುಂದರಿ.",
+        "en": "Also staged: Muddu Magale, Adishakti, Moola, Bendkiroottu, Panchagavya, Vrushali, Nagasampige and Darpana Sundari."
       }
     },
     "team": {
@@ -304,7 +304,7 @@
   ],
   "plays": [
     {
-      "img": "",
+      "img": "images/plays/chitte.jpg",
       "y": "",
       "tag": "",
       "cast": "",
@@ -315,12 +315,12 @@
         "en": "Chitte"
       },
       "line": {
-        "kn": "ಕಾಜಾಣದ ಹೆಗ್ಗುರುತಿನ ನಾಟಕ.",
-        "en": "Kaajaana’s landmark production."
+        "kn": "ಮಕ್ಕಳ ರಂಗಭೂಮಿಯ ಹೆಗ್ಗುರುತು, ಈಗ ದಾಖಲೆಗಳಲ್ಲೂ.",
+        "en": "A landmark of children’s theatre, now in the record books."
       },
       "story": {
-        "kn": "ಕರ್ನಾಟಕದ ಜೊತೆಗೆ ಮಧ್ಯಪ್ರದೇಶ, ತೆಲಂಗಾಣ, ತಮಿಳುನಾಡು, ಉತ್ತರ ಪ್ರದೇಶ, ರಾಜಸ್ಥಾನ, ಮಹಾರಾಷ್ಟ್ರ, ದೆಹಲಿ, ಹರಿಯಾಣ ಮತ್ತು ಅಂಡಮಾನ್ ನಿಕೋಬಾರ್ ದ್ವೀಪಗಳಲ್ಲಿ 138ಕ್ಕೂ ಹೆಚ್ಚು ಪ್ರದರ್ಶನಗಳನ್ನು ಕಂಡ ನಾಟಕ. ಕನ್ನಡ ರಂಗಭೂಮಿಯ ಸೃಜನಶೀಲತೆಯನ್ನು ರಾಷ್ಟ್ರಮಟ್ಟದಲ್ಲಿ ಪರಿಚಯಿಸಿದೆ.",
-        "en": "A play that has been staged more than 138 times across Karnataka, Madhya Pradesh, Telangana, Tamil Nadu, Uttar Pradesh, Rajasthan, Maharashtra, Delhi, Haryana and the Andaman and Nicobar Islands, introducing the creativity of Kannada theatre at the national level."
+        "kn": "ಕಾಜಾಣದ ಹೆಗ್ಗುರುತಿನ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ. ಹತ್ತು ವರ್ಷದ ಗೋಕುಲ ಸಹೃದಯ ಆರ್. ಅಭಿನಯಿಸಿದ ಈ ನಾಟಕ, ಕನ್ನಡ ರಂಗಭೂಮಿಯಲ್ಲಿ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ ಮಾಡಿದ ಅತಿ ಕಿರಿಯ ಕಲಾವಿದ ಎಂದು ಇಂಡಿಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್ ಮತ್ತು ಕಲಾಂ ವರ್ಲ್ಡ್ ರೆಕಾರ್ಡ್ಸ್‌ನಲ್ಲಿ ದಾಖಲಾಗಿದೆ. ಕರ್ನಾಟಕದ ಜೊತೆಗೆ ಮಧ್ಯಪ್ರದೇಶ, ತೆಲಂಗಾಣ, ತಮಿಳುನಾಡು, ಉತ್ತರ ಪ್ರದೇಶ, ರಾಜಸ್ಥಾನ, ಮಹಾರಾಷ್ಟ್ರ, ದೆಹಲಿ, ಹರಿಯಾಣ ಮತ್ತು ಅಂಡಮಾನ್ ನಿಕೋಬಾರ್ ದ್ವೀಪಗಳಲ್ಲಿ 138ಕ್ಕೂ ಹೆಚ್ಚು ಪ್ರದರ್ಶನಗಳನ್ನು ಕಂಡಿದೆ.",
+        "en": "A children’s solo play and Kaajaana’s landmark production. Performed by ten-year-old Gokula Sahrudaya R., it is recorded in the India Book of Records and Kalam’s World Records for the youngest artist to perform a one-man play in Kannada theatre. It has been staged more than 138 times across Karnataka, Madhya Pradesh, Telangana, Tamil Nadu, Uttar Pradesh, Rajasthan, Maharashtra, Delhi, Haryana and the Andaman and Nicobar Islands."
       },
       "writer": {
         "kn": "",
@@ -371,9 +371,9 @@
         "en": "Based on the life of Padmashree B. Jogathi Manjamma."
       },
       "story": {
-        "kn": "ಪದ್ಮಶ್ರೀ ಬಿ. ಜೋಗತಿ ಮಂಜಮ್ಮ ಅವರ ಜೀವನವನ್ನು ಆಧರಿಸಿ ರಚಿಸಲಾದ ನಾಟಕ. ಮಂಜಮ್ಮ ಅವರು ತಮ್ಮ ಜೀವನದಲ್ಲಿ ಎದುರಿಸಿದ ಸವಾಲುಗಳು, ಸಾಧನೆಗಳು ಮತ್ತು ಸಮಾಜದ ಮೇಲೆ ಅವರ ಪ್ರಭಾವವನ್ನು ಚಿತ್ರಿಸುತ್ತದೆ.",
-        "en": "A play based on the life of Padmashree B. Jogathi Manjamma. It portrays the challenges, achievements, and societal impact of Manjamma’s life."
-      }
+        "kn": "ಪದ್ಮಶ್ರೀ ಪುರಸ್ಕೃತೆ, ಕರ್ನಾಟಕ ಜಾನಪದ ಅಕಾಡೆಮಿಯ ಮಾಜಿ ಅಧ್ಯಕ್ಷೆ, ಜೋಗತಿ ಕಲಾವಿದೆ ಮಾತಾ ಬಿ. ಮಂಜಮ್ಮ ಜೋಗತಿ ಅವರ ಜೀವನವನ್ನು ಆಧರಿಸಿದ ನಾಟಕ. ಅವರ ಛಲ, ಕಲಾ ಶ್ರೇಷ್ಠತೆ ಮತ್ತು ಸಾಮಾಜಿಕ ಪರಿವರ್ತನೆಯ ಪಯಣವನ್ನು ಸಂಭ್ರಮಿಸುತ್ತದೆ.",
+        "en": "A play based on the life of Padma Shri awardee Matha B. Manjamma Jogathi, a renowned Jogathi folk artist and former President of the Karnataka Janapada Academy. It celebrates her journey of resilience, artistic excellence and social change."
+      },
     },
     {
       "img": "",
