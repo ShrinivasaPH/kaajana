@@ -240,6 +240,20 @@
         "kn": "ಕಾವ್ಯ, ರಂಗಭೂಮಿ ಮತ್ತು ಸಿನಿಮಾ ಕ್ಷೇತ್ರದ ಪ್ರತಿಭಾವಂತ ಯುವ ಮಿತ್ರರಿಗೆ ಪ್ರತಿ ವರ್ಷ. ಪ್ರಶಸ್ತಿ, ಕುವೆಂಪು ಅವರ ಪುತ್ಥಳಿ ಮತ್ತು ಐದು ಸಾವಿರ ರೂಪಾಯಿ ನಗದು.",
         "en": "Given each year to promising young people in poetry, theatre and cinema, from Karnataka and beyond. It carries a citation, a bust of Kuvempu and ₹5,000 in cash."
       }
+    },
+    "gallery": {
+      "eyebrow": {
+        "kn": "ಚಿತ್ರಗಳು",
+        "en": "Gallery"
+      },
+      "h": {
+        "kn": "ಕ್ಷಣಗಳು, ಪೋಸ್ಟರ್‌ಗಳು ಮತ್ತು ಪತ್ರಿಕಾ ವರದಿಗಳು",
+        "en": "Moments, posters and press"
+      },
+      "sub": {
+        "kn": "ಒಂದು ಆಲ್ಬಮ್ ತೆರೆದು ಚಿತ್ರಗಳು, ಆಹ್ವಾನ ಪತ್ರಿಕೆಗಳು ಮತ್ತು ಪತ್ರಿಕಾ ತುಣುಕುಗಳನ್ನು ನೋಡಿ.",
+        "en": "Open an album to see photos, invitations and press clippings."
+      }
     }
   },
   "ledger": [
@@ -329,7 +343,8 @@
       "dir": {
         "kn": "",
         "en": ""
-      }
+      },
+      "album": "children"
     },
     {
       "img": "images/plays/maatha.jpg",
@@ -374,9 +389,10 @@
         "kn": "ಪದ್ಮಶ್ರೀ ಪುರಸ್ಕೃತೆ, ಕರ್ನಾಟಕ ಜಾನಪದ ಅಕಾಡೆಮಿಯ ಮಾಜಿ ಅಧ್ಯಕ್ಷೆ, ಜೋಗತಿ ಕಲಾವಿದೆ ಮಾತಾ ಬಿ. ಮಂಜಮ್ಮ ಜೋಗತಿ ಅವರ ಜೀವನವನ್ನು ಆಧರಿಸಿದ ನಾಟಕ. ಅವರ ಛಲ, ಕಲಾ ಶ್ರೇಷ್ಠತೆ ಮತ್ತು ಸಾಮಾಜಿಕ ಪರಿವರ್ತನೆಯ ಪಯಣವನ್ನು ಸಂಭ್ರಮಿಸುತ್ತದೆ.",
         "en": "A play based on the life of Padma Shri awardee Matha B. Manjamma Jogathi, a renowned Jogathi folk artist and former President of the Karnataka Janapada Academy. It celebrates her journey of resilience, artistic excellence and social change."
       },
+      "album": "inclusion"
     },
     {
-      "img": "",
+      "img": "images/plays/akkai.jpg",
       "y": "",
       "tag": "",
       "cast": "",
@@ -387,12 +403,42 @@
         "en": "Akkai"
       },
       "line": {
-        "kn": "ಲಿಂಗ ವೈವಿಧ್ಯ ಮತ್ತು ಮಾನವ ಹಕ್ಕುಗಳ ಕುರಿತ ನಾಟಕ.",
-        "en": "A play on gender diversity and human rights."
+        "kn": "ಅಕ್ಕೈ ಪದ್ಮಶಾಲಿ ಅವರ ಬದುಕನ್ನು ಆಧರಿಸಿದ ನಾಟಕ.",
+        "en": "A play inspired by the life of Akkai Padmashali."
       },
       "story": {
-        "kn": "ಲಿಂಗ ವೈವಿಧ್ಯ, ಲೈಂಗಿಕ ಅಲ್ಪಸಂಖ್ಯಾತರ ಬದುಕು, ಮಾನವ ಹಕ್ಕುಗಳು ಮತ್ತು ಸಾಮಾಜಿಕ ಒಳಗೊಳ್ಳುವಿಕೆಯ ಆಶಯಗಳನ್ನು ಸಂವೇದನಾಶೀಲವಾಗಿ ರಂಗದ ಮೇಲೆ ತರುತ್ತದೆ.",
-        "en": "It brings the questions of gender diversity, the lives of sexual minorities, human rights and social inclusion to the stage with sensitivity."
+        "kn": "ಪ್ರಗತಿಪರ ಚಿಂತಕಿ, ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರ ಹಕ್ಕುಗಳ ಹೋರಾಟಗಾರ್ತಿ ಅಕ್ಕೈ ಪದ್ಮಶಾಲಿ ಅವರ ಬದುಕಿನಿಂದ ಪ್ರೇರಿತ ನಾಟಕ. ಘನತೆ, ಸಮಾನ ಹಕ್ಕು ಮತ್ತು ಸಾಮಾಜಿಕ ನ್ಯಾಯಕ್ಕಾಗಿ ಅವರು ನಡೆಸಿದ ಹೋರಾಟವನ್ನು ತೋರಿಸುತ್ತಾ, ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರ ಸವಾಲುಗಳ ಬಗ್ಗೆ ಪ್ರೇಕ್ಷಕರನ್ನು ಸಂವೇದನಾಶೀಲರನ್ನಾಗಿಸುತ್ತದೆ. 2022ರಲ್ಲಿ ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್ ಕಟ್ಟಡದಲ್ಲಿ ಪ್ರದರ್ಶನಗೊಂಡು, ಅಲ್ಲಿ ಪ್ರದರ್ಶನ ಕಂಡ ಮೊದಲ ನಾಟಕ ಎಂದು ವರದಿಯಾಯಿತು.",
+        "en": "A play inspired by the life of Akkai Padmashali, a progressive thinker, transgender rights activist and advocate of equality. It follows her struggle for dignity, equal rights and social justice, and sensitises audiences to the challenges gender minorities face. In 2022 it was staged at the Karnataka High Court building, reported as the first play ever performed there."
+      },
+      "writer": {
+        "kn": "",
+        "en": ""
+      },
+      "dir": {
+        "kn": "",
+        "en": ""
+      },
+      "album": "inclusion"
+    },
+    {
+      "img": "images/plays/doll-house.jpg",
+      "y": "",
+      "tag": "",
+      "cast": "",
+      "time": "",
+      "shows": "",
+      "album": "inclusion",
+      "t": {
+        "kn": "ಡಾಲ್ ಹೌಸ್",
+        "en": "Doll House"
+      },
+      "line": {
+        "kn": "ಜಾನು ಅವರ ಬದುಕನ್ನು ಗೊಂಬೆಯ ಮೂಲಕ ಹೇಳುವ ನಾಟಕ.",
+        "en": "Jaanu’s life, told through a puppet and herself."
+      },
+      "story": {
+        "kn": "ವಿಶ್ವ ದಾಖಲೆ ಹೊಂದಿರುವ, ಖ್ಯಾತ ತೃತೀಯ ಲಿಂಗಿ ವೆಂಟ್ರಿಲೋಕ್ವಿಸ್ಟ್ ಜಾನು ಅವರ ಬದುಕನ್ನು, ಗೊಂಬೆ ಮತ್ತು ಅವರ ಸ್ವಂತ ಅಭಿನಯದ ಮೂಲಕ ಹೇಳುವ ನಾಟಕ.",
+        "en": "A play on the life of Jaanu, a well-known world record holding transgender ventriloquist, told through a puppet and Jaanu herself."
       },
       "writer": {
         "kn": "",
@@ -429,7 +475,8 @@
       "story": {
         "kn": "ಜೀವನದಲ್ಲಿ ಹಲವು ಕಷ್ಟಗಳನ್ನು ಎದುರಿಸಿದರೂ ನೂರಾರು ಮರಗಳನ್ನು ನೆಟ್ಟು ತನ್ನ ಮಕ್ಕಳಂತೆ ಸಲುಹಿ, ಹಲವು ದಾಖಲೆಗಳನ್ನು ಹೊಂದಿದ ತಿಮ್ಮಕ್ಕ ಅವರ ಕುರಿತಾದ ನಾಟಕ.",
         "en": "A play about Timmakka, who faced many hardships in life but planted hundreds of trees and nurtured them like her own children, earning several records."
-      }
+      },
+      "album": "plays"
     },
     {
       "img": "images/panchavarne.jpg",
@@ -458,10 +505,11 @@
       "story": {
         "kn": "ಈ ನಾಟಕವು, ಐವರು ಪತಿಯರನ್ನು ಮದುವೆಯಾಗಿದ್ದ ದ್ರೌಪದಿಯ ತೊಳಲಾಟಗಳು, ಎದುರಿಸಿದ ಸವಾಲುಗಳು, ಟೀಕೆಗಳು, ಮಾನಸಿಕ ಹಿಂಸೆ ಇತ್ಯಾದಿಗಳನ್ನು ತೋರಿಸುತ್ತಾ, ಇಂದಿನ ಕಾಲದಲ್ಲಿ ಹೆಣ್ಣಿನ ಪರಿಸ್ಥಿತಿಯನ್ನು ಸುಂದರವಾಗಿ ಪ್ರಸ್ತುತಪಡಿಸುತ್ತದೆ.",
         "en": "This play beautifully portrays the plight of women in contemporary times by depicting the inner struggles, challenges, criticisms, and mental anguish faced by Draupadi, who was married to five husbands."
-      }
+      },
+      "album": "plays"
     },
     {
-      "img": "",
+      "img": "images/plays/mohana-tarangini.jpg",
       "y": 2019,
       "tag": "",
       "cast": "",
@@ -486,7 +534,8 @@
       "dir": {
         "kn": "",
         "en": ""
-      }
+      },
+      "album": "plays"
     }
   ],
   "journey": [
@@ -521,7 +570,8 @@
       "p": {
         "kn": "ಸಿನಿಮಾ ಲೋಕದೊಂದಿಗೆ ಕಾಜಾಣದ ಒಡನಾಟ ಆರಂಭ.",
         "en": "Kaajaana’s bond with cinema takes shape."
-      }
+      },
+      "album": "umashree"
     },
     {
       "y": 2014,
@@ -532,7 +582,8 @@
       "p": {
         "kn": "ಹಾಸನ, ಧಾರವಾಡ, ಮೈಸೂರು ಮತ್ತು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಕವಿಗೋಷ್ಠಿಗಳು, ಮಹಿಳಾ ಕವಿಗೋಷ್ಠಿ, ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ ಕಮ್ಮಟ. ಮೊದಲ ಕಾಜಾಣ ಯುವ ಪುರಸ್ಕಾರವೂ ಇದೇ ವರ್ಷ.",
         "en": "Poetry gatherings in Hassan, Dharwad, Mysuru and Bengaluru, a gathering of women poets, and a poetry workshop at Kuppalli. The first Kaajaana Yuva Puraskara was also given this year."
-      }
+      },
+      "album": "kavya"
     },
     {
       "y": 2015,
@@ -543,7 +594,8 @@
       "p": {
         "kn": "ಗೌರಿಬಿದನೂರಿನಲ್ಲಿ ಚಿಣ್ಣರ ಕಾಜಾಣ, ಬಾಗಲಕೋಟೆಯಲ್ಲಿ ಸತ್ಯಕಾಮ ಪ್ರತಿಷ್ಠಾನದ ಜೊತೆ ಕಾವ್ಯ ಕಮ್ಮಟ, ಹಂಪಿನಗರ ಉದ್ಯಾನವನದಲ್ಲಿ ಕಾವ್ಯ ಕಾಜಾಣ.",
         "en": "Chinnara Kaajaana at Gauribidanur, a poetry workshop with Satyakama Pratishthana in Bagalkot, and Kavya Kaajaana in a Hampinagar park."
-      }
+      },
+      "album": "kavya"
     },
     {
       "y": 2017,
@@ -554,7 +606,8 @@
       "p": {
         "kn": "ಹತ್ತು ವರ್ಷಗಳ ಕಾರ್ಯಕ್ರಮಗಳ ನಂತರ ಸಂಸ್ಥೆಯಾಗಿ ನೋಂದಣಿ. ಅದೇ ವರ್ಷ ಅಭಿನವ ಕಾಜಾಣ.",
         "en": "After ten years of programmes, Kaajaana registers as an organisation. Abhinava Kaajaana is held the same year."
-      }
+      },
+      "album": "kammata"
     },
     {
       "y": 2018,
@@ -565,7 +618,8 @@
       "p": {
         "kn": "ಅಪ್ಪನ ಗಿಲಾಸು ಕವನ ಸಂಕಲನದೊಂದಿಗೆ ಕಾಜಾಣ ಪ್ರಕಾಶನ ಆರಂಭ.",
         "en": "Kaajaana starts publishing with the poetry collection Appana Gilaasu."
-      }
+      },
+      "album": "books"
     },
     {
       "y": 2019,
@@ -576,7 +630,20 @@
       "p": {
         "kn": "ಮೋಹನ ತರಂಗಿಣಿ ನಾಟಕದೊಂದಿಗೆ ರಂಗಭೂಮಿಗೆ ಪಯಣ. ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ ಕುರಿತ ಕಾವ್ಯ ಕಮ್ಮಟ.",
         "en": "The first play, Mohana Tarangini, opens the way to theatre. A poetry workshop on people’s culture and democracy is held."
-      }
+      },
+      "album": "kammata"
+    },
+    {
+      "y": 2022,
+      "h": {
+        "kn": "ಹೈಕೋರ್ಟ್ ಕಟ್ಟಡದಲ್ಲಿ ಅಕ್ಕಯ್",
+        "en": "Akkai at the High Court"
+      },
+      "p": {
+        "kn": "ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್ ಕಟ್ಟಡದಲ್ಲಿ ಪ್ರದರ್ಶನ ಕಂಡ ಮೊದಲ ನಾಟಕ ಎಂದು ವರದಿಯಾದ ಅಕ್ಕಯ್.",
+        "en": "Akkai is staged at the Karnataka High Court building, reported as the first play ever performed there."
+      },
+      "album": "inclusion"
     },
     {
       "y": 2023,
@@ -587,7 +654,8 @@
       "p": {
         "kn": "ಕಾಜಾಣ ಯುವ ರಂಗ ಪುರಸ್ಕಾರ ಮತ್ತು ಉದಯೋನ್ಮುಖ ಪ್ರಶಸ್ತಿಗಳ ಮೂಲಕ ಯುವ ರಂಗಕರ್ಮಿಗಳಿಗೆ ಗೌರವ.",
         "en": "Young theatre people are honoured with the Kaajaana Yuva Ranga Puraskara and the Udayonmukha Prashasti."
-      }
+      },
+      "album": "honours"
     },
     {
       "y": 2025,
@@ -598,7 +666,8 @@
       "p": {
         "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ. ಹೊಸ ಪುಸ್ತಕ: ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ.",
         "en": "A poetry, theatre and cinema workshop at Kuppalli. A new book, Devaru Karubida Preeti, is published."
-      }
+      },
+      "album": "kammata"
     },
     {
       "y": 2026,
@@ -607,9 +676,10 @@
         "en": "A rehearsal space, new books"
       },
       "p": {
-        "kn": "ನಾಗರಬಾವಿಯಲ್ಲಿ ರಿಹರ್ಸಲ್ ಹಾಲ್. ಹೊಸ ಜಾಗ, ಹೊಸ ನಾಟಕಗಳು, ಮೂರು ಹೊಸ ಪುಸ್ತಕಗಳು.",
-        "en": "A rehearsal hall in Nagarabhavi. A new space, new plays and three new books."
-      }
+        "kn": "ನಾಗರಬಾವಿಯಲ್ಲಿ ರಿಹರ್ಸಲ್ ಹಾಲ್, ಮೂರು ಹೊಸ ಪುಸ್ತಕಗಳು ಮತ್ತು ಕಾಜಾಣ ರಂಗ ಗೌರವ ಪುರಸ್ಕಾರ.",
+        "en": "A rehearsal hall in Nagarabhavi, three new books and the Kaajaana Ranga Gaurava awards."
+      },
+      "album": "honours"
     },
     {
       "y": 2027,
@@ -769,7 +839,8 @@
       "d": {
         "kn": "ಕುಪ್ಪಳ್ಳಿಯ ಕುವೆಂಪು ಪ್ರತಿಷ್ಠಾನದ ಹೇಮಾಂಗಣದಲ್ಲಿ ಮೂರು ದಿನಗಳ ಕಮ್ಮಟ. ಕಮ್ಮಟಾರ್ಥಿಗಳು, ಸಂಘಟಕರು ಮತ್ತು ಸಂಪನ್ಮೂಲ ವ್ಯಕ್ತಿಗಳು ಸೇರಿ ಸುಮಾರು 100 ಜನ. ಇದುವರೆಗೆ 10 ಕಮ್ಮಟಗಳು.",
         "en": "Three days at the Kuvempu Pratishthana’s Hemangana in Kuppalli, with about 100 participants, organisers and resource persons. Ten workshops so far."
-      }
+      },
+      "album": "kammata"
     },
     {
       "icon": "workshop",
@@ -780,7 +851,8 @@
       "d": {
         "kn": "ಜಿಲ್ಲಾ ಕೇಂದ್ರಗಳಿಗೆ ಹೋಗಿ ಕವಿ ಮಿತ್ರರನ್ನು ಒಂದೆಡೆ ಸೇರಿಸಿ, ಕಾವ್ಯ ವಾಚನ ಮತ್ತು ವಿಮರ್ಶೆ.",
         "en": "Poets in district centres gather for readings and a friendly critique of their work."
-      }
+      },
+      "album": "kavya"
     },
     {
       "icon": "leaf",
@@ -802,7 +874,8 @@
       "d": {
         "kn": "ಸಿನಿಮಾದ ತಾತ್ವಿಕ ಒಳನೋಟ ಮತ್ತು ಚರ್ಚೆ. ಯುವ ಸಿನಿಮಾಸಕ್ತರಿಗೆ ಪ್ರೋತ್ಸಾಹ.",
         "en": "Thoughtful discussion of cinema, and encouragement for young film lovers."
-      }
+      },
+      "album": "umashree"
     },
     {
       "icon": "smile",
@@ -811,9 +884,10 @@
         "en": "Chinnara Kaajaana"
       },
       "d": {
-        "kn": "ಚಿತ್ರಕಲೆ, ಮಕ್ಕಳ ಕವಿತಾ ವಾಚನ ಮುಂತಾದ, ಮಕ್ಕಳ ಮನಸ್ಸನ್ನು ಒಳಗೊಳ್ಳುವ ಚಟುವಟಿಕೆಗಳು.",
-        "en": "Drawing, children’s poetry readings and other activities that draw in young minds."
-      }
+        "kn": "ಚಿತ್ರಕಲೆ ಸ್ಪರ್ಧೆ, ಮಕ್ಕಳ ಕವಿತಾ ವಾಚನ, ಕಥೆ ಹೇಳುವುದು ಮತ್ತು ಇತರ ಚಟುವಟಿಕೆಗಳ ಮೂಲಕ ಕಲ್ಪನೆ, ಸೃಜನಶೀಲತೆ ಹಾಗೂ ಸಾಹಿತ್ಯ ಪ್ರೇಮವನ್ನು ಬೆಳೆಸುವ ವೇದಿಕೆ.",
+        "en": "Drawing competitions, children’s poetry recitations, storytelling and more, nurturing imagination, creativity and a love of literature."
+      },
+      "album": "children"
     },
     {
       "icon": "stage",
@@ -846,7 +920,8 @@
       "d": {
         "kn": "ಹೊಸ ಲೇಖಕರು, ಕವಿಗಳು ಮತ್ತು ರಂಗಕರ್ಮಿಗಳ ಕೃತಿಗಳ ಪ್ರಕಟಣೆ. 2018ರಿಂದ ಒಂಬತ್ತು ಪುಸ್ತಕಗಳು.",
         "en": "Books by new writers, poets and theatre people. Nine titles since 2018."
-      }
+      },
+      "album": "books"
     },
     {
       "icon": "heart",
@@ -855,9 +930,10 @@
         "en": "Theatre for everyone"
       },
       "d": {
-        "kn": "ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರನ್ನು ಕೇಂದ್ರದಲ್ಲಿಟ್ಟ ಹಲವು ಕಾರ್ಯಕ್ರಮಗಳು. ಅಕ್ಕಯ್, ಮಾತಾ ಮತ್ತು ಡಾಲ್ ಹೌಸ್ ನಾಟಕಗಳಲ್ಲೂ ಇದೇ ಆಶಯ.",
-        "en": "Programmes centred on gender minorities, and the same spirit in the plays Akkai, Maatha and Doll House."
-      }
+        "kn": "ಮಹಿಳಾ ಕೇಂದ್ರಿತ ನಾಟಕಗಳು ಮತ್ತು ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರ ಬದುಕನ್ನು ಹೇಳುವ ಮಾತಾ, ಅಕ್ಕಯ್ ಮತ್ತು ಡಾಲ್ ಹೌಸ್ ನಾಟಕಗಳ ಮೂಲಕ ಘನತೆ, ಸಮಾನತೆ ಮತ್ತು ಒಳಗೊಳ್ಳುವಿಕೆಯ ಸಂವಾದ.",
+        "en": "Women-centric plays, and Maatha, Akkai and Doll House on the lives of gender minorities, opening a conversation on dignity, equality and inclusion."
+      },
+      "album": "inclusion"
     }
   ],
   "books": [
@@ -1096,6 +1172,17 @@
         "kn": "",
         "en": ""
       }
+    },
+    {
+      "y": 2026,
+      "who": {
+        "kn": "ಹನು ರಾಮಸಂಜೀವ, ರಾಜಗುರು ಹೊಸಕೋಟೆ, ನಯನ ಸೂದ, ಚಾಂದಿನಿ",
+        "en": "Hanu Ramasanjeeva, Rajaguru Hosakote, Nayana Sood, Chandini"
+      },
+      "a": {
+        "kn": "ಕಾಜಾಣ ರಂಗ ಗೌರವ ಪುರಸ್ಕಾರ",
+        "en": "Kaajaana Ranga Gaurava Puraskara"
+      }
     }
   ],
   "regaddr": {
@@ -1107,5 +1194,908 @@
       "kn": "ಕಾಜಾಣ (ರಿ.)\n216, 5ನೇ ಮುಖ್ಯ ರಸ್ತೆ, ಕೆನರಾ ಬ್ಯಾಂಕ್ ಬಡಾವಣೆ\nಕೊಡಿಗೇಹಳ್ಳಿ, ವಿದ್ಯಾರಣ್ಯಪುರ ಅಂಚೆ\nಬೆಂಗಳೂರು 560097",
       "en": "Kaajaana (Regd.)\n216, 5th Main Road, Canara Bank Layout\nKodigehalli, Vidyaranyapura Post\nBengaluru 560097"
     }
-  }
+  },
+  "gallery": [
+    {
+      "id": "umashree",
+      "t": {
+        "kn": "ಉಮಾಶ್ರೀ ಸಿನಿಮೋತ್ಸವ, ೨೦೧೩",
+        "en": "Umashree Cinemotsava, 2013"
+      },
+      "sub": {
+        "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ನಡೆದ ಸಿನಿಮಾ ಉತ್ಸವ.",
+        "en": "The film festival held at Kuppalli."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g01.jpg",
+          "th": "images/gallery/t01.jpg",
+          "k": "invite"
+        },
+        {
+          "src": "images/gallery/g00.jpg",
+          "th": "images/gallery/t00.jpg",
+          "k": "invite"
+        },
+        {
+          "src": "images/gallery/g02.jpg",
+          "th": "images/gallery/t02.jpg",
+          "k": "press"
+        },
+        {
+          "src": "images/gallery/g03.jpg",
+          "th": "images/gallery/t03.jpg",
+          "k": "press"
+        }
+      ],
+      "cover": "images/gallery/t01.jpg"
+    },
+    {
+      "id": "kammata",
+      "t": {
+        "kn": "ಕುಪ್ಪಳ್ಳಿಯ ಕಮ್ಮಟಗಳು",
+        "en": "Kammata at Kuppalli and beyond"
+      },
+      "sub": {
+        "kn": "ಕಾವ್ಯ ಕಮ್ಮಟಗಳು ಮತ್ತು ಅಭಿನವ ಕಾಜಾಣದ ಚಿತ್ರಗಳು.",
+        "en": "Posters, photos and press from the poetry workshops and Abhinava Kaajaana."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g05.jpg",
+          "th": "images/gallery/t05.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "ಕುಪ್ಪಳ್ಳಿ, ೨೦೧೪",
+            "en": "Kuppalli, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g04.jpg",
+          "th": "images/gallery/t04.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಕುಪ್ಪಳ್ಳಿ, ೨೦೧೪",
+            "en": "Kuppalli, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g20.jpg",
+          "th": "images/gallery/t20.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "ಬಾಗಲಕೋಟೆ, ೨೦೧೫",
+            "en": "Bagalkote, 2015"
+          }
+        },
+        {
+          "src": "images/gallery/g21.jpg",
+          "th": "images/gallery/t21.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಬಾಗಲಕೋಟೆ, ೨೦೧೫",
+            "en": "Bagalkote, 2015"
+          }
+        },
+        {
+          "src": "images/gallery/g25.jpg",
+          "th": "images/gallery/t25.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "ಅಭಿನವ ಕಾಜಾಣ, ೨೦೧೭",
+            "en": "Abhinava Kaajaana, 2017"
+          }
+        },
+        {
+          "src": "images/gallery/g26.jpg",
+          "th": "images/gallery/t26.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "೨೦೧೯: ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ",
+            "en": "2019: People’s culture and democracy"
+          }
+        },
+        {
+          "src": "images/gallery/g27.jpg",
+          "th": "images/gallery/t27.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೧೯: ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ",
+            "en": "2019: People’s culture and democracy"
+          }
+        },
+        {
+          "src": "images/gallery/g28.jpg",
+          "th": "images/gallery/t28.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "೨೦೨೫: ರಂಗಭೂಮಿ ಮತ್ತು ಸಿನಿಮಾ",
+            "en": "2025: Theatre and cinema"
+          }
+        },
+        {
+          "src": "images/gallery/g29.jpg",
+          "th": "images/gallery/t29.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೨೫: ರಂಗಭೂಮಿ ಮತ್ತು ಸಿನಿಮಾ",
+            "en": "2025: Theatre and cinema"
+          }
+        },
+        {
+          "src": "images/gallery/g30.jpg",
+          "th": "images/gallery/t30.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೨೫: ರಂಗಭೂಮಿ ಮತ್ತು ಸಿನಿಮಾ",
+            "en": "2025: Theatre and cinema"
+          }
+        }
+      ],
+      "cover": "images/gallery/t28.jpg"
+    },
+    {
+      "id": "kavya",
+      "t": {
+        "kn": "ಕಾವ್ಯ ಕಾಜಾಣ",
+        "en": "Kavya Kaajaana"
+      },
+      "sub": {
+        "kn": "ಬೆಂಗಳೂರು, ಮೈಸೂರು, ಹಾಸನ ಮತ್ತು ಧಾರವಾಡದ ಕವಿಗೋಷ್ಠಿಗಳು.",
+        "en": "Poetry gatherings in Bengaluru, Mysuru, Hassan and Dharwad."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g06.jpg",
+          "th": "images/gallery/t06.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "ಕನ್ನಡ ಭವನ, ಬೆಂಗಳೂರು, ೨೦೧೪",
+            "en": "Kannada Bhavana, Bengaluru, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g07.jpg",
+          "th": "images/gallery/t07.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಕನ್ನಡ ಭವನ, ಬೆಂಗಳೂರು, ೨೦೧೪",
+            "en": "Kannada Bhavana, Bengaluru, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g08.jpg",
+          "th": "images/gallery/t08.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "ಮೈಸೂರು, ೨೦೧೪",
+            "en": "Mysuru, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g09.jpg",
+          "th": "images/gallery/t09.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಮೈಸೂರು, ೨೦೧೪",
+            "en": "Mysuru, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g10.jpg",
+          "th": "images/gallery/t10.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಮೈಸೂರು, ೨೦೧೪",
+            "en": "Mysuru, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g11.jpg",
+          "th": "images/gallery/t11.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "ಹಾಸನ, ೨೦೧೪",
+            "en": "Hassan, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g12.jpg",
+          "th": "images/gallery/t12.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಹಾಸನ, ೨೦೧೪",
+            "en": "Hassan, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g13.jpg",
+          "th": "images/gallery/t13.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಹಾಸನ, ೨೦೧೪",
+            "en": "Hassan, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g14.jpg",
+          "th": "images/gallery/t14.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಹಾಸನ, ೨೦೧೪",
+            "en": "Hassan, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g15.jpg",
+          "th": "images/gallery/t15.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "ಮಹಿಳಾ ಕವಿಗೋಷ್ಠಿ, ೨೦೧೪",
+            "en": "Women’s poetry gathering, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g16.jpg",
+          "th": "images/gallery/t16.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "ಮಹಿಳಾ ಕವಿಗೋಷ್ಠಿ, ೨೦೧೪",
+            "en": "Women’s poetry gathering, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g17.jpg",
+          "th": "images/gallery/t17.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಮಹಿಳಾ ಕವಿಗೋಷ್ಠಿ, ೨೦೧೪",
+            "en": "Women’s poetry gathering, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g18.jpg",
+          "th": "images/gallery/t18.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "ಧಾರವಾಡ, ೨೦೧೪",
+            "en": "Dharwad, 2014"
+          }
+        },
+        {
+          "src": "images/gallery/g22.jpg",
+          "th": "images/gallery/t22.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "ಹಂಪಿನಗರ ಉದ್ಯಾನವನ, ೨೦೧೫",
+            "en": "Hampinagar Park, Bengaluru, 2015"
+          }
+        },
+        {
+          "src": "images/gallery/g23.jpg",
+          "th": "images/gallery/t23.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "ಹಂಪಿನಗರ ಉದ್ಯಾನವನ, ೨೦೧೫",
+            "en": "Hampinagar Park, Bengaluru, 2015"
+          }
+        },
+        {
+          "src": "images/gallery/g24.jpg",
+          "th": "images/gallery/t24.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಹಂಪಿನಗರ ಉದ್ಯಾನವನ, ೨೦೧೫",
+            "en": "Hampinagar Park, Bengaluru, 2015"
+          }
+        }
+      ],
+      "cover": "images/gallery/t06.jpg"
+    },
+    {
+      "id": "plays",
+      "t": {
+        "kn": "ನಾಟಕಗಳ ಪೋಸ್ಟರ್",
+        "en": "Play posters"
+      },
+      "sub": {
+        "kn": "ಕಾಜಾಣ ನಿರ್ಮಿಸಿದ ನಾಟಕಗಳ ಪೋಸ್ಟರ್‌ಗಳು.",
+        "en": "Posters of the plays Kaajaana has produced."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g46.jpg",
+          "th": "images/gallery/t46.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಮೋಹನ ತರಂಗಿಣಿ",
+            "en": "Mohana Tarangini"
+          }
+        },
+        {
+          "src": "images/gallery/g49.jpg",
+          "th": "images/gallery/t49.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಚಿಟ್ಟೆ",
+            "en": "Chitte"
+          }
+        },
+        {
+          "src": "images/gallery/g45.jpg",
+          "th": "images/gallery/t45.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಮುದ್ದು ಮಗಳೇ",
+            "en": "Muddu Magale"
+          }
+        },
+        {
+          "src": "images/gallery/g48.jpg",
+          "th": "images/gallery/t48.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಅಕ್ಕಯ್",
+            "en": "Akkai"
+          }
+        },
+        {
+          "src": "images/gallery/g47.jpg",
+          "th": "images/gallery/t47.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಮಾತಾ",
+            "en": "Maatha"
+          }
+        },
+        {
+          "src": "images/gallery/g50.jpg",
+          "th": "images/gallery/t50.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+            "en": "Saalu Maragala Taayi Timmakka"
+          }
+        },
+        {
+          "src": "images/gallery/g51.jpg",
+          "th": "images/gallery/t51.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಪಂಚವರ್ಣೆ",
+            "en": "Panchavarne"
+          }
+        },
+        {
+          "src": "images/gallery/g52.jpg",
+          "th": "images/gallery/t52.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಆದಿಶಕ್ತಿ",
+            "en": "Adishakti"
+          }
+        },
+        {
+          "src": "images/gallery/g53.jpg",
+          "th": "images/gallery/t53.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಪಂಚಗವ್ಯ",
+            "en": "Panchagavya"
+          }
+        },
+        {
+          "src": "images/gallery/g54.jpg",
+          "th": "images/gallery/t54.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಬೆಂಕಿರೂಟು",
+            "en": "Bendkiroottu"
+          }
+        },
+        {
+          "src": "images/gallery/g55.jpg",
+          "th": "images/gallery/t55.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ನಾಗಸಂಪಿಗೆ",
+            "en": "Nagasampige"
+          }
+        },
+        {
+          "src": "images/gallery/g56.jpg",
+          "th": "images/gallery/t56.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ವೃಷಾಲಿ",
+            "en": "Vrushali"
+          }
+        },
+        {
+          "src": "images/gallery/g57.jpg",
+          "th": "images/gallery/t57.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ದರ್ಪಣ ಸುಂದರಿ",
+            "en": "Darpana Sundari"
+          }
+        },
+        {
+          "src": "images/gallery/g58.jpg",
+          "th": "images/gallery/t58.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಡಾಲ್ ಹೌಸ್",
+            "en": "Doll House"
+          }
+        }
+      ],
+      "cover": "images/gallery/t49.jpg"
+    },
+    {
+      "id": "books",
+      "t": {
+        "kn": "ಕಾಜಾಣದ ಪುಸ್ತಕಗಳು",
+        "en": "Kaajaana books"
+      },
+      "sub": {
+        "kn": "ಕಾಜಾಣ ಪ್ರಕಾಶನದ ಪುಸ್ತಕಗಳ ಮುಖಪುಟಗಳು.",
+        "en": "Covers of the books published by Kaajaana."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g59.jpg",
+          "th": "images/gallery/t59.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಅಪ್ಪನ ಗಿಲಾಸು",
+            "en": "Appana Gilaasu"
+          }
+        },
+        {
+          "src": "images/gallery/g60.jpg",
+          "th": "images/gallery/t60.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಕರುಳ ಬಳ್ಳಿ ಮತ್ತು ಜೀವ ಕಾರುಣ್ಯ",
+            "en": "Karula Balli mattu Jeeva Karunya"
+          }
+        },
+        {
+          "src": "images/gallery/g61.jpg",
+          "th": "images/gallery/t61.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಮುದ್ದು ಮಗಳೇ",
+            "en": "Muddu Magale"
+          }
+        },
+        {
+          "src": "images/gallery/g62.jpg",
+          "th": "images/gallery/t62.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ರೂಬಿಕ್ಸ್ ಕ್ಯೂಬ್ ಮತ್ತಿತರ ನಾಟಕಗಳು",
+            "en": "Rubik’s Cube mattitara Natakagalu"
+          }
+        },
+        {
+          "src": "images/gallery/g63.jpg",
+          "th": "images/gallery/t63.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಹುದುಗಿಟ್ಟ ಭಾವಗಳ ಮತ್ತೆ ನುಡಿಸಿ",
+            "en": "Hudugitta Bhavagala Matte Nudisi"
+          }
+        },
+        {
+          "src": "images/gallery/g64.jpg",
+          "th": "images/gallery/t64.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ",
+            "en": "Devaru Karubida Preeti"
+          }
+        },
+        {
+          "src": "images/gallery/g65.jpg",
+          "th": "images/gallery/t65.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಗಿಲಿಗಿಂಚಿ 2",
+            "en": "Giligimchi 2"
+          }
+        },
+        {
+          "src": "images/gallery/g66.jpg",
+          "th": "images/gallery/t66.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಹಣತೆ ಹಚ್ಚಿಬಿಡಿ ಹೆಜ್ಜೆ ಹೆಜ್ಜೆಗೂ",
+            "en": "Hanate Hachchibidi Hejje Hejjegu"
+          }
+        },
+        {
+          "src": "images/gallery/g67.jpg",
+          "th": "images/gallery/t67.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಅಂಚೆ ಅಣ್ಣ ರಂಗ ಚಂದ್ರಣ್ಣ",
+            "en": "Anche Anna Ranga Chandranna"
+          }
+        }
+      ],
+      "cover": "images/gallery/t64.jpg"
+    },
+    {
+      "id": "honours",
+      "t": {
+        "kn": "ಕಾಜಾಣ ಪುರಸ್ಕಾರಗಳು",
+        "en": "Kaajaana awards"
+      },
+      "sub": {
+        "kn": "ಯುವ ಪುರಸ್ಕಾರ ಮತ್ತು ರಂಗ ಗೌರವದ ಕ್ಷಣಗಳು.",
+        "en": "Moments from the Yuva Puraskara and the Ranga Gaurava."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g31.jpg",
+          "th": "images/gallery/t31.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "೨೦೧೪: ಟಿ.ಎಸ್. ಗೊರವರ",
+            "en": "2014: T.S. Gorava"
+          }
+        },
+        {
+          "src": "images/gallery/g32.jpg",
+          "th": "images/gallery/t32.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೧೫: ಟಿ.ಕೆ. ದಯಾನಂದ್",
+            "en": "2015: T.K. Dayanand"
+          }
+        },
+        {
+          "src": "images/gallery/g33.jpg",
+          "th": "images/gallery/t33.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೧೭: ಹಳ್ಳಿ ವೆಂಕಟೇಶ್",
+            "en": "2017: Halli Venkatesh"
+          }
+        },
+        {
+          "src": "images/gallery/g34.jpg",
+          "th": "images/gallery/t34.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೧೮: ಮಂಜುನಾಯಕ ಚಳ್ಳೂರು",
+            "en": "2018: Manjunayaka Challur"
+          }
+        },
+        {
+          "src": "images/gallery/g35.jpg",
+          "th": "images/gallery/t35.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೧೯: ಭುವನಾ ಹಿರೇಮಠ",
+            "en": "2019: Bhuvana Hiremath"
+          }
+        },
+        {
+          "src": "images/gallery/g36.jpg",
+          "th": "images/gallery/t36.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "೨೦೨೩: ಯುವ ರಂಗ ಪುರಸ್ಕಾರ ಮತ್ತು ಉದಯೋನ್ಮುಖ ಪ್ರಶಸ್ತಿ",
+            "en": "2023: Yuva Ranga Puraskara and Udayonmukha Prashasti"
+          }
+        },
+        {
+          "src": "images/gallery/g37.jpg",
+          "th": "images/gallery/t37.jpg",
+          "k": "press",
+          "g": {
+            "kn": "೨೦೨೫: ಅಜಯ್ ಮಂಕೇನಪಲ್ಲಿ",
+            "en": "2025: Ajay Mankenapalli"
+          },
+          "c": {
+            "kn": "ಸಾಕ್ಷಿ",
+            "en": "Sakshi"
+          }
+        },
+        {
+          "src": "images/gallery/g38.jpg",
+          "th": "images/gallery/t38.jpg",
+          "k": "press",
+          "g": {
+            "kn": "೨೦೨೫: ಅಜಯ್ ಮಂಕೇನಪಲ್ಲಿ",
+            "en": "2025: Ajay Mankenapalli"
+          },
+          "c": {
+            "kn": "ವಿಜಯ ಕರ್ನಾಟಕ, ನವೆಂಬರ್ ೨೯, ೨೦೨೫",
+            "en": "Vijaya Karnataka, November 29, 2025"
+          }
+        },
+        {
+          "src": "images/gallery/g39.jpg",
+          "th": "images/gallery/t39.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೨೫: ಅಜಯ್ ಮಂಕೇನಪಲ್ಲಿ",
+            "en": "2025: Ajay Mankenapalli"
+          }
+        },
+        {
+          "src": "images/gallery/g40.jpg",
+          "th": "images/gallery/t40.jpg",
+          "k": "invite",
+          "g": {
+            "kn": "೨೦೨೬: ಕಾಜಾಣ ರಂಗ ಗೌರವ",
+            "en": "2026: Kaajaana Ranga Gaurava"
+          }
+        },
+        {
+          "src": "images/gallery/g41.jpg",
+          "th": "images/gallery/t41.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೨೬: ಕಾಜಾಣ ರಂಗ ಗೌರವ",
+            "en": "2026: Kaajaana Ranga Gaurava"
+          }
+        },
+        {
+          "src": "images/gallery/g42.jpg",
+          "th": "images/gallery/t42.jpg",
+          "k": "press",
+          "g": {
+            "kn": "೨೦೨೬: ಕಾಜಾಣ ರಂಗ ಗೌರವ",
+            "en": "2026: Kaajaana Ranga Gaurava"
+          }
+        },
+        {
+          "src": "images/gallery/g43.jpg",
+          "th": "images/gallery/t43.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "೨೦೨೬: ಕಾಜಾಣ ರಂಗ ಗೌರವ",
+            "en": "2026: Kaajaana Ranga Gaurava"
+          }
+        },
+        {
+          "src": "images/gallery/g44.jpg",
+          "th": "images/gallery/t44.jpg",
+          "k": "press",
+          "g": {
+            "kn": "೨೦೨೬: ಕಾಜಾಣ ರಂಗ ಗೌರವ",
+            "en": "2026: Kaajaana Ranga Gaurava"
+          }
+        }
+      ],
+      "cover": "images/gallery/t41.jpg"
+    },
+    {
+      "id": "children",
+      "t": {
+        "kn": "ಮಕ್ಕಳ ರಂಗಭೂಮಿ: ಚಿಟ್ಟೆ ಮತ್ತು ಚಿಣ್ಣರ ಕಾಜಾಣ",
+        "en": "Children’s theatre: Chitte and Chinnara Kaajaana"
+      },
+      "sub": {
+        "kn": "ಚಿಟ್ಟೆ ನಾಟಕದ ನೂರನೇ ಪ್ರದರ್ಶನ ಮತ್ತು ಮಕ್ಕಳ ಸಂತೋಷ.",
+        "en": "The 100th show of Chitte, and the children it delighted."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g49.jpg",
+          "th": "images/gallery/t49.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಚಿಟ್ಟೆ",
+            "en": "Chitte"
+          }
+        },
+        {
+          "src": "images/gallery/g68.jpg",
+          "th": "images/gallery/t68.jpg",
+          "k": "poster",
+          "c": {
+            "kn": "ಚಿಟ್ಟೆ, ೧೦೦ನೇ ಪ್ರದರ್ಶನ",
+            "en": "Chitte, the 100th show"
+          }
+        },
+        {
+          "src": "images/gallery/g69.jpg",
+          "th": "images/gallery/t69.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/gallery/g70.jpg",
+          "th": "images/gallery/t70.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/gallery/g19.jpg",
+          "th": "images/gallery/t19.jpg",
+          "k": "invite",
+          "c": {
+            "kn": "ಚಿಣ್ಣರ ಕಾಜಾಣ, ಗೌರಿಬಿದನೂರು, ೨೦೧೫",
+            "en": "Chinnara Kaajaana, Gauribidanur, 2015"
+          }
+        }
+      ],
+      "cover": "images/gallery/t68.jpg"
+    },
+    {
+      "id": "records",
+      "t": {
+        "kn": "ದಾಖಲೆ ಮತ್ತು ಮನ್ನಣೆ",
+        "en": "Records and recognition"
+      },
+      "sub": {
+        "kn": "ಚಿಟ್ಟೆ ಮತ್ತು ಪಂಚಗವ್ಯ ನಾಟಕಗಳಿಗೆ ದೊರೆತ ದಾಖಲೆ ಪ್ರಮಾಣಪತ್ರಗಳು.",
+        "en": "Record certificates earned by the plays Chitte and Panchagavya."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g73.jpg",
+          "th": "images/gallery/t73.jpg",
+          "k": "cert",
+          "c": {
+            "kn": "ಇಂಡಿಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್: ಚಿಟ್ಟೆ",
+            "en": "India Book of Records: Chitte"
+          }
+        },
+        {
+          "src": "images/gallery/g72.jpg",
+          "th": "images/gallery/t72.jpg",
+          "k": "cert",
+          "c": {
+            "kn": "ಕಲಾಂ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್: ಚಿಟ್ಟೆ",
+            "en": "Kalam’s World Records: Chitte"
+          }
+        },
+        {
+          "src": "images/gallery/g74.jpg",
+          "th": "images/gallery/t74.jpg",
+          "k": "cert",
+          "c": {
+            "kn": "ಏಷ್ಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್: ಪಂಚಗವ್ಯ",
+            "en": "Asia Book of Records: Panchagavya"
+          }
+        }
+      ],
+      "cover": "images/gallery/t73.jpg"
+    },
+    {
+      "id": "inclusion",
+      "t": {
+        "kn": "ಎಲ್ಲರನ್ನೂ ಒಳಗೊಳ್ಳುವ ರಂಗ",
+        "en": "Theatre for everyone"
+      },
+      "sub": {
+        "kn": "ಮಾತಾ, ಅಕ್ಕಯ್ ಮತ್ತು ಡಾಲ್ ಹೌಸ್: ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರ ಬದುಕನ್ನು ಹೇಳುವ ನಾಟಕಗಳು.",
+        "en": "Maatha, Akkai and Doll House: plays that tell the lives of gender minorities."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g47.jpg",
+          "th": "images/gallery/t47.jpg",
+          "k": "poster",
+          "g": {
+            "kn": "ಮಾತಾ",
+            "en": "Maatha"
+          }
+        },
+        {
+          "src": "images/gallery/g80.jpg",
+          "th": "images/gallery/t80.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "ಮಾತಾ",
+            "en": "Maatha"
+          }
+        },
+        {
+          "src": "images/gallery/g82.jpg",
+          "th": "images/gallery/t82.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "ಮಾತಾ",
+            "en": "Maatha"
+          }
+        },
+        {
+          "src": "images/gallery/g83.jpg",
+          "th": "images/gallery/t83.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಮಾತಾ",
+            "en": "Maatha"
+          },
+          "c": {
+            "kn": "ಸಂಯುಕ್ತ ಕರ್ನಾಟಕ",
+            "en": "Samyukta Karnataka"
+          }
+        },
+        {
+          "src": "images/gallery/g48.jpg",
+          "th": "images/gallery/t48.jpg",
+          "k": "poster",
+          "g": {
+            "kn": "ಅಕ್ಕಯ್",
+            "en": "Akkai"
+          }
+        },
+        {
+          "src": "images/gallery/g84.jpg",
+          "th": "images/gallery/t84.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಅಕ್ಕಯ್",
+            "en": "Akkai"
+          }
+        },
+        {
+          "src": "images/gallery/g86.jpg",
+          "th": "images/gallery/t86.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಅಕ್ಕಯ್",
+            "en": "Akkai"
+          },
+          "c": {
+            "kn": "ವಾರ್ತಾಭಾರತಿ, ಸೆಪ್ಟೆಂಬರ್ ೨೩, ೨೦೨೨: ಹೈಕೋರ್ಟ್ ಕಟ್ಟಡದಲ್ಲಿ ಪ್ರದರ್ಶನ",
+            "en": "Vartha Bharati, September 23, 2022: a show at the High Court building"
+          }
+        },
+        {
+          "src": "images/gallery/g87.jpg",
+          "th": "images/gallery/t87.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "ಅಕ್ಕಯ್",
+            "en": "Akkai"
+          }
+        },
+        {
+          "src": "images/gallery/g58.jpg",
+          "th": "images/gallery/t58.jpg",
+          "k": "poster",
+          "g": {
+            "kn": "ಡಾಲ್ ಹೌಸ್",
+            "en": "Doll House"
+          }
+        },
+        {
+          "src": "images/gallery/g89.jpg",
+          "th": "images/gallery/t89.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಡಾಲ್ ಹೌಸ್",
+            "en": "Doll House"
+          }
+        },
+        {
+          "src": "images/gallery/g90.jpg",
+          "th": "images/gallery/t90.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "ಡಾಲ್ ಹೌಸ್",
+            "en": "Doll House"
+          }
+        },
+        {
+          "src": "images/gallery/g91.jpg",
+          "th": "images/gallery/t91.jpg",
+          "k": "photo",
+          "g": {
+            "kn": "ಡಾಲ್ ಹೌಸ್",
+            "en": "Doll House"
+          }
+        }
+      ],
+      "cover": "images/gallery/t81.jpg"
+    }
+  ]
 }

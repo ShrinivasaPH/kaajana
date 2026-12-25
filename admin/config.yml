@@ -547,6 +547,29 @@ collections:
             name: en
             widget: string
             required: false
+      - label: ಚಿತ್ರಗಳ ವಿಭಾಗ · Gallery section
+        name: gallery
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: object
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Heading
+          name: h
+          widget: object
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Sub text
+          name: sub
+          widget: object
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
       - label: ಕಾರ್ಯಕ್ರಮ ವಿಭಾಗ · Programmes section
         name: programmes
         widget: object
@@ -833,6 +856,7 @@ collections:
           name: en
           widget: list
           required: false
+      - {label: 'View photos button: album id (e.g. kammata, kavya, books, honours; leave empty for none)', name: album, widget: string, required: false}
       summary: '{{fields.t.en}}'
     - label: ಮುಖ್ಯಸ್ಥರು · Leads
       name: leads
@@ -1003,6 +1027,7 @@ collections:
           name: en
           widget: text
           required: false
+      - {label: 'View photos button: album id (e.g. kammata, kavya, books, honours; leave empty for none)', name: album, widget: string, required: false}
       summary: '{{fields.y}} {{fields.h.en}}'
     - label: ಕಾರ್ಯಾಗಾರ · What we offer
       name: services
@@ -1073,6 +1098,47 @@ collections:
           widget: string
           required: false
       summary: '{{fields.w.en}}'
+    - label: 🖼 ಚಿತ್ರ ಆಲ್ಬಮ್ · Gallery albums
+      name: gallery
+      widget: list
+      collapsed: true
+      fields:
+      - {label: 'Album id (short, lowercase, no spaces. Used by View photos buttons)', name: id, widget: string}
+      - label: ಆಲ್ಬಮ್ ಹೆಸರು · Album title
+        name: t
+        widget: object
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - label: ಉಪಶೀರ್ಷಿಕೆ · Subtitle
+        name: sub
+        widget: object
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - {label: Cover thumbnail, name: cover, widget: image, required: false, allow_multiple: false}
+      - label: ಚಿತ್ರಗಳು · Photos
+        name: items
+        widget: list
+        collapsed: true
+        fields:
+        - {label: Full image, name: src, widget: image, allow_multiple: false}
+        - {label: Thumbnail (small copy, optional), name: th, widget: image, required: false, allow_multiple: false}
+        - {label: Type, name: k, widget: select, required: false, options: [photo, invite, press, poster, cert, cover]}
+        - label: ಗುಂಪಿನ ಶೀರ್ಷಿಕೆ · Group heading (optional)
+          name: g
+          widget: object
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: ಶೀರ್ಷಿಕೆ · Caption (optional)
+          name: c
+          widget: object
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        summary: '{{fields.k}} {{fields.c.en}}'
+      summary: '{{fields.t.en}}'
     - label: ಕಾರ್ಯಕ್ರಮಗಳು · Programmes
       name: programmes
       widget: list
@@ -1107,6 +1173,7 @@ collections:
           name: en
           widget: text
           required: false
+      - {label: 'View photos button: album id (e.g. kammata, kavya, books, honours; leave empty for none)', name: album, widget: string, required: false}
       summary: '{{fields.t.en}}'
     - label: ಪುಸ್ತಕಗಳು · Books
       name: books

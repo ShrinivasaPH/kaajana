@@ -128,7 +128,7 @@ html[data-lang="en"] .logo-name{font-family:'Fraunces',serif; font-weight:900; l
 .logo-sub{font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink2); font-weight:600}
 
 nav{margin-left:auto; display:flex; align-items:center; gap:4px}
-nav a{padding:9px 13px; border-radius:99px; font-size:15.5px; font-weight:500; color:var(--ink2); transition:.2s var(--ease)}
+nav a{padding:9px 11px; white-space:nowrap; border-radius:99px; font-size:15.5px; font-weight:500; color:var(--ink2); transition:.2s var(--ease)}
 
 .lang{display:flex; background:var(--paper); border:1px solid var(--line); border-radius:99px; padding:3px; margin-left:8px; flex:none}
 .lang button{
@@ -470,6 +470,57 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 .cp-addr{margin-top:18px; font-size:14px; line-height:1.6; color:rgba(255,255,255,.78); white-space:pre-line}
 .cp-addr:empty{display:none}
 .cp-addr b{display:block; font-size:12.5px; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.6); font-weight:600; margin-bottom:4px}
+/* gallery */
+.alb-link{display:inline-flex; align-items:center; gap:7px; margin-top:14px; height:34px; padding:0 14px 0 11px; border-radius:999px; border:1.5px solid rgba(91,60,196,.35); background:rgba(255,255,255,.6); color:var(--violet); font:600 13px/1 inherit; font-family:inherit; cursor:pointer; transition:.2s var(--ease)}
+.alb-link svg{width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round}
+@media (hover:hover){.alb-link:hover{background:var(--violet); color:#fff; border-color:var(--violet); transform:translateY(-1px)}}
+.alb-link:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:2px}
+.stop .alb-link{margin-top:10px}
+.shelf-act:empty{display:none}
+.shelf-act{padding:2px 0 14px}
+.sheet-alb{margin-top:20px; padding-bottom:6px}
+.alb-rail{display:flex; gap:18px; overflow-x:auto; scroll-snap-type:x proximity; padding:6px 2px 18px; margin-inline:-2px; scrollbar-width:thin; scrollbar-color:rgba(91,60,196,.35) transparent}
+.alb-card{flex:0 0 clamp(220px,24vw,270px); scroll-snap-align:start; text-align:left; display:flex; flex-direction:column; gap:4px; padding:0 0 16px; border-radius:var(--r); background:var(--paper); border:1px solid var(--line); box-shadow:var(--shadow-s); cursor:pointer; font-family:inherit; color:var(--ink); transition:.25s var(--ease)}
+.alb-cov{position:relative; display:block; aspect-ratio:4/3; overflow:hidden; border-radius:var(--r) var(--r) 0 0; background:var(--stage); margin-bottom:10px}
+.alb-cov img{width:100%; height:100%; object-fit:cover; object-position:50% 20%; display:block; transition:transform .5s var(--ease)}
+.alb-cnt{position:absolute; left:10px; bottom:10px; font-size:12px; font-weight:600; padding:5px 10px; border-radius:999px; background:rgba(23,18,58,.78); color:#fff; backdrop-filter:blur(6px)}
+.alb-ct{padding:0 16px; font-weight:700; font-size:16.5px; line-height:1.35}
+.alb-cs{padding:0 16px; font-size:13.5px; color:var(--ink2); line-height:1.5}
+@media (hover:hover){.alb-card:hover{transform:translateY(-4px); box-shadow:var(--shadow-m)}.alb-card:hover .alb-cov img{transform:scale(1.05)}}
+.alb-card:focus-visible{outline:3px solid rgba(91,60,196,.45); outline-offset:3px}
+.alb{position:fixed; inset:0; z-index:2400; display:flex; flex-direction:column; color:#fff; opacity:0; transition:opacity .25s ease;
+  background:radial-gradient(120% 80% at 10% 0%,#2E2370 0%,#1B1648 45%,#110E30 100%)}
+.alb[hidden]{display:none}
+.alb.open{opacity:1}
+.alb-top{display:flex; align-items:flex-start; justify-content:space-between; gap:16px; padding:max(22px,env(safe-area-inset-top)) clamp(18px,4vw,48px) 16px; border-bottom:1px solid rgba(255,255,255,.1); background:rgba(17,14,48,.6); backdrop-filter:blur(10px)}
+.alb-eb{font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:#FFD08A; font-weight:700}
+.alb-hd h2{margin:4px 0 0; font-size:clamp(22px,3.4vw,34px); color:#fff}
+.alb-hd p{margin:6px 0 0; color:rgba(255,255,255,.7); font-size:14.5px; max-width:60ch}
+.alb-x,.lb-x{flex:none; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.22); background:rgba(255,255,255,.08); color:#fff; display:grid; place-items:center; cursor:pointer; transition:.2s var(--ease)}
+.alb-x svg,.lb-x svg,.lb-n svg{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+@media (hover:hover){.alb-x:hover,.lb-x:hover,.lb-n:hover{background:rgba(255,255,255,.18)}}
+.alb-x:focus-visible,.lb-x:focus-visible,.lb-n:focus-visible,.alb-th:focus-visible{outline:3px solid #FFD08A; outline-offset:2px}
+.alb-body{flex:1; overflow-y:auto; padding:8px clamp(18px,4vw,48px) 56px; -webkit-overflow-scrolling:touch}
+.alb-g{margin:30px 0 14px; font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:#FFD08A; font-weight:700; display:flex; align-items:center; gap:14px}
+.alb-g::after{content:""; flex:1; height:1px; background:rgba(255,255,255,.14)}
+.alb-body>.alb-grid:first-child{margin-top:26px}
+.alb-grid{column-width:230px; column-gap:16px}
+.alb-th{position:relative; display:block; width:100%; margin:0 0 16px; padding:0; border:0; border-radius:14px; overflow:hidden; cursor:zoom-in; background:#241B57; break-inside:avoid; box-shadow:0 14px 28px -16px rgba(0,0,0,.7); transition:.25s var(--ease)}
+.alb-th img{display:block; width:100%; height:auto; transition:transform .45s var(--ease)}
+@media (hover:hover){.alb-th:hover{transform:translateY(-3px); box-shadow:0 20px 34px -16px rgba(0,0,0,.85)}.alb-th:hover img{transform:scale(1.04)}}
+.alb-k{position:absolute; left:8px; top:8px; font-size:11px; font-weight:700; letter-spacing:.04em; padding:4px 9px; border-radius:999px; background:rgba(255,208,138,.95); color:#3A2410}
+.alb-c{position:absolute; left:0; right:0; bottom:0; padding:26px 12px 10px; text-align:left; font-size:13px; font-weight:600; line-height:1.35; color:#fff; background:linear-gradient(transparent,rgba(10,6,30,.88))}
+.lb{position:fixed; inset:0; z-index:2600; display:flex; align-items:center; justify-content:center; background:rgba(8,6,24,.94); backdrop-filter:blur(10px); opacity:0; transition:opacity .2s ease}
+.lb[hidden]{display:none}
+.lb.open{opacity:1}
+.lb-f{margin:0; max-width:min(92vw,1100px); max-height:100vh; padding:64px 0 24px; display:flex; flex-direction:column; align-items:center; gap:12px}
+.lb-f img{max-width:100%; max-height:calc(100vh - 150px); width:auto; height:auto; object-fit:contain; border-radius:10px; box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
+.lb-f figcaption{color:rgba(255,255,255,.82); font-size:14.5px; text-align:center; max-width:70ch; line-height:1.5}
+.lb-x{position:absolute; top:max(14px,env(safe-area-inset-top)); right:16px; z-index:2}
+.lb-n{position:absolute; top:50%; transform:translateY(-50%); width:48px; height:48px; border-radius:50%; border:1px solid rgba(255,255,255,.22); background:rgba(255,255,255,.08); color:#fff; display:grid; place-items:center; cursor:pointer; z-index:2}
+.lb-n.l{left:16px}.lb-n.r{right:16px}
+@media (max-width:700px){.alb-grid{column-width:150px; column-gap:12px}.alb-th{margin-bottom:12px; border-radius:12px}.lb-n{width:42px; height:42px; top:auto; bottom:18px; transform:none}.lb-n.l{left:22%}.lb-n.r{right:22%}.lb-f img{max-height:calc(100vh - 190px)}.alb-x{width:40px; height:40px}}
+@media (prefers-reduced-motion:reduce){.alb,.lb{transition:none}.alb-th img,.alb-cov img{transition:none}}
 /* contact panel */
 .cpanel{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); border-radius:30px; overflow:hidden; color:#fff; position:relative; isolation:isolate;
   background:radial-gradient(120% 90% at 0% 0%,#3B2A86 0%,#241B57 48%,#17123A 100%); box-shadow:0 40px 70px -34px rgba(23,18,58,.75), 0 0 0 1px rgba(255,255,255,.08) inset}
@@ -554,6 +605,8 @@ body:has(.sheet.open) .totop{opacity:0; visibility:hidden}
 @media (max-width:620px){
   .totop{width:46px; height:46px; right:max(18px,env(safe-area-inset-right)); bottom:calc(18px + env(safe-area-inset-bottom))}
 }
+@media (max-width:1180px) and (min-width:901px){nav a{padding:9px 7px; font-size:14.5px}.logo-sub{display:none}}
+@media (max-width:400px){.logo-sub{display:none}}
 /* ── responsive ─────────────────────────────────────────── */
 @media (max-width:900px){
   .about-grid,  nav{
@@ -1166,6 +1219,7 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
       <a href="#plays" data-i18n="nav.plays"></a>
       <a href="#journey" data-i18n="nav.journey"></a>
       <a href="#team" data-i18n="nav.team"></a>
+      <a href="#gallery" data-i18n="nav.gallery"></a>
       <a href="#invite" data-i18n="nav.invite"></a>
       <a href="#contact" data-i18n="nav.contact"></a>
       <div class="lang" role="group" aria-label="Language">
@@ -1354,13 +1408,25 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
       <div class="shelf-col">
         <h3 class="display" data-i18n="shelf.booksH"></h3>
         <div class="dl" id="bookList"></div>
+        <div class="shelf-act" data-alb-slot="books"></div>
       </div>
       <div class="shelf-col">
         <h3 class="display" data-i18n="shelf.honoursH"></h3>
         <p class="shelf-note" data-i18n="shelf.honoursNote"></p>
         <div class="dl" id="honourList"></div>
+        <div class="shelf-act" data-alb-slot="honours"></div>
       </div>
     </div>
+  </section>
+
+  <!-- GALLERY HUB -->
+  <section class="sect wrap" id="gallery">
+    <div class="sect-head rise">
+      <div class="eyebrow" data-i18n="gallery.eyebrow"></div>
+      <h2 class="display" data-i18n="gallery.h"></h2>
+      <p data-i18n="gallery.sub"></p>
+    </div>
+    <div class="alb-rail rise" id="albRail" role="list"></div>
   </section>
 
   <!-- INVITE -->
@@ -1407,6 +1473,21 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
     <span data-i18n="foot.right"></span>
   </div>
 </footer>
+
+<!-- Album viewer -->
+<div class="alb" id="alb" role="dialog" aria-modal="true" aria-labelledby="albT" hidden>
+  <div class="alb-top">
+    <div class="alb-hd"><div class="alb-eb" id="albEb"></div><h2 class="display" id="albT"></h2><p id="albS"></p></div>
+    <button class="alb-x" id="albX" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="alb-body" id="albBody"></div>
+</div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+  <button class="lb-x" id="lbX" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lb-n l" id="lbP" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <figure class="lb-f"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-n r" id="lbN" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
 
 <!-- Kammata story viewer -->
 <div class="story" id="story" role="dialog" aria-modal="true" aria-label="Kammata">
@@ -1464,6 +1545,18 @@ const UI = {
   'kannada':       {kn:'ಕನ್ನಡ', en:'Kannada'},
   'nav.about':     {kn:'ನಮ್ಮ ಬಗ್ಗೆ', en:'About'},
   'nav.contact':   {kn:'ಸಂಪರ್ಕ', en:'Contact'},
+  'nav.gallery':   {kn:'ಚಿತ್ರಗಳು', en:'Gallery'},
+  'g.view':        {kn:'ಚಿತ್ರಗಳನ್ನು ನೋಡಿ', en:'View photos'},
+  'g.open':        {kn:'ಆಲ್ಬಮ್ ತೆರೆಯಿರಿ', en:'Open album'},
+  'g.items':       {kn:'ಚಿತ್ರಗಳು', en:'items'},
+  'g.album':       {kn:'ಆಲ್ಬಮ್', en:'Album'},
+  'g.close':       {kn:'ಮುಚ್ಚಿ', en:'Close'},
+  'k.invite':      {kn:'ಆಹ್ವಾನ', en:'Invitation'},
+  'k.press':       {kn:'ಪತ್ರಿಕಾ ವರದಿ', en:'Press'},
+  'k.photo':       {kn:'ಚಿತ್ರ', en:'Photo'},
+  'k.poster':      {kn:'ಪೋಸ್ಟರ್', en:'Poster'},
+  'k.cert':        {kn:'ಪ್ರಮಾಣಪತ್ರ', en:'Certificate'},
+  'k.cover':       {kn:'ಮುಖಪುಟ', en:'Cover'},
   'nav.invite':    {kn:'ಆಹ್ವಾನ', en:'Invite us'},
   'nav.journey':   {kn:'ಪ್ರಯಾಣ', en:'Journey'},
   'nav.plays':     {kn:'ನಾಟಕಗಳು', en:'Plays'},
@@ -1496,6 +1589,7 @@ const ICONS = {
   whatsapp:   'M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5 5 16.2a8.5 8.5 0 1 1 15.5-4.6ZM8.9 8.6c-.3.7-.1 1.6.5 2.5.9 1.4 2.1 2.3 3.4 2.7.8.2 1.5.1 1.9-.3l.5-.6-1.7-1.1-.7.6c-.6-.3-1.4-1-1.8-1.8l.6-.7-1.1-1.7-.6.4Z',
   email:      'M4 4h16v16H4zM4 7l8 6 8-6',
   phone:      'M22 16.9v3a2 2 0 0 1-2.2 2 19 19 0 0 1-8.3-3 18.6 18.6 0 0 1-5.7-5.7 19 19 0 0 1-3-8.4A2 2 0 0 1 4.8 3h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 10.7a15 15 0 0 0 5.7 5.7l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z',
+  images:     'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M9 9h.01',
   pen:        'M4 20l4-1 11-11-3-3L5 16zM14 6l3 3',
   leaf:       'M5 19c0-8 5-14 15-14 0 9-5 15-13 15M5 19l8-8',
   film:       'M4 5h16v14H4zM8 5v14M16 5v14M4 9h4M4 15h4M16 9h4M16 15h4',
@@ -1556,6 +1650,7 @@ function applyContent(C){
   CREW     = C.crew       || [];
   SVCS     = C.services   || [];
   PROGS    = C.programmes || [];
+  ALBUMS   = C.gallery    || [];
   BOOKS    = C.books      || [];
   HONOURS  = C.honours    || [];
   REGADDR  = C.regaddr    || null;
@@ -1669,6 +1764,7 @@ function paintJourney(){
       <div class="stop-y">${n(s.y)}</div>
       <h3>${esc(L(s.h))}</h3>
       <p>${esc(L(s.p))}</p>
+      ${s.album ? albBtn(s.album) : ''}
     </div>`).join('');
 }
 
@@ -1708,6 +1804,7 @@ function paintProg(){
       <span class="svc-ico"><svg viewBox="0 0 24 24"><path d="${icon(s.icon)}"/></svg></span>
       <h3>${esc(L(s.t))}</h3>
       <p>${esc(L(s.d))}</p>
+      ${s.album ? albBtn(s.album) : ''}
     </div>`).join('');
 }
 
@@ -1725,6 +1822,126 @@ function paintAddr(){
   const b = document.getElementById('regAddr');
   b.innerHTML = REGADDR && L(REGADDR.text) ? `<b>${esc(L(REGADDR.label) || '')}</b>${esc(L(REGADDR.text))}` : '';
 }
+
+
+/* ── gallery: album hub, album viewer, lightbox ─────────────── */
+let ALBUMS = [], curAlb = null, albOpener = null, lbList = [], lbI = 0;
+const albById = id => ALBUMS.find(a => a.id === id);
+const albBtn = (id, label) => albById(id)
+  ? `<button class="alb-link" type="button" data-album="${esc(id)}"><svg viewBox="0 0 24 24"><path d="${icon('images')}"/></svg>${esc(label || t('g.view'))}</button>` : '';
+
+function paintHub(){
+  const sec = document.getElementById('gallery');
+  sec.style.display = ALBUMS.length ? '' : 'none';
+  document.querySelectorAll('#nav a[href="#gallery"]').forEach(a => a.style.display = ALBUMS.length ? '' : 'none');
+  document.getElementById('albRail').innerHTML = ALBUMS.map(a => `
+    <button class="alb-card" type="button" role="listitem" data-album="${esc(a.id)}">
+      <span class="alb-cov"><img src="${esc(a.cover || (a.items[0] && a.items[0].th) || '')}" alt="" loading="lazy" decoding="async"><span class="alb-cnt">${n(a.items.length)} ${esc(t('g.items'))}</span></span>
+      <span class="alb-ct">${esc(L(a.t))}</span>
+      <span class="alb-cs">${esc(L(a.sub) || '')}</span>
+    </button>`).join('');
+}
+
+function paintAlbumLinks(){
+  document.querySelectorAll('[data-alb-slot]').forEach(slot => { slot.innerHTML = albBtn(slot.dataset.albSlot); });
+}
+
+function paintAlbum(){
+  const a = curAlb; if (!a) return;
+  document.getElementById('albEb').textContent = t('g.album');
+  document.getElementById('albT').textContent = L(a.t);
+  document.getElementById('albS').textContent = (L(a.sub) || '') + ' · ' + n(a.items.length) + ' ' + t('g.items');
+  document.getElementById('albX').setAttribute('aria-label', t('g.close'));
+  let html = '', lastG = null;
+  const mixed = new Set(a.items.map(x => x.k)).size > 1;
+  a.items.forEach((it, i) => {
+    const g = it.g ? L(it.g) : '';
+    if (g !== lastG){
+      if (lastG !== null) html += '</div>';
+      html += (g ? `<h3 class="alb-g">${esc(g)}</h3>` : '') + '<div class="alb-grid">';
+      lastG = g;
+    }
+    const cap = L(it.c) || '', kind = (it.k && mixed) ? t('k.' + it.k) : '';
+    html += `<button class="alb-th" type="button" data-i="${i}" aria-label="${esc(cap || kind || String(i + 1))}">
+      <img src="${esc(it.th || it.src)}" alt="${esc(cap || kind)}" loading="lazy" decoding="async">
+      ${kind ? `<span class="alb-k">${esc(kind)}</span>` : ''}${cap ? `<span class="alb-c">${esc(cap)}</span>` : ''}</button>`;
+  });
+  document.getElementById('albBody').innerHTML = html + (lastG !== null ? '</div>' : '');
+  document.querySelectorAll('#albBody .alb-th').forEach(b => b.onclick = () => openLb(+b.dataset.i));
+}
+
+function showAlbum(id, push){
+  const a = albById(id); if (!a) return;
+  curAlb = a;
+  paintAlbum();
+  const box = document.getElementById('alb');
+  box.hidden = false; requestAnimationFrame(() => box.classList.add('open'));
+  document.getElementById('albBody').scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+  if (push) history.pushState({alb: id}, '', '#album=' + id);
+  setTimeout(() => document.getElementById('albX').focus({preventScroll:true}), 60);
+}
+function hideAlbum(){
+  const box = document.getElementById('alb');
+  closeLb();
+  box.classList.remove('open'); box.hidden = true; curAlb = null;
+  if (!sheet.classList.contains('open')) document.body.style.overflow = '';
+  if (albOpener && albOpener.focus) { try { albOpener.focus({preventScroll:true}); } catch (e) {} }
+}
+function closeAlbum(){
+  if (history.state && history.state.alb) history.back(); else hideAlbum();
+}
+
+function lbShow(){
+  const it = lbList[lbI]; if (!it) return;
+  const img = document.getElementById('lbImg');
+  img.src = it.src; img.alt = L(it.c) || (it.k ? t('k.' + it.k) : '');
+  const cap = [it.g ? L(it.g) : '', L(it.c) || ''].filter(Boolean).join(' · ');
+  document.getElementById('lbCap').textContent = (cap ? cap + '   ' : '') + n(lbI + 1) + ' / ' + n(lbList.length);
+  [lbI - 1, lbI + 1].forEach(j => { if (lbList[j]) { const p = new Image(); p.src = lbList[j].src; } });
+}
+function openLb(i){
+  if (!curAlb) return;
+  lbList = curAlb.items; lbI = i; lbShow();
+  const b = document.getElementById('lb'); b.hidden = false; requestAnimationFrame(() => b.classList.add('open'));
+  document.getElementById('lbX').focus({preventScroll:true});
+}
+function closeLb(){
+  const b = document.getElementById('lb'); if (b.hidden) return;
+  b.classList.remove('open'); b.hidden = true;
+  const th = document.querySelector(`#albBody .alb-th[data-i="${lbI}"]`); if (th) th.focus({preventScroll:true});
+}
+const lbStep = d => { lbI = (lbI + d + lbList.length) % lbList.length; lbShow(); };
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-album]'); if (!b) return;
+  e.preventDefault(); albOpener = b;
+  if (sheet.classList.contains('open')) closeSheet();
+  showAlbum(b.dataset.album, true);
+});
+document.getElementById('albX').onclick = closeAlbum;
+document.getElementById('lbX').onclick = closeLb;
+document.getElementById('lbP').onclick = () => lbStep(-1);
+document.getElementById('lbN').onclick = () => lbStep(1);
+document.getElementById('lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
+document.getElementById('alb').addEventListener('click', e => { if (e.target.id === 'alb') closeAlbum(); });
+document.addEventListener('keydown', e => {
+  const lb = document.getElementById('lb'), alb = document.getElementById('alb');
+  if (!lb.hidden){
+    if (e.key === 'Escape'){ closeLb(); e.stopPropagation(); }
+    else if (e.key === 'ArrowLeft') lbStep(-1);
+    else if (e.key === 'ArrowRight') lbStep(1);
+  } else if (!alb.hidden && e.key === 'Escape') closeAlbum();
+});
+(() => {                                   // swipe in the lightbox
+  const b = document.getElementById('lb'); let x0 = null;
+  b.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive:true});
+  b.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) lbStep(dx < 0 ? 1 : -1); x0 = null; });
+})();
+window.addEventListener('popstate', () => {
+  const m = /^#album=(.+)$/.exec(location.hash);
+  if (m && albById(m[1])) showAlbum(m[1], false); else hideAlbum();
+});
 
 function paintVoices(){
   document.getElementById('voices').style.display = VOICES.length ? '' : 'none';
@@ -1813,7 +2030,8 @@ function openSheet(idx){
     ${story ? `<h3 class="display" style="font-size:21px;margin:0 0 8px">${esc(t('sheet.story'))}</h3>
     <p style="margin:0 0 22px;color:var(--ink2);font-size:17px">${esc(story)}</p>` : ''}
     ${venues.length ? `<h3 class="display" style="font-size:21px;margin:0 0 4px">${esc(t('sheet.venues'))}</h3>
-    <div class="venues">${venues.map(v => `<span>${esc(v)}</span>`).join('')}</div>` : ''}`;
+    <div class="venues">${venues.map(v => `<span>${esc(v)}</span>`).join('')}</div>` : ''}
+    ${p.album ? `<div class="sheet-alb">${albBtn(p.album)}</div>` : ''}`;
   sheet.classList.add('open');
   document.body.style.overflow = 'hidden';
   sheet.querySelector('.close').focus();
@@ -2208,10 +2426,11 @@ async function boot(){
 function render(){
   paintStatic(); paintTicker(); paintKammata(); paintLedger(); paintChips(); paintPlays();
   paintSocial(); paintCall(); paintOffice();
-  paintJourney(); paintTeam(); paintSvc(); paintProg(); paintShelf(); paintAddr(); paintVoices(); paintReach();
+  paintJourney(); paintTeam(); paintSvc(); paintProg(); paintShelf(); paintAddr(); paintVoices(); paintHub(); paintAlbumLinks(); if (curAlb) { curAlb = albById(curAlb.id) || curAlb; paintAlbum(); } paintReach();
   document.title = lang === 'kn' ? 'ಕಾಜಾಣ ರಂಗತಂಡ · ಬೆಂಗಳೂರು' : 'Kaajaana Theatre · Bengaluru';
 }
-boot();
+boot().then?.(() => {});
+(function(){ const t0=setInterval(()=>{ if(ALBUMS.length){ clearInterval(t0); const m=/^#album=(.+)$/.exec(location.hash); if(m&&albById(m[1])) showAlbum(m[1],false); } },150); setTimeout(()=>clearInterval(t0),6000); })();
 </script>
 </body>
 </html>
