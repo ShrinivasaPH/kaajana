@@ -200,6 +200,20 @@
         "kn": "ನಮ್ಮ ಬಗ್ಗೆ ಬೇರೆಯವರು ಹೇಳಿದ್ದು",
         "en": "What people have said"
       }
+    },
+    "programmes": {
+      "eyebrow": {
+        "kn": "ಕಾರ್ಯಕ್ರಮಗಳು",
+        "en": "What we do"
+      },
+      "h": {
+        "kn": "ವೇದಿಕೆಯ ಆಚೆಗೂ ಕಾಜಾಣ",
+        "en": "Kaajaana beyond the stage"
+      },
+      "sub": {
+        "kn": "ಕಾವ್ಯ, ರಂಗಭೂಮಿ, ಸಿನಿಮಾ, ಜಾನಪದ, ಪರಿಸರ ಮತ್ತು ಮಕ್ಕಳ ಸೃಜನಶೀಲತೆ: ಎಲ್ಲವೂ ಇಲ್ಲಿ ಒಂದೇ ಕುಟುಂಬ.",
+        "en": "Poetry, theatre, cinema, folk arts, the environment and children’s creativity, all in one family."
+      }
     }
   },
   "ledger": [
@@ -640,5 +654,107 @@
     "name": "KAAJAANA - K S D",
     "mapUrl": "https://maps.app.goo.gl/XNkmHLHWCcQBycp46",
     "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3189.5653620947337!2d77.5136102!3d12.9569899!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3fbff999b7b3%3A0x2018f4f9a22d1349!2sKAAJAANA%20-%20K%20S%20D!5e1!3m2!1sen!2sin!4v1798221555487!5m2!1sen!2sin"
+  },
+  "programmes": [
+    {
+      "icon": "pen",
+      "t": {
+        "kn": "ಕಾವ್ಯ ಕಮ್ಮಟ",
+        "en": "Kavya Kammata"
+      },
+      "d": {
+        "kn": "ಕುಪ್ಪಳ್ಳಿಯ ಕುವೆಂಪು ಪ್ರತಿಷ್ಠಾನದ ಹೇಮಾಂಗಣದಲ್ಲಿ ಮೂರು ದಿನಗಳ ಕಮ್ಮಟ. ಕಮ್ಮಟಾರ್ಥಿಗಳು, ಸಂಘಟಕರು ಮತ್ತು ಸಂಪನ್ಮೂಲ ವ್ಯಕ್ತಿಗಳು ಸೇರಿ ಸುಮಾರು 100 ಜನ. ಇದುವರೆಗೆ 10 ಕಮ್ಮಟಗಳು.",
+        "en": "Three days at the Kuvempu Pratishthana’s Hemangana in Kuppalli, with about 100 participants, organisers and resource persons. Ten workshops so far."
+      }
+    },
+    {
+      "icon": "workshop",
+      "t": {
+        "kn": "ಕಾವ್ಯ ಕಾಜಾಣ",
+        "en": "Kavya Kaajaana"
+      },
+      "d": {
+        "kn": "ಜಿಲ್ಲಾ ಕೇಂದ್ರಗಳಿಗೆ ಹೋಗಿ ಕವಿ ಮಿತ್ರರನ್ನು ಒಂದೆಡೆ ಸೇರಿಸಿ, ಕಾವ್ಯ ವಾಚನ ಮತ್ತು ವಿಮರ್ಶೆ.",
+        "en": "Poets in district centres gather for readings and a friendly critique of their work."
+      }
+    },
+    {
+      "icon": "leaf",
+      "t": {
+        "kn": "ಸಸ್ಯ ಕಾಜಾಣ",
+        "en": "Sasya Kaajaana"
+      },
+      "d": {
+        "kn": "ಗ್ರಾಮೀಣ ಸರ್ಕಾರಿ ಶಾಲೆಗಳಲ್ಲಿ ಕಾವ್ಯ ಪ್ರೇಮ, ಆಟೋಟ ಮತ್ತು ಸಸಿ ನೆಡುವುದು. ಅವುಗಳನ್ನು ಪೋಷಿಸುವುದನ್ನು ಮಕ್ಕಳಿಗೆ ಕಲಿಸಲಾಗುತ್ತದೆ.",
+        "en": "In rural government schools: a love of poetry, games, and planting saplings that the children learn to look after."
+      }
+    },
+    {
+      "icon": "film",
+      "t": {
+        "kn": "ಸಿನಿ ಕಾಜಾಣ",
+        "en": "Cine Kaajaana"
+      },
+      "d": {
+        "kn": "ಸಿನಿಮಾದ ತಾತ್ವಿಕ ಒಳನೋಟ ಮತ್ತು ಚರ್ಚೆ. ಯುವ ಸಿನಿಮಾಸಕ್ತರಿಗೆ ಪ್ರೋತ್ಸಾಹ.",
+        "en": "Thoughtful discussion of cinema, and encouragement for young film lovers."
+      }
+    },
+    {
+      "icon": "smile",
+      "t": {
+        "kn": "ಚಿಣ್ಣರ ಕಾಜಾಣ",
+        "en": "Chinnara Kaajaana"
+      },
+      "d": {
+        "kn": "ಚಿತ್ರಕಲೆ, ಮಕ್ಕಳ ಕವಿತಾ ವಾಚನ ಮುಂತಾದ, ಮಕ್ಕಳ ಮನಸ್ಸನ್ನು ಒಳಗೊಳ್ಳುವ ಚಟುವಟಿಕೆಗಳು.",
+        "en": "Drawing, children’s poetry readings and other activities that draw in young minds."
+      }
+    },
+    {
+      "icon": "stage",
+      "t": {
+        "kn": "ರಂಗ ತರಬೇತಿ",
+        "en": "Theatre training"
+      },
+      "d": {
+        "kn": "ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತ ಅಭಿನಯ ಕಾರ್ಯಾಗಾರ. ಮಧ್ಯಪ್ರದೇಶ ಮತ್ತು ಉತ್ತರ ಪ್ರದೇಶದ ಜವಾಹರ್ ನವೋದಯ ವಿದ್ಯಾಲಯಗಳಲ್ಲೂ ರಂಗ ತರಬೇತಿ.",
+        "en": "Free acting workshops for government and private college students, and theatre training at Jawahar Navodaya Vidyalayas in Madhya Pradesh and Uttar Pradesh."
+      }
+    },
+    {
+      "icon": "drum",
+      "t": {
+        "kn": "ಜಾನಪದ ಕಲಾ ಕಾರ್ಯಾಗಾರ",
+        "en": "Folk arts workshops"
+      },
+      "d": {
+        "kn": "ಡೊಳ್ಳು ಕುಣಿತ, ಕಂಸಾಳೆ, ಪೂಜಾ ಕುಣಿತ, ವೀರಗಾಸೆ, ಪಟ ಕುಣಿತ ಮತ್ತು ಜೋಗತಿ ಕುಣಿತದ ಕಲಿಕೆ ಹಾಗೂ ಪ್ರದರ್ಶನ.",
+        "en": "Learning and performance of Dollu Kunita, Kamsale, Pooja Kunita, Veeragase, Pata Kunita and Jogati Kunita."
+      }
+    },
+    {
+      "icon": "book",
+      "t": {
+        "kn": "ಪುಸ್ತಕ ಪ್ರಕಾಶನ",
+        "en": "Publishing"
+      },
+      "d": {
+        "kn": "ಹೊಸ ಲೇಖಕರು, ಕವಿಗಳು ಮತ್ತು ರಂಗಕರ್ಮಿಗಳ ಕೃತಿಗಳ ಪ್ರಕಟಣೆ. 2018ರಿಂದ ಒಂಬತ್ತು ಪುಸ್ತಕಗಳು.",
+        "en": "Books by new writers, poets and theatre people. Nine titles since 2018."
+      }
+    },
+    {
+      "icon": "heart",
+      "t": {
+        "kn": "ಎಲ್ಲರನ್ನೂ ಒಳಗೊಳ್ಳುವ ರಂಗ",
+        "en": "Theatre for everyone"
+      },
+      "d": {
+        "kn": "ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರನ್ನು ಕೇಂದ್ರದಲ್ಲಿಟ್ಟ ಹಲವು ಕಾರ್ಯಕ್ರಮಗಳು. ಅಕ್ಕಯ್, ಮಾತಾ ಮತ್ತು ಡಾಲ್ ಹೌಸ್ ನಾಟಕಗಳಲ್ಲೂ ಇದೇ ಆಶಯ.",
+        "en": "Programmes centred on gender minorities, and the same spirit in the plays Akkai, Maatha and Doll House."
+      }
+    }
+  ],
   }
 }

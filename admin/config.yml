@@ -547,6 +547,47 @@ collections:
             name: en
             widget: string
             required: false
+      - label: ಕಾರ್ಯಕ್ರಮ ವಿಭಾಗ · Programmes section
+        name: programmes
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: string
+            required: false
+          - label: English
+            name: en
+            widget: string
+            required: false
+        - label: Heading
+          name: h
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: string
+            required: false
+          - label: English
+            name: en
+            widget: string
+            required: false
+        - label: Sub-heading
+          name: sub
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: text
+            required: false
+          - label: English
+            name: en
+            widget: text
+            required: false
     - label: ಅಂಕಿ ಅಂಶ · Numbers strip
       name: ledger
       widget: list
@@ -955,6 +996,41 @@ collections:
           widget: string
           required: false
       summary: '{{fields.w.en}}'
+    - label: ಕಾರ್ಯಕ್ರಮಗಳು · Programmes
+      name: programmes
+      widget: list
+      collapsed: true
+      fields:
+      - label: Icon
+        name: icon
+        widget: select
+        required: true
+        options: [stage, workshop, street, class, pen, leaf, film, smile, drum, book, heart]
+      - label: ಶೀರ್ಷಿಕೆ · Title
+        name: t
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: string
+          required: false
+        - label: English
+          name: en
+          widget: string
+          required: false
+      - label: ವಿವರ · Description
+        name: d
+        widget: object
+        fields:
+        - label: ಕನ್ನಡ
+          name: kn
+          widget: text
+          required: false
+        - label: English
+          name: en
+          widget: text
+          required: false
+      summary: '{{fields.t.en}}'
     - label: ಕರೆ ಬಟನ್ · Call and copy number (footer)
       name: callus
       widget: object
