@@ -190,6 +190,18 @@ collections:
             name: en
             widget: text
             required: false
+        - label: Paragraph 3
+          name: p3
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: text
+            required: false
+          - label: English
+            name: en
+            widget: text
+            required: false
       - label: ಟಿಕರ್ · Ticker
         name: bell
         widget: object
