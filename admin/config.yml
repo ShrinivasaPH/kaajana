@@ -1499,6 +1499,7 @@ collections:
       - {label: 'Play title in English, exactly as on the play card (e.g. Maatha)', name: play, widget: string}
       - {label: 'Show date, YYYY-MM-DD (matches the Stage diary entry, so the place and date appear under the video)', name: date, widget: string, required: false}
       - {label: 'YouTube link (youtu.be or youtube.com/watch)', name: u, widget: string}
+      - {label: 'Video length in minutes (optional). A video of 15 minutes or less is shown as A glimpse, a longer one as Watch the full play', name: m, widget: number, value_type: int, min: 1, required: false}
       - {label: 'Kind (use A glimpse for a short clip or promo)', name: k, widget: select, options: [{label: Full play, value: full}, {label: A glimpse (promo or short clip), value: promo}], default: full, required: false}
       - label: Caption when there is no matching diary date (optional)
         name: l

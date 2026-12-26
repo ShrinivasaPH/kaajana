@@ -2595,7 +2595,7 @@ function diaCard(s, multi, i){
       <div class="dia-bd">${badges.join('')}</div>
       <h4>${esc(diaV(s))}</h4>
       ${diaO(s) ? `<p>${esc(diaO(s))}</p>` : ''}
-      ${(() => { const vi = s.play ? VIDS.findIndex(v => v.play === s.play && v.date === s.date) : -1; return vi < 0 ? '' : `<button type="button" class="dia-w" data-vidw="${vi}"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z"/></svg>${esc(t(VIDS[vi].k === 'promo' ? 'v.watchg' : 'v.watch'))}</button>`; })()}
+      ${(() => { const vi = s.play ? VIDS.findIndex(v => v.play === s.play && v.date === s.date) : -1; return vi < 0 ? '' : `<button type="button" class="dia-w" data-vidw="${vi}"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z"/></svg>${esc(t(vidShort(VIDS[vi]) ? 'v.watchg' : 'v.watch'))}</button>`; })()}
     </div>
     ${ph.length ? `<div class="dia-ph">${ph.slice(0, 3).map((x, j) => `<button type="button" class="dia-pt" data-s="${esc(s.id)}" data-j="${j}" aria-label="${esc(diaV(s))} ${n(j + 1)}"><img src="${esc(x.th)}" alt="" loading="lazy" decoding="async">${(j === 2 && extra > 0) ? `<span class="dia-more">+${n(extra)}</span>` : ''}</button>`).join('')}</div>` : ''}
   </article>`;
@@ -2747,10 +2747,12 @@ function vidFac(v){
     <figcaption><span>${esc(cap)}</span><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer">${esc(t('v.yt'))}</a></figcaption></figure>`;
 }
 function vidFrame(id){ return `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }
+const VID_SHORT_MIN = 15;
+const vidShort = v => v.k === 'promo' || (Number(v.m) > 0 && Number(v.m) <= VID_SHORT_MIN);
 function sheetVids(p){
   const en = p.t && p.t.en; const all = VIDS.filter(v => v.play === en);
   const blk = (list, key) => list.length ? `<h3 class="display" style="font-size:21px;margin:0 0 10px">${esc(t(key))}</h3><div class="vids">${list.map(vidFac).join('')}</div>` : '';
-  return blk(all.filter(v => v.k !== 'promo'), 'v.watch') + blk(all.filter(v => v.k === 'promo'), 'v.glimpse');
+  return blk(all.filter(v => !vidShort(v)), 'v.watch') + blk(all.filter(vidShort), 'v.glimpse');
 }
 function stopVids(){ document.querySelectorAll('.vlive').forEach(x => x.remove()); }
 const vmod = document.createElement('div');
