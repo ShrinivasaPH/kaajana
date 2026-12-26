@@ -850,8 +850,7 @@
       "p": {
         "kn": "ಕಾಜಾಣ ಪ್ರಕಾಶನದಿಂದ ಅಪ್ಪನ ಗಿಲಾಸು ಕವನ ಸಂಕಲನ ಪ್ರಕಟವಾಯಿತು.",
         "en": "Kaajaana Publication brings out the poetry collection Appana Gilaasu."
-      },
-      "album": "book-appana"
+      }
     },
     {
       "y": 2019,
@@ -862,8 +861,7 @@
       "p": {
         "kn": "ಮೋಹನ ತರಂಗಿಣಿ ನಾಟಕ ಪ್ರದರ್ಶನ. ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ ಕುರಿತ ಕಾವ್ಯ ಕಮ್ಮಟ.",
         "en": "Mohana Tarangini is staged. A poetry workshop on people’s culture and democracy is held."
-      },
-      "album": "plays, kammata@2019"
+      }
     },
     {
       "y": 2021,
@@ -911,7 +909,7 @@
         "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ ಮತ್ತೆ ಆರಂಭ. ಹೊಸ ಪುಸ್ತಕ: ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ.",
         "en": "The poetry, theatre and cinema Kammata restarts at Kuppalli. A new book, Devaru Karubida Preeti, is published."
       },
-      "album": "kammata@2025, book-devaru"
+      "album": "kammata@2025"
     },
     {
       "y": 2026,
@@ -922,8 +920,7 @@
       "p": {
         "kn": "ನಾಗರಬಾವಿಯಲ್ಲಿ ರಿಹರ್ಸಲ್ ಹಾಲ್. ಹೊಸ ಜಾಗ, ಹೊಸ ನಾಟಕಗಳು, ಮೂರು ಹೊಸ ಪುಸ್ತಕಗಳು.",
         "en": "A rehearsal hall in Nagarabhavi. A new space, new plays and three new books."
-      },
-      "album": "books2026"
+      }
     },
     {
       "y": 2026,
@@ -2054,108 +2051,6 @@
         "kn": "ಪುಸ್ತಕಗಳು",
         "en": "Books"
       }
-    },
-    {
-      "id": "books2026",
-      "hidden": true,
-      "t": {
-        "kn": "ರಿಹರ್ಸಲ್ ಜಾಗ, ಹೊಸ ಪುಸ್ತಕಗಳು",
-        "en": "A rehearsal space, new books"
-      },
-      "sub": {
-        "kn": "೨೦೨೬ರಲ್ಲಿ ಪ್ರಕಟವಾದ ಮೂರು ಹೊಸ ಪುಸ್ತಕಗಳ ಮುಖಪುಟಗಳು.",
-        "en": "Covers of the three books published in 2026."
-      },
-      "short": {
-        "kn": "ಹೊಸ ಪುಸ್ತಕಗಳು",
-        "en": "New books"
-      },
-      "cover": "images/gallery/t65.jpg",
-      "items": [
-        {
-          "src": "images/gallery/g65.jpg",
-          "th": "images/gallery/t65.jpg",
-          "k": "cover",
-          "c": {
-            "kn": "ಗಿಲಿಗಿಂಚಿ 2",
-            "en": "Giligimchi 2"
-          }
-        },
-        {
-          "src": "images/gallery/g66.jpg",
-          "th": "images/gallery/t66.jpg",
-          "k": "cover",
-          "c": {
-            "kn": "ಹಣತೆ ಹಚ್ಚಿಬಿಡಿ ಹೆಜ್ಜೆ ಹೆಜ್ಜೆಗೂ",
-            "en": "Hanate Hachchibidi Hejje Hejjegu"
-          }
-        },
-        {
-          "src": "images/gallery/g67.jpg",
-          "th": "images/gallery/t67.jpg",
-          "k": "cover",
-          "c": {
-            "kn": "ಅಂಚೆ ಅಣ್ಣ ರಂಗ ಚಂದ್ರಣ್ಣ",
-            "en": "Anche Anna Ranga Chandranna"
-          }
-        }
-      ]
-    },
-    {
-      "id": "book-appana",
-      "hidden": true,
-      "t": {
-        "kn": "ಅಪ್ಪನ ಗಿಲಾಸು",
-        "en": "Appana Gilaasu"
-      },
-      "sub": {
-        "kn": "೨೦೧೮ರಲ್ಲಿ ಪ್ರಕಟವಾದ ಪುಸ್ತಕದ ಮುಖಪುಟ.",
-        "en": "Cover of the book published in 2018."
-      },
-      "short": {
-        "kn": "ಅಪ್ಪನ ಗಿಲಾಸು",
-        "en": "Appana Gilaasu"
-      },
-      "cover": "images/gallery/t59.jpg",
-      "items": [
-        {
-          "src": "images/gallery/g59.jpg",
-          "th": "images/gallery/t59.jpg",
-          "k": "cover",
-          "c": {
-            "kn": "ಅಪ್ಪನ ಗಿಲಾಸು",
-            "en": "Appana Gilaasu"
-          }
-        }
-      ]
-    },
-    {
-      "id": "book-devaru",
-      "hidden": true,
-      "t": {
-        "kn": "ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ",
-        "en": "Devaru Karubida Preeti"
-      },
-      "sub": {
-        "kn": "೨೦೨೫ರಲ್ಲಿ ಪ್ರಕಟವಾದ ಪುಸ್ತಕದ ಮುಖಪುಟ.",
-        "en": "Cover of the book published in 2025."
-      },
-      "short": {
-        "kn": "ಹೊಸ ಪುಸ್ತಕ",
-        "en": "The new book"
-      },
-      "cover": "images/gallery/t64.jpg",
-      "items": [
-        {
-          "src": "images/gallery/g64.jpg",
-          "th": "images/gallery/t64.jpg",
-          "k": "cover",
-          "c": {
-            "kn": "ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ",
-            "en": "Devaru Karubida Preeti"
-          }
-        }
-      ]
     },
     {
       "id": "honours",
