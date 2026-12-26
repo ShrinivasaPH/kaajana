@@ -1457,6 +1457,50 @@ html[data-lang="en"] .hero h1{margin-top:12px; font-size:clamp(30px,5.2vw,56px)}
 
 /* hero rig width (added) */
 .rig{width:min(100%,1280px)}
+
+/* ── even more compact hero and Kammata (added) ── */
+.hero{padding-top:40px}
+.badge-stage{--s:.25; margin:20px auto 10px}
+.hero-eyebrow{margin-top:0}
+.hero-eyebrow span{padding-block:6px}
+html[data-lang="kn"] .hero h1,html[data-lang="en"] .hero h1{margin-top:8px; font-size:clamp(26px,4.2vw,46px)}
+.cta-row{margin-top:12px}
+.cta-row .btn{padding-block:9px; font-size:15px}
+.bell{margin-top:18px}
+.bell-in{min-height:0}
+@media (max-width:760px){.hero{padding-top:34px}.badge-stage{--s:.21; margin:16px auto 8px}.bell{margin-top:14px}}
+@media (max-width:400px){.badge-stage{--s:.2}}
+.kam{padding-bottom:28px}
+.k-orn{display:none}
+.k-title{font-size:clamp(28px,3.4vw,40px); margin:4px 0 2px}
+.k-words{margin-top:8px; padding:4px 18px}
+.k-words span{font-size:16px}
+.k-about{margin-top:8px; font-size:15.5px}
+.k-ticket{margin-top:12px}
+.k-tk-top{padding:10px 20px 12px}
+.k-tk-top .k-dates{font-size:clamp(22px,2.6vw,28px)}
+.k-tk-bot{padding:10px 12px}
+.k-tk-bot .cd b,html[data-lang="en"] .k-tk-bot .cd b{font-size:clamp(24px,2.8vw,30px)}
+.k-where,.k-reach{padding-top:12px}
+.k-where .k-mapt{height:88px}
+.k-wtxt .k-venue{font-size:18px}
+.k-reach .k-contact{margin-top:8px}
+@media (min-width:1100px){
+  .kam{padding-top:70px}
+  .kcard{padding:22px 34px 24px; grid-template-columns:minmax(200px,240px) 1fr; column-gap:36px; row-gap:12px}
+  .k-poster{margin-top:-48px; max-width:240px}
+}
+@media (min-width:861px) and (max-width:1099px){
+  .kam{padding-top:64px}
+  .kcard{padding:22px 26px; gap:16px 28px; grid-template-columns:minmax(200px,260px) 1fr}
+  .k-poster{max-width:260px}
+}
+@media (max-width:860px){
+  .kam{padding-top:44px}
+  .kcard{padding:20px 18px 22px; gap:14px}
+  .k-poster{margin-top:-40px; max-width:210px}
+  .k-where .k-mapt{height:96px}
+}
 </style>
 </head>
 <body>
