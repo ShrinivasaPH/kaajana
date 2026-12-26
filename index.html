@@ -459,6 +459,18 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 .shelf-col{background:var(--paper); border:1px solid var(--line); border-radius:var(--r); padding:26px 26px 14px; box-shadow:var(--shadow-m)}
 .shelf-col h3{margin:0 0 6px; font-size:22px}
 .shelf-note{margin:0 0 8px; color:var(--ink2); font-size:14.5px}
+.wings-wrap{margin-top:34px}
+.wings-h{font-weight:700; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--violet); margin-bottom:12px}
+html[data-lang="kn"] .wings-h{letter-spacing:.02em; text-transform:none; font-size:15px}
+.wings{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px}
+.wing{display:flex; flex-direction:column; gap:6px; padding:18px 18px 16px; border-radius:var(--r); border:1px solid var(--line); background:var(--paper); box-shadow:var(--shadow-m); color:inherit; text-decoration:none; transition:transform .25s var(--ease), border-color .25s var(--ease)}
+.wing svg{width:26px; height:26px; fill:none; stroke:var(--violet); stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; margin-bottom:4px}
+.wing b{font-size:16.5px; line-height:1.3}
+.wing span{font-size:14px; color:var(--ink2); line-height:1.5}
+@media (hover:hover){.wing:hover{transform:translateY(-3px); border-color:rgba(91,60,196,.45)}}
+.wing:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:3px}
+@media (max-width:900px){.wings{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.wing{padding:15px 14px 14px}.wing b{font-size:15px}.wing span{font-size:13px}}
 .dl{margin-top:10px}
 .dl-row{display:grid; grid-template-columns:54px minmax(0,1fr); gap:14px; padding:13px 0; border-top:1px dashed var(--line)}
 .dl-row:first-child{border-top:0}
@@ -1507,6 +1519,10 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
       </div>
       <div class="ledger rise" id="ledger"></div>
     </div>
+    <div class="wings-wrap rise" id="wingsWrap" hidden>
+      <div class="wings-h" id="wingsH"></div>
+      <div class="wings" id="wings"></div>
+    </div>
   </section>
 
   <!-- PLAYS -->
@@ -1864,6 +1880,7 @@ function applyContent(C){
   SHOWS    = (C.shows || []).slice().sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
   SHOWNAMES = C.shownames || [];
   BOOKS    = C.books      || [];
+  WINGS    = C.wings      || [];
   HONOURS  = C.honours    || [];
   REGADDR  = C.regaddr    || null;
   VOICES   = C.voices     || [];
@@ -1915,6 +1932,12 @@ function paintLedger(){
   document.getElementById('ledger').innerHTML = LEDGER.map(r =>
     `<div class="ledger-row"><span class="ledger-n">${n(r.n)}${r.suffix||''}</span><span class="ledger-k">${esc(L(r))}</span></div>`
   ).join('');
+}
+
+function paintWings(){
+  const wrap = document.getElementById('wingsWrap'); wrap.hidden = !WINGS.length;
+  document.getElementById('wingsH').textContent = t('about.wingsH');
+  document.getElementById('wings').innerHTML = WINGS.map(w => `<a class="wing" href="${esc(w.href || '#')}"><svg viewBox="0 0 24 24"><path d="${icon(w.icon || 'stage')}"/></svg><b>${esc(L(w.t))}</b><span>${esc(L(w.d))}</span></a>`).join('');
 }
 
 function paintChips(){
@@ -2917,7 +2940,7 @@ async function boot(){
 }
 
 function render(){
-  paintStatic(); paintTicker(); paintKammata(); paintLedger(); paintChips(); paintPlays();
+  paintStatic(); paintTicker(); paintKammata(); paintLedger(); paintWings(); paintChips(); paintPlays();
   paintSocial(); paintCall(); paintOffice();
   paintJourney(); paintTeam(); paintSvc(); paintProg(); paintShelf(); paintAddr(); paintVoices(); paintHub(); paintAlbumLinks(); paintRevHome(); if (!document.getElementById('rev').hidden) paintRev(); paintDiaCta(); if (!document.getElementById('dia').hidden) paintDia(); if (curAlb) { curAlb = albById(curAlb.id) || curAlb; paintAlbum(); } paintReach();
   document.title = lang === 'kn' ? 'ಕಾಜಾಣ ರಂಗತಂಡ · ಬೆಂಗಳೂರು' : 'Kaajaana Theatre · Bengaluru';
