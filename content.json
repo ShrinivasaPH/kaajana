@@ -911,7 +911,7 @@
         "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ ಮತ್ತೆ ಆರಂಭ. ಹೊಸ ಪುಸ್ತಕ: ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ.",
         "en": "The poetry, theatre and cinema Kammata restarts at Kuppalli. A new book, Devaru Karubida Preeti, is published."
       },
-      "album": "kammata@2025, books"
+      "album": "kammata@2025, book-devaru"
     },
     {
       "y": 2026,
@@ -2125,6 +2125,34 @@
           "c": {
             "kn": "ಅಪ್ಪನ ಗಿಲಾಸು",
             "en": "Appana Gilaasu"
+          }
+        }
+      ]
+    },
+    {
+      "id": "book-devaru",
+      "hidden": true,
+      "t": {
+        "kn": "ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ",
+        "en": "Devaru Karubida Preeti"
+      },
+      "sub": {
+        "kn": "೨೦೨೫ರಲ್ಲಿ ಪ್ರಕಟವಾದ ಪುಸ್ತಕದ ಮುಖಪುಟ.",
+        "en": "Cover of the book published in 2025."
+      },
+      "short": {
+        "kn": "ಹೊಸ ಪುಸ್ತಕ",
+        "en": "The new book"
+      },
+      "cover": "images/gallery/t64.jpg",
+      "items": [
+        {
+          "src": "images/gallery/g64.jpg",
+          "th": "images/gallery/t64.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ",
+            "en": "Devaru Karubida Preeti"
           }
         }
       ]
