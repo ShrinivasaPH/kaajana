@@ -851,7 +851,7 @@
         "kn": "ಕಾಜಾಣ ಪ್ರಕಾಶನದಿಂದ ಅಪ್ಪನ ಗಿಲಾಸು ಕವನ ಸಂಕಲನ ಪ್ರಕಟವಾಯಿತು.",
         "en": "Kaajaana Publication brings out the poetry collection Appana Gilaasu."
       },
-      "album": "books"
+      "album": "book-appana"
     },
     {
       "y": 2019,
@@ -2097,6 +2097,34 @@
           "c": {
             "kn": "ಅಂಚೆ ಅಣ್ಣ ರಂಗ ಚಂದ್ರಣ್ಣ",
             "en": "Anche Anna Ranga Chandranna"
+          }
+        }
+      ]
+    },
+    {
+      "id": "book-appana",
+      "hidden": true,
+      "t": {
+        "kn": "ಅಪ್ಪನ ಗಿಲಾಸು",
+        "en": "Appana Gilaasu"
+      },
+      "sub": {
+        "kn": "೨೦೧೮ರಲ್ಲಿ ಪ್ರಕಟವಾದ ಪುಸ್ತಕದ ಮುಖಪುಟ.",
+        "en": "Cover of the book published in 2018."
+      },
+      "short": {
+        "kn": "ಅಪ್ಪನ ಗಿಲಾಸು",
+        "en": "Appana Gilaasu"
+      },
+      "cover": "images/gallery/t59.jpg",
+      "items": [
+        {
+          "src": "images/gallery/g59.jpg",
+          "th": "images/gallery/t59.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಅಪ್ಪನ ಗಿಲಾಸು",
+            "en": "Appana Gilaasu"
           }
         }
       ]
