@@ -1468,6 +1468,22 @@ collections:
           widget: string
           required: false
       summary: '{{fields.y}} {{fields.who.en}}'
+    - label: 🎬 ಪೂರ್ಣ ನಾಟಕ ವಿಡಿಯೋ · Full play videos (YouTube)
+      name: videos
+      widget: list
+      collapsed: true
+      summary: '{{fields.play}} {{fields.date}}'
+      fields:
+      - {label: 'Play title in English, exactly as on the play card (e.g. Maatha)', name: play, widget: string}
+      - {label: 'Show date, YYYY-MM-DD (matches the Stage diary entry, so the place and date appear under the video)', name: date, widget: string, required: false}
+      - {label: 'YouTube link (youtu.be or youtube.com/watch)', name: u, widget: string}
+      - label: Caption when there is no matching diary date (optional)
+        name: l
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
     - label: 🏆 ದಾಖಲೆ ಮತ್ತು ಮನ್ನಣೆ · Records and recognition received
       name: received
       widget: list

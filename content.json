@@ -310,7 +310,8 @@
         "kn": "ಕಾರ್ಯಾಗಾರಗಳು",
         "en": "workshops"
       }
-    }
+    },
+    "sheet": {}
   },
   "ledger": [
     {
@@ -7166,6 +7167,66 @@
       "d": {
         "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ.",
         "en": "Poetry, theatre and cinema at Kuppalli."
+      }
+    }
+  ],
+  "videos": [
+    {
+      "play": "Maatha",
+      "date": "2023-05-17",
+      "u": "https://youtu.be/dZhXEVqs1aU"
+    },
+    {
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2024-07-08",
+      "u": "https://youtu.be/lBSVzwdPzno"
+    },
+    {
+      "play": "Adishakti",
+      "date": "2024-09-15",
+      "u": "https://youtu.be/K6D50kRLzOY"
+    },
+    {
+      "play": "Panchavarne",
+      "date": "2024-10-30",
+      "u": "https://youtu.be/112ISzHq3EQ"
+    },
+    {
+      "play": "Benkiroutu",
+      "date": "2024-12-01",
+      "u": "https://youtu.be/uebPac-qVCg"
+    },
+    {
+      "play": "Panchagavya",
+      "date": "2025-05-28",
+      "u": "https://youtu.be/6YvZCahPeAU"
+    },
+    {
+      "play": "Vrushali",
+      "date": "2025-10-13",
+      "u": "https://youtu.be/gOsWnf9L2jw"
+    },
+    {
+      "play": "Nagasampige",
+      "date": "2026-01-25",
+      "u": "https://youtu.be/L1b-V04d5CM"
+    },
+    {
+      "play": "Doll House",
+      "date": "2026-06-18",
+      "u": "https://youtu.be/J-1JLhXC-Ew"
+    },
+    {
+      "play": "Darpana Sundari",
+      "date": "2026-06-18",
+      "u": "https://youtu.be/xNybgGYdD2Q"
+    },
+    {
+      "play": "Chitte",
+      "u": "https://youtu.be/T-WgrPExoPc",
+      "l": {
+        "kn": "ಅವ್ವ ಸಭಾಂಗಣ, ಬೆಂಗಳೂರು",
+        "en": "Avva Sabhangana, Bengaluru"
       }
     }
   ]

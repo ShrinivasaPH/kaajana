@@ -1388,6 +1388,30 @@ footer{background:linear-gradient(180deg,#fff,#F7F4FF)}
 }
 @media (hover:none){.play:hover,.person:hover,.wing:hover,.svc-card:hover,.alb-card:hover,.stop:hover{transform:none}}
 @media (prefers-reduced-motion:reduce){.play:hover,.person:hover,.wing:hover,.svc-card:hover,.alb-card:hover,.stop:hover{transform:none}}
+
+/* video */
+.vids{display:grid; gap:18px; margin:0 0 26px}
+.vid{margin:0}
+.vfac{position:relative; display:block; width:100%; aspect-ratio:16/9; padding:0; border:0; border-radius:16px; overflow:hidden; cursor:pointer; background:#1d1540; box-shadow:var(--shadow-s)}
+.vfac img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .5s var(--ease), filter .3s}
+.vfac:hover img{transform:scale(1.04); filter:brightness(.82)}
+.vplay{position:absolute; left:50%; top:50%; width:68px; height:68px; margin:-34px 0 0 -34px; border-radius:50%; background:rgba(255,255,255,.94); display:grid; place-items:center; box-shadow:0 12px 30px rgba(0,0,0,.35); transition:transform .25s var(--ease)}
+.vfac:hover .vplay{transform:scale(1.08)}
+.vplay svg{width:28px; height:28px; fill:var(--violet); margin-left:3px}
+.vfac:focus-visible{outline:3px solid var(--violet); outline-offset:3px}
+.vlive{position:relative; aspect-ratio:16/9; border-radius:16px; overflow:hidden; background:#000}
+.vlive iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.vid figcaption{display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; margin-top:8px; font-size:14px; color:var(--ink2)}
+.vid figcaption a{color:var(--violet); font-weight:600; text-decoration:underline; text-underline-offset:3px}
+.dia-w{display:inline-flex; align-items:center; gap:8px; height:34px; margin-top:10px; padding:0 15px 0 12px; border-radius:99px; border:1px solid rgba(255,208,138,.55); background:rgba(255,208,138,.12); color:#FFD08A; font:600 13.5px/1 inherit; font-family:inherit; cursor:pointer; transition:.2s var(--ease)}
+.dia-w svg{width:15px; height:15px; fill:currentColor}
+.dia-w:hover{background:#FFD08A; color:#2E1A06}
+#vmod{position:fixed; inset:0; z-index:2800; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:56px 18px 24px; background:rgba(8,6,24,.94); backdrop-filter:blur(10px)}
+#vmod[hidden]{display:none}
+.vmod-box{position:relative; width:min(1080px,100%); aspect-ratio:16/9; max-height:calc(100vh - 150px); border-radius:14px; overflow:hidden; background:#000; box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.vmod-box iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.vmod-cap{color:rgba(255,255,255,.75); font-size:14.5px; text-align:center}
+.vmod-x{position:absolute; top:max(12px,env(safe-area-inset-top)); right:16px; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.25); background:rgba(255,255,255,.08); color:#fff; font-size:26px; line-height:1; cursor:pointer}
 </style>
 </head>
 <body>
@@ -1832,6 +1856,9 @@ const UI = {
   'd.all':         {kn:'ಎಲ್ಲವೂ', en:'All'},
   'r.write':       {kn:'ನಿಮ್ಮ ವಿಮರ್ಶೆ ಬರೆಯಿರಿ', en:'Write a review'},
   'r.note':        {kn:'ಪ್ರತಿ ವಿಮರ್ಶೆಯನ್ನೂ ನಮ್ಮ ತಂಡ ಓದಿದ ನಂತರವೇ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.', en:'Every review is read by our team before it is published.'},
+  'v.watch':      {kn:'ಪೂರ್ಣ ನಾಟಕ ನೋಡಿ', en:'Watch the full play'},
+  'v.play':       {kn:'ವಿಡಿಯೋ ಪ್ಲೇ ಮಾಡಿ', en:'Play video'},
+  'v.yt':         {kn:'YouTube ನಲ್ಲಿ ತೆರೆಯಿರಿ', en:'Open on YouTube'},
   'p.watch':       {kn:'YouTube ನಲ್ಲಿ ನೋಡಿ', en:'Watch on YouTube'},
   'w.rec':         {kn:'ನಾಟಕದ ವಿವರ', en:'About the play'},
   'd.yrs':         {kn:'ವರ್ಷ', en:'Jump to'},
@@ -1935,7 +1962,7 @@ const monogram = p => L(p.mono) || initialOf(L(p.n));   // stored initials win
 
 let STR = Object.assign({}, UI);
 let LEDGER = [], UPCOMING = [], TAGS = [], PLAYS = [], JOURNEY = [],
-    LEADS = [], CREW = [], SVCS = [], VOICES = [], SOCIAL = [], REACH = [], PROGS = [], BOOKS = [], HONOURS = [], REGADDR = null, WINGS = [], RECEIVED = [], REVFORM = '';
+    LEADS = [], CREW = [], SVCS = [], VOICES = [], SOCIAL = [], REACH = [], PROGS = [], BOOKS = [], HONOURS = [], REGADDR = null, WINGS = [], RECEIVED = [], REVFORM = '', VIDS = [];
 
 function applyContent(C){
   const flat = {};                                     // {about:{h:…}} -> {'about.h':…}
@@ -1960,6 +1987,7 @@ function applyContent(C){
   BOOKS    = C.books      || [];
   WINGS    = C.wings      || [];
   RECEIVED = C.received   || [];
+  VIDS     = (C.videos || []).filter(v => v && ytId(v.u));
   REVFORM  = /^https:\/\//i.test(String(C.reviewForm || '').trim()) ? String(C.reviewForm).trim() : '';
   HONOURS  = C.honours    || [];
   REGADDR  = C.regaddr    || null;
@@ -2462,6 +2490,7 @@ function diaCard(s, multi, i){
       <div class="dia-bd">${badges.join('')}</div>
       <h4>${esc(diaV(s))}</h4>
       ${diaO(s) ? `<p>${esc(diaO(s))}</p>` : ''}
+      ${(() => { const vi = s.play ? VIDS.findIndex(v => v.play === s.play && v.date === s.date) : -1; return vi < 0 ? '' : `<button type="button" class="dia-w" data-vidw="${vi}"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z"/></svg>${esc(t('v.watch'))}</button>`; })()}
     </div>
     ${ph.length ? `<div class="dia-ph">${ph.slice(0, 3).map((x, j) => `<button type="button" class="dia-pt" data-s="${esc(s.id)}" data-j="${j}" aria-label="${esc(diaV(s))} ${n(j + 1)}"><img src="${esc(x.th)}" alt="" loading="lazy" decoding="async">${(j === 2 && extra > 0) ? `<span class="dia-more">+${n(extra)}</span>` : ''}</button>`).join('')}</div>` : ''}
   </article>`;
@@ -2592,6 +2621,58 @@ function paintCall(){
 
 function paintReach(){ /* contact details now live in the contact panel */ }
 
+
+/* ── videos: click-to-play YouTube ───────────────────────── */
+function ytId(u){
+  const m = String(u || '').trim().match(/^https:\/\/(?:www\.|m\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^#]*&)?v=|embed\/|shorts\/))([A-Za-z0-9_-]{11})/i);
+  return m ? m[1] : '';
+}
+function vidShow(v){ return v.date ? SHOWS.find(s => s.play === v.play && s.date === v.date) : null; }
+function vidCap(v){
+  const s = vidShow(v);
+  if (s){ const d = diaDate(s); return [diaV(s), `${d.day} ${d.mon} ${d.yr}`].filter(Boolean).join(' · '); }
+  return L(v.l) || '';
+}
+function vidFac(v){
+  const id = ytId(v.u); if (!id) return '';
+  const cap = vidCap(v);
+  return `<figure class="vid"><button type="button" class="vfac" data-yt="${id}" aria-label="${esc(t('v.play'))}">
+      <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
+      <span class="vplay"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z"/></svg></span></button>
+    <figcaption><span>${esc(cap)}</span><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer">${esc(t('v.yt'))}</a></figcaption></figure>`;
+}
+function vidFrame(id){ return `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }
+function sheetVids(p){
+  const en = p.t && p.t.en; const list = VIDS.filter(v => v.play === en);
+  if (!list.length) return '';
+  return `<h3 class="display" style="font-size:21px;margin:0 0 10px">${esc(t('v.watch'))}</h3><div class="vids">${list.map(vidFac).join('')}</div>`;
+}
+const vmod = document.createElement('div');
+vmod.id = 'vmod'; vmod.hidden = true; vmod.setAttribute('role', 'dialog'); vmod.setAttribute('aria-modal', 'true');
+vmod.innerHTML = '<button type="button" class="vmod-x" aria-label="Close">&times;</button><div class="vmod-box"></div><div class="vmod-cap"></div>';
+document.body.appendChild(vmod);
+let vmodOpener = null;
+function openVid(v, opener){
+  const id = ytId(v.u); if (!id) return;
+  vmodOpener = opener || null;
+  vmod.querySelector('.vmod-box').innerHTML = vidFrame(id);
+  vmod.querySelector('.vmod-cap').textContent = [diaName(v.play), vidCap(v)].filter(Boolean).join(' · ');
+  vmod.hidden = false; document.body.style.overflow = 'hidden';
+  vmod.querySelector('.vmod-x').focus();
+}
+function closeVid(){
+  if (vmod.hidden) return;
+  vmod.hidden = true; vmod.querySelector('.vmod-box').innerHTML = '';
+  if (!document.getElementById('dia').hidden || sheet.classList.contains('open') || !document.getElementById('rev').hidden) {} else document.body.style.overflow = '';
+  if (vmodOpener && document.contains(vmodOpener)) vmodOpener.focus();
+}
+vmod.addEventListener('click', e => { if (e.target === vmod || e.target.closest('.vmod-x')) closeVid(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !vmod.hidden){ e.stopImmediatePropagation(); closeVid(); } }, true);
+document.addEventListener('click', e => {
+  const f = e.target.closest('.vfac'); if (f){ f.outerHTML = `<div class="vlive">${vidFrame(f.dataset.yt)}</div>`; return; }
+  const w = e.target.closest('[data-vidw]'); if (w){ const v = VIDS[+w.dataset.vidw]; if (v) openVid(v, w); }
+});
+
 /* play detail sheet */
 const sheet = document.getElementById('sheet');
 let lastFocus = null;
@@ -2620,6 +2701,7 @@ function openSheet(idx){
   const venues = L(p.venues) || [];
   document.getElementById('sheetBody').innerHTML = `
     ${credits ? `<dl class="credits">${credits}</dl>` : ''}
+    ${sheetVids(p)}
     ${story ? `<h3 class="display" style="font-size:21px;margin:0 0 8px">${esc(t('sheet.story'))}</h3>
     <p style="margin:0 0 22px;color:var(--ink2);font-size:17px">${esc(story)}</p>` : ''}
     ${venues.length ? `<h3 class="display" style="font-size:21px;margin:0 0 4px">${esc(t('sheet.venues'))}</h3>
