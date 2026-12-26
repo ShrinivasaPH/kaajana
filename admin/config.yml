@@ -575,6 +575,27 @@ collections:
         widget: object
         collapsed: true
         fields:
+        - label: Count label for shows
+          name: stShows
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Count label for places
+          name: stPlaces
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Count label for workshops
+          name: stWs
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
         - label: Small label
           name: eyebrow
           widget: object
@@ -1175,6 +1196,7 @@ collections:
       - {label: 'Show number of this play, counted from its first show (optional; 1 shows a Premiere badge)', name: n, widget: number, required: false, value_type: int}
       - {label: 'Venue (English)', name: v, widget: string}
       - {label: 'Occasion or note (English, optional)', name: o, widget: string, required: false}
+      - {label: 'Place, the town or city (English, used for the places count. Leave empty for a venue that is not a town)', name: pl, widget: string, required: false}
       - {label: 'ಸ್ಥಳ · Venue in Kannada (shown in the Kannada view; if empty the English venue is shown)', name: vk, widget: string, required: false}
       - {label: 'ಕಾರ್ಯಕ್ರಮ · Occasion or organiser in Kannada (optional)', name: ok, widget: string, required: false}
       - label: Photos
