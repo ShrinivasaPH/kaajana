@@ -2688,7 +2688,7 @@ function kPhones(){
     `<a class="kbtn" href="${kTel(p.num)}">${kIc('phone')}<span>${p.label && L(p.label) ? `<small>${esc(L(p.label))}</small>` : ''}${esc(p.num)}</span></a>`).join('');
 }
 const kArrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
-const kRegUrl = () => /^https:\/\//i.test(String(KAM && KAM.register || '').trim()) ? String(KAM.register).trim() : '';
+const kRegUrl = () => kState().st === 'live' ? '' : /^https:\/\//i.test(String(KAM && KAM.register || '').trim()) ? String(KAM.register).trim() : '';
 const kRegBtn = (cls, i) => { const u = kRegUrl(); return u ? `<a class="rv kbtn k-regbtn ${cls || ''}" style="--i:${i}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(kt('k.reg'))}${kArrow}</a>` : ''; };
 const kPin = '<svg viewBox="0 0 24 24" class="pin" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Z"/><circle cx="12" cy="9" r="2.6" fill="#fff" stroke="none"/></svg>';
 
