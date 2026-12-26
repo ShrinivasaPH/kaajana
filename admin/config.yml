@@ -1415,6 +1415,13 @@ collections:
           name: en
           widget: string
           required: false
+      - label: ಪ್ರಕಾಶನ · Imprint (e.g. Shwethapriya Publications; optional)
+        name: imp
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
       - label: ಪ್ರಕಾರ · Kind (poetry, essays...)
         name: k
         widget: object
