@@ -482,6 +482,10 @@ html[data-lang="kn"] .wings-h{letter-spacing:.02em; text-transform:none; font-si
 .p-hist{display:flex; flex-wrap:wrap; gap:6px; margin-top:12px}
 .p-hist i{font-style:normal; display:inline-flex; gap:6px; align-items:baseline; padding:5px 10px; border-radius:99px; background:rgba(91,60,196,.08); border:1px solid rgba(91,60,196,.18); font-size:12.5px; color:var(--ink2)}
 .p-hist i b{color:var(--violet); font-weight:700}
+.rv-write{display:inline-flex; align-items:center; gap:8px; height:44px; padding:0 20px; border-radius:99px; background:var(--violet); color:#fff; font:600 14.5px/1 inherit; font-family:inherit; text-decoration:none; margin-left:10px}
+.rv-cta{flex-wrap:wrap; align-items:center; gap:8px 0}
+.rv-note{flex-basis:100%; margin:6px 0 0; font-size:13.5px; color:var(--ink2)}
+.rv-write:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:3px}
 .dl{margin-top:10px}
 .dl-row{display:grid; grid-template-columns:54px minmax(0,1fr); gap:14px; padding:13px 0; border-top:1px dashed var(--line)}
 .dl-row:first-child{border-top:0}
@@ -1772,6 +1776,8 @@ const UI = {
   'r.allp':        {kn:'ಎಲ್ಲ', en:'All'},
   'c.show1':       {kn:'ಪ್ರದರ್ಶನ', en:'Performance'},
   'd.all':         {kn:'ಎಲ್ಲವೂ', en:'All'},
+  'r.write':       {kn:'ನಿಮ್ಮ ವಿಮರ್ಶೆ ಬರೆಯಿರಿ', en:'Write a review'},
+  'r.note':        {kn:'ಪ್ರತಿ ವಿಮರ್ಶೆಯನ್ನೂ ನಮ್ಮ ತಂಡ ಓದಿದ ನಂತರವೇ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.', en:'Every review is read by our team before it is published.'},
   'w.rec':         {kn:'ನಾಟಕದ ವಿವರ', en:'About the play'},
   'd.yrs':         {kn:'ವರ್ಷ', en:'Jump to'},
   'd.about':       {kn:'ನಾಟಕದ ವಿವರ', en:'About the play'},
@@ -1899,6 +1905,7 @@ function applyContent(C){
   BOOKS    = C.books      || [];
   WINGS    = C.wings      || [];
   RECEIVED = C.received   || [];
+  REVFORM  = /^https:\/\//i.test(String(C.reviewForm || '').trim()) ? String(C.reviewForm).trim() : '';
   HONOURS  = C.honours    || [];
   REGADDR  = C.regaddr    || null;
   VOICES   = C.voices     || [];
@@ -2266,7 +2273,7 @@ function paintRevHome(){
       <span class="rvc-w"><b>${esc(L(r.who))}</b><i>${esc([L(r.role), rvPlayTitle(r.play)].filter(Boolean)[0])}</i></span>
     </button>`).join('');
   document.getElementById('rvCta').innerHTML = REVS.length ? `<button type="button" class="rv-all" data-reviews="">
-    <svg viewBox="0 0 24 24"><path d="${icon('quote')}"/></svg>${esc(t('r.all'))} <span>${n(REVS.length)}</span></button>` : '';
+    <svg viewBox="0 0 24 24"><path d="${icon('quote')}"/></svg>${esc(t('r.all'))} <span>${n(REVS.length)}</span></button>` + (REVFORM ? `<a class="rv-write" href="${esc(REVFORM)}" target="_blank" rel="noopener noreferrer">${esc(t('r.write'))}</a><p class="rv-note">${esc(t('r.note'))}</p>` : '') : '';
 }
 
 function sheetRev(p){
