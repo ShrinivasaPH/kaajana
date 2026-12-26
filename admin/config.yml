@@ -1160,9 +1160,11 @@ collections:
       - {label: 'Play (English title exactly as in Plays, e.g. Chitte). Leave empty for a workshop', name: play, widget: string, required: false}
       - {label: 'Date', name: date, widget: string, hint: 'Format YYYY-MM-DD, e.g. 2026-06-22'}
       - {label: 'End date (workshops over several days, optional)', name: end, widget: string, required: false}
-      - {label: 'Nth performance (optional; 1 shows a Premiere badge)', name: n, widget: number, required: false, value_type: int}
-      - {label: 'Venue (shown in English in both languages)', name: v, widget: string}
-      - {label: 'Occasion or note (optional)', name: o, widget: string, required: false}
+      - {label: 'Show number of this play, counted from its first show (optional; 1 shows a Premiere badge)', name: n, widget: number, required: false, value_type: int}
+      - {label: 'Venue (English)', name: v, widget: string}
+      - {label: 'Occasion or note (English, optional)', name: o, widget: string, required: false}
+      - {label: 'ಸ್ಥಳ · Venue in Kannada (shown in the Kannada view; if empty the English venue is shown)', name: vk, widget: string, required: false}
+      - {label: 'ಕಾರ್ಯಕ್ರಮ · Occasion or organiser in Kannada (optional)', name: ok, widget: string, required: false}
       - label: Photos
         name: ph
         widget: list
