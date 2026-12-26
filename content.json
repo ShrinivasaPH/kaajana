@@ -592,7 +592,7 @@
         "kn": "",
         "en": ""
       },
-      "album": "plays"
+      "album": "mohana-tarangini"
     },
     {
       "img": "images/plays/panchagavya.jpg",
@@ -1953,6 +1953,193 @@
         "kn": "ಪೋಸ್ಟರ್‌ಗಳು",
         "en": "Posters"
       }
+    },
+    {
+      "id": "mohana-tarangini",
+      "hidden": true,
+      "t": {
+        "kn": "ಮೋಹನ ತರಂಗಿಣಿ",
+        "en": "Mohana Tarangini"
+      },
+      "sub": {
+        "kn": "ನಾಟಕದ ದೃಶ್ಯಗಳು ಮತ್ತು ಕ್ಷಣಗಳು.",
+        "en": "Scenes and moments from the play."
+      },
+      "short": {
+        "kn": "ಮೋಹನ ತರಂಗಿಣಿ",
+        "en": "Mohana Tarangini"
+      },
+      "cover": "images/gallery/t94.jpg",
+      "items": [
+        {
+          "src": "images/gallery/g94.jpg",
+          "th": "images/gallery/t94.jpg"
+        },
+        {
+          "src": "images/gallery/g95.jpg",
+          "th": "images/gallery/t95.jpg"
+        },
+        {
+          "src": "images/gallery/g96.jpg",
+          "th": "images/gallery/t96.jpg"
+        },
+        {
+          "src": "images/gallery/g97.jpg",
+          "th": "images/gallery/t97.jpg"
+        },
+        {
+          "src": "images/gallery/g98.jpg",
+          "th": "images/gallery/t98.jpg"
+        },
+        {
+          "src": "images/gallery/g99.jpg",
+          "th": "images/gallery/t99.jpg"
+        },
+        {
+          "src": "images/gallery/g100.jpg",
+          "th": "images/gallery/t100.jpg"
+        },
+        {
+          "src": "images/gallery/g101.jpg",
+          "th": "images/gallery/t101.jpg"
+        },
+        {
+          "src": "images/gallery/g102.jpg",
+          "th": "images/gallery/t102.jpg"
+        },
+        {
+          "src": "images/gallery/g103.jpg",
+          "th": "images/gallery/t103.jpg"
+        },
+        {
+          "src": "images/gallery/g104.jpg",
+          "th": "images/gallery/t104.jpg"
+        },
+        {
+          "src": "images/gallery/g105.jpg",
+          "th": "images/gallery/t105.jpg"
+        },
+        {
+          "src": "images/gallery/g106.jpg",
+          "th": "images/gallery/t106.jpg"
+        },
+        {
+          "src": "images/gallery/g107.jpg",
+          "th": "images/gallery/t107.jpg"
+        },
+        {
+          "src": "images/gallery/g108.jpg",
+          "th": "images/gallery/t108.jpg"
+        },
+        {
+          "src": "images/gallery/g109.jpg",
+          "th": "images/gallery/t109.jpg"
+        },
+        {
+          "src": "images/gallery/g110.jpg",
+          "th": "images/gallery/t110.jpg"
+        },
+        {
+          "src": "images/gallery/g111.jpg",
+          "th": "images/gallery/t111.jpg"
+        },
+        {
+          "src": "images/gallery/g112.jpg",
+          "th": "images/gallery/t112.jpg"
+        },
+        {
+          "src": "images/gallery/g113.jpg",
+          "th": "images/gallery/t113.jpg"
+        },
+        {
+          "src": "images/gallery/g114.jpg",
+          "th": "images/gallery/t114.jpg"
+        },
+        {
+          "src": "images/gallery/g115.jpg",
+          "th": "images/gallery/t115.jpg"
+        },
+        {
+          "src": "images/gallery/g116.jpg",
+          "th": "images/gallery/t116.jpg"
+        },
+        {
+          "src": "images/gallery/g117.jpg",
+          "th": "images/gallery/t117.jpg"
+        },
+        {
+          "src": "images/gallery/g118.jpg",
+          "th": "images/gallery/t118.jpg"
+        },
+        {
+          "src": "images/gallery/g119.jpg",
+          "th": "images/gallery/t119.jpg"
+        },
+        {
+          "src": "images/gallery/g120.jpg",
+          "th": "images/gallery/t120.jpg"
+        },
+        {
+          "src": "images/gallery/g121.jpg",
+          "th": "images/gallery/t121.jpg"
+        },
+        {
+          "src": "images/gallery/g122.jpg",
+          "th": "images/gallery/t122.jpg"
+        },
+        {
+          "src": "images/gallery/g123.jpg",
+          "th": "images/gallery/t123.jpg"
+        },
+        {
+          "src": "images/gallery/g124.jpg",
+          "th": "images/gallery/t124.jpg"
+        },
+        {
+          "src": "images/gallery/g125.jpg",
+          "th": "images/gallery/t125.jpg"
+        },
+        {
+          "src": "images/gallery/g126.jpg",
+          "th": "images/gallery/t126.jpg"
+        },
+        {
+          "src": "images/gallery/g127.jpg",
+          "th": "images/gallery/t127.jpg"
+        },
+        {
+          "src": "images/gallery/g128.jpg",
+          "th": "images/gallery/t128.jpg"
+        },
+        {
+          "src": "images/gallery/g129.jpg",
+          "th": "images/gallery/t129.jpg"
+        },
+        {
+          "src": "images/gallery/g130.jpg",
+          "th": "images/gallery/t130.jpg"
+        },
+        {
+          "src": "images/gallery/g131.jpg",
+          "th": "images/gallery/t131.jpg"
+        },
+        {
+          "src": "images/gallery/g132.jpg",
+          "th": "images/gallery/t132.jpg"
+        },
+        {
+          "src": "images/gallery/g133.jpg",
+          "th": "images/gallery/t133.jpg"
+        },
+        {
+          "src": "images/gallery/g134.jpg",
+          "th": "images/gallery/t134.jpg"
+        },
+        {
+          "src": "images/gallery/g135.jpg",
+          "th": "images/gallery/t135.jpg"
+        }
+      ]
     },
     {
       "id": "books",
