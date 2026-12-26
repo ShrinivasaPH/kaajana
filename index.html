@@ -482,6 +482,9 @@ html[data-lang="kn"] .wings-h{letter-spacing:.02em; text-transform:none; font-si
 .p-hist{display:flex; flex-wrap:wrap; gap:6px; margin-top:12px}
 .p-hist i{font-style:normal; display:inline-flex; gap:6px; align-items:baseline; padding:5px 10px; border-radius:99px; background:rgba(91,60,196,.08); border:1px solid rgba(91,60,196,.18); font-size:12.5px; color:var(--ink2)}
 .p-hist i b{color:var(--violet); font-weight:700}
+.yt-btn{display:inline-flex; align-items:center; gap:9px; height:42px; padding:0 18px 0 15px; border-radius:99px; background:#FF0033; color:#fff; font:600 14.5px/1 inherit; font-family:inherit; text-decoration:none; margin:0 0 22px}
+.yt-btn svg{width:18px; height:18px; fill:#fff}
+.yt-btn:focus-visible{outline:3px solid rgba(255,0,51,.4); outline-offset:3px}
 .rv-write{display:inline-flex; align-items:center; gap:8px; height:44px; padding:0 20px; border-radius:99px; background:var(--violet); color:#fff; font:600 14.5px/1 inherit; font-family:inherit; text-decoration:none; margin-left:10px}
 .rv-cta{flex-wrap:wrap; align-items:center; gap:8px 0}
 .rv-note{flex-basis:100%; margin:6px 0 0; font-size:13.5px; color:var(--ink2)}
@@ -1778,6 +1781,7 @@ const UI = {
   'd.all':         {kn:'ಎಲ್ಲವೂ', en:'All'},
   'r.write':       {kn:'ನಿಮ್ಮ ವಿಮರ್ಶೆ ಬರೆಯಿರಿ', en:'Write a review'},
   'r.note':        {kn:'ಪ್ರತಿ ವಿಮರ್ಶೆಯನ್ನೂ ನಮ್ಮ ತಂಡ ಓದಿದ ನಂತರವೇ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.', en:'Every review is read by our team before it is published.'},
+  'p.watch':       {kn:'YouTube ನಲ್ಲಿ ನೋಡಿ', en:'Watch on YouTube'},
   'w.rec':         {kn:'ನಾಟಕದ ವಿವರ', en:'About the play'},
   'd.yrs':         {kn:'ವರ್ಷ', en:'Jump to'},
   'd.about':       {kn:'ನಾಟಕದ ವಿವರ', en:'About the play'},
@@ -2568,6 +2572,7 @@ function openSheet(idx){
     <p style="margin:0 0 22px;color:var(--ink2);font-size:17px">${esc(story)}</p>` : ''}
     ${venues.length ? `<h3 class="display" style="font-size:21px;margin:0 0 4px">${esc(t('sheet.venues'))}</h3>
     <div class="venues">${venues.map(v => `<span>${esc(v)}</span>`).join('')}</div>` : ''}
+    ${/^https:\/\//i.test(String(p.yt || '').trim()) ? `<a class="yt-btn" href="${esc(String(p.yt).trim())}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.900.5A3 3 0 0 0 1 7.200C.5 9.100.5 12 .5 12s0 2.900.5 4.800a3 3 0 0 0 2.100 2.100c1.900.5 8.900.5 8.900.5s7 0 8.900-.5a3 3 0 0 0 2.100-2.100c.5-1.900.5-4.800.5-4.800s0-2.900-.5-4.800zM9.800 15.500v-7l6 3.500z"/></svg>${esc(t('p.watch'))}</a>` : ''}
     ${sheetDia(p)}
     ${sheetRev(p)}
     ${p.album ? `<div class="sheet-alb">${albBtn(p.album)}</div>` : ''}`;
