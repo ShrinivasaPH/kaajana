@@ -716,6 +716,18 @@ collections:
             name: en
             widget: string
             required: false
+        - label: Books note (about the earlier name)
+          name: booksNote
+          widget: object
+          fields:
+          - label: ಕನ್ನಡ
+            name: kn
+            widget: string
+            required: false
+          - label: English
+            name: en
+            widget: string
+            required: false
         - label: Honours heading
           name: honoursH
           widget: object
