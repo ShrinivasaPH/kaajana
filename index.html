@@ -2057,7 +2057,7 @@ function paintHub(){
   const sec = document.getElementById('gallery');
   sec.style.display = ALBUMS.length ? '' : 'none';
   document.querySelectorAll('#nav a[href="#gallery"]').forEach(a => a.style.display = ALBUMS.length ? '' : 'none');
-  document.getElementById('albRail').innerHTML = ALBUMS.map(a => `
+  document.getElementById('albRail').innerHTML = ALBUMS.filter(a => !a.hidden).map(a => `
     <button class="alb-card" type="button" role="listitem" data-album="${esc(a.id)}">
       <span class="alb-cov"><img src="${esc(a.cover || (a.items[0] && a.items[0].th) || '')}" alt="" loading="lazy" decoding="async"><span class="alb-cnt">${n(a.items.length)} ${esc(t('g.items'))}</span></span>
       <span class="alb-ct">${esc(L(a.t))}</span>
@@ -2092,7 +2092,7 @@ function paintAlbum(){
       ${kind ? `<span class="alb-k">${esc(kind)}</span>` : ''}${cap ? `<span class="alb-c">${esc(cap)}</span>` : ''}</button>`;
   });
   html += (lastG !== null ? '</div>' : '');
-  const others = ALBUMS.filter(x => x.id !== a.id);
+  const others = ALBUMS.filter(x => x.id !== a.id && !x.hidden);
   html += `<div class="alb-more"><h3>${esc(t('g.more'))}</h3><div>${others.map(o => `<button type="button" data-album="${esc(o.id)}" class="alb-mc"><img src="${esc(o.cover || '')}" alt="" loading="lazy"><span>${esc(L(o.short) || L(o.t))}</span></button>`).join('')}</div></div>`;
   document.getElementById('albBody').innerHTML = html;
   const chips = document.getElementById('albChips');

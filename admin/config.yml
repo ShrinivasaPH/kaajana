@@ -1289,6 +1289,7 @@ collections:
       collapsed: true
       fields:
       - {label: 'Album id (short, lowercase, no spaces. Used by View photos buttons)', name: id, widget: string}
+      - {label: 'Hide from the gallery list (the album opens only from a View photos button)', name: hidden, widget: boolean, required: false, default: false}
       - label: ಆಲ್ಬಮ್ ಹೆಸರು · Album title
         name: t
         widget: object

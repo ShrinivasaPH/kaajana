@@ -924,7 +924,7 @@
         "kn": "ನಾಗರಬಾವಿಯಲ್ಲಿ ರಿಹರ್ಸಲ್ ಹಾಲ್. ಹೊಸ ಜಾಗ, ಹೊಸ ನಾಟಕಗಳು, ಮೂರು ಹೊಸ ಪುಸ್ತಕಗಳು.",
         "en": "A rehearsal hall in Nagarabhavi. A new space, new plays and three new books."
       },
-      "album": "books"
+      "album": "books2026"
     },
     {
       "y": 2026,
@@ -2055,6 +2055,52 @@
         "kn": "ಪುಸ್ತಕಗಳು",
         "en": "Books"
       }
+    },
+    {
+      "id": "books2026",
+      "hidden": true,
+      "t": {
+        "kn": "ರಿಹರ್ಸಲ್ ಜಾಗ, ಹೊಸ ಪುಸ್ತಕಗಳು",
+        "en": "A rehearsal space, new books"
+      },
+      "sub": {
+        "kn": "೨೦೨೬ರಲ್ಲಿ ಪ್ರಕಟವಾದ ಮೂರು ಹೊಸ ಪುಸ್ತಕಗಳ ಮುಖಪುಟಗಳು.",
+        "en": "Covers of the three books published in 2026."
+      },
+      "short": {
+        "kn": "ಹೊಸ ಪುಸ್ತಕಗಳು",
+        "en": "New books"
+      },
+      "cover": "images/gallery/t65.jpg",
+      "items": [
+        {
+          "src": "images/gallery/g65.jpg",
+          "th": "images/gallery/t65.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಗಿಲಿಗಿಂಚಿ 2",
+            "en": "Giligimchi 2"
+          }
+        },
+        {
+          "src": "images/gallery/g66.jpg",
+          "th": "images/gallery/t66.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಹಣತೆ ಹಚ್ಚಿಬಿಡಿ ಹೆಜ್ಜೆ ಹೆಜ್ಜೆಗೂ",
+            "en": "Hanate Hachchibidi Hejje Hejjegu"
+          }
+        },
+        {
+          "src": "images/gallery/g67.jpg",
+          "th": "images/gallery/t67.jpg",
+          "k": "cover",
+          "c": {
+            "kn": "ಅಂಚೆ ಅಣ್ಣ ರಂಗ ಚಂದ್ರಣ್ಣ",
+            "en": "Anche Anna Ranga Chandranna"
+          }
+        }
+      ]
     },
     {
       "id": "honours",
