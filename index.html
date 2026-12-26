@@ -489,6 +489,8 @@ html[data-lang="kn"] .wings-h{letter-spacing:.02em; text-transform:none; font-si
 .rv-cta{flex-wrap:wrap; align-items:center; gap:8px 0}
 .rv-note{flex-basis:100%; margin:6px 0 0; font-size:13.5px; color:var(--ink2)}
 .rv-write:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:3px}
+.dia-stats{display:flex; flex-wrap:wrap; gap:8px 22px; margin:2px 0 14px; color:rgba(255,255,255,.78); font-size:14px}
+.dia-stats b{font-size:22px; color:#FFD08A; font-weight:700; margin-right:6px; font-variant-numeric:tabular-nums}
 .dl{margin-top:10px}
 .dl-row{display:grid; grid-template-columns:54px minmax(0,1fr); gap:14px; padding:13px 0; border-top:1px dashed var(--line)}
 .dl-row:first-child{border-top:0}
@@ -2440,7 +2442,8 @@ function paintDia(){
   const yl = [...new Set(list.map(s => s.date.slice(0, 4)))];
   const yrs = document.getElementById('diaYears'); yrs.dataset.l = t('d.yrs'); yrs.style.display = yl.length > 1 ? '' : 'none';
   yrs.innerHTML = yl.map(y => `<button type="button" data-yr="${y}">${n(y)} <i>${n(list.filter(x => x.date.slice(0, 4) === y).length)}</i></button>`).join('');
-  let html = diaLinks(cur), y = null;
+  const stN = list.filter(x => x.play).length, stW = list.filter(x => !x.play).length, stP = new Set(list.map(x => x.pl).filter(Boolean)).size;
+  let html = diaLinks(cur) + `<div class="dia-stats"><span><b>${n(stN)}</b>${esc(t('diary.stShows'))}</span>${stP ? `<span><b>${n(stP)}</b>${esc(t('diary.stPlaces'))}</span>` : ''}${stW ? `<span><b>${n(stW)}</b>${esc(t('diary.stWs'))}</span>` : ''}</div>`, y = null;
   list.forEach((s, i) => {
     const yy = s.date.slice(0, 4);
     if (yy !== y){ if (y !== null) html += '</div>'; y = yy; const c = list.filter(x => x.date.slice(0, 4) === yy).length; html += `<h3 class="dia-y" id="dy${yy}"><b>${n(yy)}</b><span>${n(c)} ${esc(t('d.n'))}</span></h3>` + (cur === '' ? diaYearPills(list.filter(x => x.date.slice(0, 4) === yy)) : '') + '<div class="dia-list">'; }
