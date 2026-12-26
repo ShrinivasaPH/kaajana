@@ -243,6 +243,14 @@
       "booksNote": {
         "kn": "೨೦೦೯ರಲ್ಲಿ ಶ್ವೇತಪ್ರಿಯ ಪ್ರಕಾಶನವಾಗಿ ಆರಂಭ. ೨೦೧೧ರಿಂದ ಕಾಜಾಣ ಪ್ರಕಾಶನ.",
         "en": "Begun in 2009 as Shwethapriya Publications, and known as Kaajaana Publication since 2011."
+      },
+      "recH": {
+        "kn": "ದಾಖಲೆ ಮತ್ತು ಮನ್ನಣೆ",
+        "en": "Records and recognition"
+      },
+      "recSub": {
+        "kn": "ನಾಟಕಗಳು ಮತ್ತು ಕಲಾವಿದರಿಗೆ ದೊರೆತ ಗೌರವ.",
+        "en": "What the plays and their artists have received."
       }
     },
     "gallery": {
@@ -6993,5 +7001,47 @@
       "en": "Novinallu Nakku Bidi",
       "kn": "ನೋವಿನಲ್ಲೂ ನಕ್ಕು ಬಿಡಿ"
     }
+  ],
+  "received": [
+    {
+      "icon": "stage",
+      "y": "",
+      "t": {
+        "kn": "ಇಂಡಿಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್ ಮತ್ತು ಕಲಾಂ ವರ್ಲ್ಡ್ ರೆಕಾರ್ಡ್ಸ್",
+        "en": "India Book of Records and Kalam’s World Records"
+      },
+      "d": {
+        "kn": "ಚಿಟ್ಟೆ: ಕನ್ನಡ ರಂಗಭೂಮಿಯಲ್ಲಿ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ ಮಾಡಿದ ಅತಿ ಕಿರಿಯ ಕಲಾವಿದ ಗೋಕುಲ ಸಹೃದಯ ಆರ್.",
+        "en": "Chitte: Gokula Sahrudaya R. recorded as the youngest artist to perform a one-man play in Kannada theatre."
+      },
+      "play": "Chitte"
+    },
+    {
+      "icon": "stage",
+      "y": "2025",
+      "t": {
+        "kn": "ಏಷ್ಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್",
+        "en": "Asia Book of Records"
+      },
+      "d": {
+        "kn": "ಪಂಚಗವ್ಯ: ನಾಟಕದಲ್ಲಿ ಪೌರಾಣಿಕ ಪಾತ್ರಗಳನ್ನು ಅಭಿನಯಿಸಿದ ಅತಿ ಕಿರಿಯ ಕಲಾವಿದ ಗೋಕುಲ ಸಹೃದಯ ಆರ್. ಪ್ರಮಾಣಪತ್ರದ ದಿನಾಂಕ ೨೮ ಮೇ ೨೦೨೫.",
+        "en": "Panchagavya: Gokula Sahrudaya R. confirmed as the youngest artist to perform epic characters in a play. Certificate dated 28 May 2025."
+      },
+      "play": "Panchagavya"
+    },
+    {
+      "icon": "stage",
+      "y": "2022",
+      "t": {
+        "kn": "ಹೈಕೋರ್ಟ್ ಆವರಣದಲ್ಲಿ ಮೊದಲ ನಾಟಕ",
+        "en": "First play at the High Court"
+      },
+      "d": {
+        "kn": "ಅಕ್ಕಯ್ ನಾಟಕ ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್ ಕಟ್ಟಡದಲ್ಲಿ ಪ್ರದರ್ಶನಗೊಂಡ ಮೊದಲ ನಾಟಕ ಎಂದು ವರದಿಯಾಗಿದೆ.",
+        "en": "Akkai, reported as the first play ever performed at the Karnataka High Court building."
+      },
+      "play": "Akkai"
+    }
+  ],
   ]
 }

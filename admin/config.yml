@@ -749,6 +749,20 @@ collections:
             name: en
             widget: string
             required: false
+        - label: Records heading
+          name: recH
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Records note
+          name: recSub
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
         - label: Honours heading
           name: honoursH
           widget: object
@@ -1420,6 +1434,28 @@ collections:
           widget: string
           required: false
       summary: '{{fields.y}} {{fields.who.en}}'
+    - label: 🏆 ದಾಖಲೆ ಮತ್ತು ಮನ್ನಣೆ · Records and recognition received
+      name: received
+      widget: list
+      collapsed: true
+      summary: '{{fields.t.en}}'
+      fields:
+      - {label: 'Year (optional)', name: y, widget: string, required: false}
+      - {label: 'Play title in English (optional, adds an About the play link)', name: play, widget: string, required: false}
+      - label: ಶೀರ್ಷಿಕೆ · Title
+        name: t
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - label: ವಿವರ · Details
+        name: d
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
+        - {label: English, name: en, widget: text, required: false}
     - label: ನೋಂದಾಯಿತ ವಿಳಾಸ · Registered address (contact panel)
       name: regaddr
       widget: object
