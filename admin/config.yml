@@ -914,6 +914,7 @@ collections:
           name: en
           widget: text
           required: false
+      - {label: 'YouTube link for a promo or video (optional, must start with https://). Shows a Watch on YouTube button', name: yt, widget: string, required: false}
       - label: ರಚನೆ · Written by
         name: writer
         widget: object
