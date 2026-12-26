@@ -735,6 +735,29 @@
       }
     },
     {
+      "y": 2009,
+      "h": {
+        "kn": "ಶ್ವೇತಪ್ರಿಯ ಪ್ರಕಾಶನ",
+        "en": "Shwethapriya Publications"
+      },
+      "p": {
+        "kn": "ಕಾಜಾಣದ ಪುಸ್ತಕ ಪ್ರಕಾಶನ ವಿಭಾಗ ಶ್ವೇತಪ್ರಿಯ ಪ್ರಕಾಶನ ಎಂಬ ಹೆಸರಿನಲ್ಲಿ ಆರಂಭವಾಯಿತು.",
+        "en": "Kaajaana’s book publishing wing begins its work as Shwethapriya Publications."
+      }
+    },
+    {
+      "y": 2011,
+      "h": {
+        "kn": "ಕಾಜಾಣ ಪ್ರಕಾಶನ",
+        "en": "Kaajaana Publication"
+      },
+      "p": {
+        "kn": "ಶ್ವೇತಪ್ರಿಯ ಪ್ರಕಾಶನ ಹೆಸರು ಬದಲಿಸಿ ಕಾಜಾಣ ಪ್ರಕಾಶನವಾಯಿತು.",
+        "en": "Shwethapriya Publications takes the name Kaajaana Publication."
+      },
+      "album": "books"
+    },
+    {
       "y": 2013,
       "h": {
         "kn": "ಉಮಾಶ್ರೀ ಸಿನಿಮೋತ್ಸವ",
@@ -785,12 +808,12 @@
     {
       "y": 2018,
       "h": {
-        "kn": "ಮೊದಲ ಪುಸ್ತಕ",
-        "en": "The first book"
+        "kn": "ಅಪ್ಪನ ಗಿಲಾಸು ಪ್ರಕಟ",
+        "en": "Appana Gilaasu is published"
       },
       "p": {
-        "kn": "ಅಪ್ಪನ ಗಿಲಾಸು ಕವನ ಸಂಕಲನದೊಂದಿಗೆ ಕಾಜಾಣ ಪ್ರಕಾಶನ ಆರಂಭ.",
-        "en": "Kaajaana starts publishing with the poetry collection Appana Gilaasu."
+        "kn": "ಕಾಜಾಣ ಪ್ರಕಾಶನದಿಂದ ಅಪ್ಪನ ಗಿಲಾಸು ಕವನ ಸಂಕಲನ ಪ್ರಕಟವಾಯಿತು.",
+        "en": "Kaajaana Publication brings out the poetry collection Appana Gilaasu."
       },
       "album": "books"
     },
