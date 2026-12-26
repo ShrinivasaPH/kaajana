@@ -81,6 +81,10 @@
       "p3": {
         "kn": "ಯುವಜನತೆ, ಮಹಿಳೆಯರು, ಮಕ್ಕಳು ಮತ್ತು ಲಿಂಗತ್ವ ಅಲ್ಪಸಂಖ್ಯಾತರೂ ಸೇರಿದಂತೆ ಸಾಹಿತ್ಯ, ರಂಗಭೂಮಿ ಹಾಗೂ ಇತರ ಕಲೆಗಳ ಆಸಕ್ತರನ್ನು ಕಾಜಾಣ ಒಂದೆಡೆ ಸೇರಿಸುತ್ತಾ ಬಂದಿದೆ. ಚಿಟ್ಟೆ ನಾಟಕ ಇಂಡಿಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್ ಮತ್ತು ಕಲಾಂ ವರ್ಲ್ಡ್ ರೆಕಾರ್ಡ್ಸ್‌ನಲ್ಲಿ, ಪಂಚಗವ್ಯ ನಾಟಕ ಏಷ್ಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್‌ನಲ್ಲಿ ದಾಖಲಾಗಿವೆ.",
         "en": "Kaajaana brings together young people, women, children and gender minorities, and everyone who loves literature, theatre and the other arts. The play Chitte is recorded in the India Book of Records and Kalam’s World Records, and Panchagavya in the Asia Book of Records."
+      },
+      "wingsH": {
+        "kn": "ಕಾಜಾಣದ ನಾಲ್ಕು ಕವಲುಗಳು",
+        "en": "The four wings of Kaajaana"
       }
     },
     "bell": {
@@ -7043,5 +7047,54 @@
       "play": "Akkai"
     }
   ],
+  "wings": [
+    {
+      "icon": "book",
+      "href": "#shelf",
+      "t": {
+        "kn": "ಸಾಹಿತ್ಯ ಮತ್ತು ಪ್ರಕಾಶನ",
+        "en": "Literature and Publication"
+      },
+      "d": {
+        "kn": "೨೦೦೯ರಿಂದ ಹತ್ತು ಪುಸ್ತಕಗಳು, ಯುವ ಬರಹಗಾರರಿಗೆ ಪುರಸ್ಕಾರ.",
+        "en": "Ten books since 2009, and awards for young writers."
+      }
+    },
+    {
+      "icon": "film",
+      "href": "#programmes",
+      "t": {
+        "kn": "ಸಿನಿಮಾ",
+        "en": "Cinema"
+      },
+      "d": {
+        "kn": "೨೦೧೩ರಿಂದ ಉಮಾಶ್ರೀ ಸಿನಿಮೋತ್ಸವ ಮತ್ತು ಸಿನಿ ಕಾಜಾಣ.",
+        "en": "Umashree Cinemotsava since 2013, and Cine Kaajaana."
+      }
+    },
+    {
+      "icon": "stage",
+      "href": "#plays",
+      "t": {
+        "kn": "ರಂಗಭೂಮಿ ಮತ್ತು ನಾಟಕಗಳು",
+        "en": "Theatre and Plays"
+      },
+      "d": {
+        "kn": "ಮಕ್ಕಳು ಮತ್ತು ದೊಡ್ಡವರ ನಾಟಕಗಳು, ಪ್ರತಿ ಪ್ರದರ್ಶನದ ರಂಗ ದಿನಚರಿ.",
+        "en": "Plays for children and grown-ups, with a stage diary of every show."
+      }
+    },
+    {
+      "icon": "workshop",
+      "href": "#programmes",
+      "t": {
+        "kn": "ಕಮ್ಮಟ ಮತ್ತು ಕಾರ್ಯಾಗಾರಗಳು",
+        "en": "Kammata and Workshops"
+      },
+      "d": {
+        "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ.",
+        "en": "Poetry, theatre and cinema at Kuppalli."
+      }
+    }
   ]
 }

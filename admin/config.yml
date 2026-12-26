@@ -190,6 +190,13 @@ collections:
             name: en
             widget: text
             required: false
+        - label: Wings heading
+          name: wingsH
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
         - label: Paragraph 3
           name: p3
           widget: object
@@ -1456,6 +1463,28 @@ collections:
         fields:
         - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
         - {label: English, name: en, widget: text, required: false}
+    - label: ನಾಲ್ಕು ಕವಲುಗಳು · The four wings (About section)
+      name: wings
+      widget: list
+      collapsed: true
+      summary: '{{fields.t.en}}'
+      fields:
+      - {label: Icon, name: icon, widget: select, options: [stage, workshop, street, class, pen, leaf, film, smile, drum, book, heart]}
+      - {label: 'Link to a section, e.g. #plays, #shelf, #programmes', name: href, widget: string}
+      - label: ಶೀರ್ಷಿಕೆ · Title
+        name: t
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - label: ವಿವರ · One line
+        name: d
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
     - label: ನೋಂದಾಯಿತ ವಿಳಾಸ · Registered address (contact panel)
       name: regaddr
       widget: object
