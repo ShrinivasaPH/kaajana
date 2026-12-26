@@ -471,6 +471,9 @@ html[data-lang="kn"] .wings-h{letter-spacing:.02em; text-transform:none; font-si
 .wing:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:3px}
 @media (max-width:900px){.wings{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:480px){.wing{padding:15px 14px 14px}.wing b{font-size:15px}.wing span{font-size:13px}}
+.p-hist{display:flex; flex-wrap:wrap; gap:6px; margin-top:12px}
+.p-hist i{font-style:normal; display:inline-flex; gap:6px; align-items:baseline; padding:5px 10px; border-radius:99px; background:rgba(91,60,196,.08); border:1px solid rgba(91,60,196,.18); font-size:12.5px; color:var(--ink2)}
+.p-hist i b{color:var(--violet); font-weight:700}
 .dl{margin-top:10px}
 .dl-row{display:grid; grid-template-columns:54px minmax(0,1fr); gap:14px; padding:13px 0; border-top:1px dashed var(--line)}
 .dl-row:first-child{border-top:0}
@@ -2040,6 +2043,7 @@ function paintProg(){
       <span class="svc-ico"><svg viewBox="0 0 24 24"><path d="${icon(s.icon)}"/></svg></span>
       <h3>${esc(L(s.t))}</h3>
       <p>${esc(L(s.d))}</p>
+      ${(s.hist || []).length ? `<div class="p-hist">${s.hist.map(h => `<i><b>${esc(L(h.y))}</b>${esc(L(h.t))}</i>`).join('')}</div>` : ''}
       ${s.album ? albBtn(s.album) : ''}
       ${s.diary && SHOWS.some(x => s.diary === '@ws' ? !x.play : x.play === s.diary) ? `<div class="alb-links"><button class="alb-link" type="button" data-diary="${esc(s.diary)}"><svg viewBox="0 0 24 24"><path d="${icon('diary')}"/></svg>${esc(t('d.sheet'))}</button></div>` : ''}
     </div>`).join('');
