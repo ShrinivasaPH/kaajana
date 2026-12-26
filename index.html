@@ -1896,6 +1896,8 @@ const UI = {
   'vr.all':       {kn:'ಎಲ್ಲವೂ', en:'All'},
   'vr.other':     {kn:'ಇತರ ಚಟುವಟಿಕೆಗಳು', en:'Other activities'},
   'vr.more':      {kn:'ಇನ್ನಷ್ಟು ವಿಡಿಯೋಗಳು', en:'Show more videos'},
+  'v.glimpse':    {kn:'ನಾಟಕದ ಒಂದು ನೋಟ', en:'A glimpse of the play'},
+  'v.watchg':     {kn:'ಒಂದು ನೋಟ ನೋಡಿ', en:'Watch the glimpse'},
   'v.watch':      {kn:'ಪೂರ್ಣ ನಾಟಕ ನೋಡಿ', en:'Watch the full play'},
   'v.play':       {kn:'ವಿಡಿಯೋ ಪ್ಲೇ ಮಾಡಿ', en:'Play video'},
   'v.yt':         {kn:'YouTube ನಲ್ಲಿ ತೆರೆಯಿರಿ', en:'Open on YouTube'},
@@ -2532,7 +2534,7 @@ function diaCard(s, multi, i){
       <div class="dia-bd">${badges.join('')}</div>
       <h4>${esc(diaV(s))}</h4>
       ${diaO(s) ? `<p>${esc(diaO(s))}</p>` : ''}
-      ${(() => { const vi = s.play ? VIDS.findIndex(v => v.play === s.play && v.date === s.date) : -1; return vi < 0 ? '' : `<button type="button" class="dia-w" data-vidw="${vi}"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z"/></svg>${esc(t('v.watch'))}</button>`; })()}
+      ${(() => { const vi = s.play ? VIDS.findIndex(v => v.play === s.play && v.date === s.date) : -1; return vi < 0 ? '' : `<button type="button" class="dia-w" data-vidw="${vi}"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z"/></svg>${esc(t(VIDS[vi].k === 'promo' ? 'v.watchg' : 'v.watch'))}</button>`; })()}
     </div>
     ${ph.length ? `<div class="dia-ph">${ph.slice(0, 3).map((x, j) => `<button type="button" class="dia-pt" data-s="${esc(s.id)}" data-j="${j}" aria-label="${esc(diaV(s))} ${n(j + 1)}"><img src="${esc(x.th)}" alt="" loading="lazy" decoding="async">${(j === 2 && extra > 0) ? `<span class="dia-more">+${n(extra)}</span>` : ''}</button>`).join('')}</div>` : ''}
   </article>`;
@@ -2685,10 +2687,11 @@ function vidFac(v){
 }
 function vidFrame(id){ return `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1" title="YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }
 function sheetVids(p){
-  const en = p.t && p.t.en; const list = VIDS.filter(v => v.play === en);
-  if (!list.length) return '';
-  return `<h3 class="display" style="font-size:21px;margin:0 0 10px">${esc(t('v.watch'))}</h3><div class="vids">${list.map(vidFac).join('')}</div>`;
+  const en = p.t && p.t.en; const all = VIDS.filter(v => v.play === en);
+  const blk = (list, key) => list.length ? `<h3 class="display" style="font-size:21px;margin:0 0 10px">${esc(t(key))}</h3><div class="vids">${list.map(vidFac).join('')}</div>` : '';
+  return blk(all.filter(v => v.k !== 'promo'), 'v.watch') + blk(all.filter(v => v.k === 'promo'), 'v.glimpse');
 }
+function stopVids(){ document.querySelectorAll('.vlive').forEach(x => x.remove()); }
 const vmod = document.createElement('div');
 vmod.id = 'vmod'; vmod.hidden = true; vmod.setAttribute('role', 'dialog'); vmod.setAttribute('aria-modal', 'true');
 vmod.innerHTML = '<button type="button" class="vmod-x" aria-label="Close">&times;</button><div class="vmod-box"></div><div class="vmod-cap"></div>';
@@ -2696,7 +2699,7 @@ document.body.appendChild(vmod);
 let vmodOpener = null;
 function openVid(v, opener){
   const id = ytId(v.u); if (!id) return;
-  vmodOpener = opener || null;
+  stopVids(); vmodOpener = opener || null;
   vmod.querySelector('.vmod-box').innerHTML = vidFrame(id);
   vmod.querySelector('.vmod-cap').textContent = v.t ? [L(v.t), L(v.who)].filter(Boolean).join(' · ') : [diaName(v.play), vidCap(v)].filter(Boolean).join(' · ');
   vmod.hidden = false; document.body.style.overflow = 'hidden';
@@ -2708,10 +2711,11 @@ function closeVid(){
   if (!document.getElementById('dia').hidden || sheet.classList.contains('open') || !document.getElementById('rev').hidden) {} else document.body.style.overflow = '';
   if (vmodOpener && document.contains(vmodOpener)) vmodOpener.focus();
 }
+window.addEventListener('popstate', () => closeVid());
 vmod.addEventListener('click', e => { if (e.target === vmod || e.target.closest('.vmod-x')) closeVid(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !vmod.hidden){ e.stopImmediatePropagation(); closeVid(); } }, true);
 document.addEventListener('click', e => {
-  const f = e.target.closest('.vfac'); if (f){ f.outerHTML = `<div class="vlive">${vidFrame(f.dataset.yt)}</div>`; return; }
+  const f = e.target.closest('.vfac'); if (f){ stopVids(); f.outerHTML = `<div class="vlive">${vidFrame(f.dataset.yt)}</div>`; return; }
   const w = e.target.closest('[data-vidw]'); if (w){ const v = VIDS[+w.dataset.vidw]; if (v) openVid(v, w); }
 });
 
@@ -2796,6 +2800,7 @@ function openSheet(idx){
 }
 
 function closeSheet(){
+  stopVids();
   sheet.classList.remove('open');
   document.body.style.overflow = '';
   if (lastFocus) lastFocus.focus();
