@@ -1846,6 +1846,7 @@ function applyContent(C){
   PROGS    = C.programmes || [];
   ALBUMS   = C.gallery    || [];
   REVS     = C.reviews    || [];
+  REVHOME  = REVS.map(r => r.id); for (let i = REVHOME.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [REVHOME[i], REVHOME[j]] = [REVHOME[j], REVHOME[i]]; }   // home preview order: reshuffled on every page load
   SHOWS    = (C.shows || []).slice().sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
   SHOWNAMES = C.shownames || [];
   BOOKS    = C.books      || [];
@@ -2023,7 +2024,7 @@ function paintAddr(){
 
 
 /* ── gallery: album hub, album viewer, lightbox ─────────────── */
-let REVS = [], SHOWS = [], SHOWNAMES = [], diaPlay = null, diaOpener = null, lbBack = null, revPlay = '', ALBUMS = [], curAlb = null, albOpener = null, lbList = [], lbI = 0;
+let REVS = [], REVHOME = [], SHOWS = [], SHOWNAMES = [], diaPlay = null, diaOpener = null, lbBack = null, revPlay = '', ALBUMS = [], curAlb = null, albOpener = null, lbList = [], lbI = 0;
 const albById = id => ALBUMS.find(a => a.id === id);
 const albBtn = ref => {
   const refs = String(ref || '').split(',').map(x => x.trim()).filter(Boolean)
@@ -2181,14 +2182,22 @@ const rvPlayTitle = name => { const p = PLAYS.find(x => x.t && x.t.en === name);
 const rvParas = txt => String(txt || '').split('\n').filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('');
 const rvCount = play => REVS.filter(r => !play || r.play === play).length;
 
+function rvExcerpt(r){
+  const txt = String(L(r.t) || '').split('\n').filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
+  const sent = txt.split(/(?<=[.!?।])\s+/); let out = '';
+  for (const x of sent){ if (out && (out + ' ' + x).length > 190) break; out = out ? out + ' ' + x : x; if (out.length >= 90) break; }
+  if (out.length > 190){ out = out.slice(0, 190).replace(/\s+\S*$/, '') + '…'; }
+  else if (out.length < txt.length && !/[.!?।]$/.test(out)) out += '…';
+  return out;
+}
 function paintRevHome(){
   const sec = document.getElementById('reviews');
   sec.style.display = REVS.length ? '' : 'none';
-  const feat = REVS.filter(r => r.q).slice(0, 8);
+  const feat = REVHOME.map(id => REVS.find(r => r.id === id)).filter(Boolean).slice(0, 6);
   document.getElementById('rvRail').innerHTML = feat.map(r => `
     <button type="button" class="rvc" data-rid="${esc(r.id)}">
       <svg class="rvc-q" viewBox="0 0 24 24"><path d="${icon('quote')}"/></svg>
-      <span class="rvc-t">${esc(L(r.q))}</span>
+      <span class="rvc-t">${esc(r.q ? L(r.q) : rvExcerpt(r))}</span>
       <span class="rvc-w"><b>${esc(L(r.who))}</b><i>${esc([L(r.role), rvPlayTitle(r.play)].filter(Boolean)[0])}</i></span>
     </button>`).join('');
   document.getElementById('rvCta').innerHTML = REVS.length ? `<button type="button" class="rv-all" data-reviews="">
