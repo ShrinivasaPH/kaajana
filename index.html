@@ -1372,7 +1372,6 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
       <a href="#journey" data-i18n="nav.journey"></a>
       <a href="#team" data-i18n="nav.team"></a>
       <a href="#gallery" data-i18n="nav.gallery"></a>
-      <a href="#invite" data-i18n="nav.invite"></a>
       <a href="#contact" data-i18n="nav.contact"></a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" data-lang-btn="kn" aria-pressed="true">ಕನ್ನಡ</button>
@@ -1591,18 +1590,6 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
       <p data-i18n="gallery.sub"></p>
     </div>
     <div class="alb-rail rise" id="albRail" role="list"></div>
-  </section>
-
-  <!-- INVITE -->
-  <section class="sect wrap" id="invite">
-    <div class="invite rise">
-      <div class="wrap-in">
-        <div class="eyebrow" data-i18n="invite.eyebrow"></div>
-        <h2 class="display" style="font-size:clamp(28px,4vw,42px); margin:12px 0 10px; max-width:20ch" data-i18n="invite.h"></h2>
-        <p style="color:var(--ink2); max-width:60ch; margin:0" data-i18n="invite.sub"></p>
-        <div class="svc" id="svc"></div>
-      </div>
-    </div>
   </section>
 
   <!-- VOICES -->
@@ -2008,7 +1995,8 @@ function paintTeam(){
 }
 
 function paintSvc(){
-  document.getElementById('svc').innerHTML = SVCS.map(s => `
+  const svcBox = document.getElementById('svc'); if (!svcBox) return;
+  svcBox.innerHTML = SVCS.map(s => `
     <div class="svc-card">
       <span class="svc-ico"><svg viewBox="0 0 24 24"><path d="${icon(s.icon)}"/></svg></span>
       <h3>${esc(L(s.t))}</h3>
