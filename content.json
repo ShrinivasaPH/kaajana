@@ -173,8 +173,8 @@
         "en": "Tap any play for the story, the credits and where it travelled."
       },
       "more": {
-        "kn": "ಇವುಗಳ ಜೊತೆಗೆ: ಮುದ್ದು ಮಗಳೇ, ಆದಿಶಕ್ತಿ, ಮೂಲ, ಬೆಂಕಿರೂಟು, ಪಂಚಗವ್ಯ, ವೃಷಾಲಿ, ನಾಗಸಂಪಿಗೆ ಮತ್ತು ದರ್ಪಣ ಸುಂದರಿ.",
-        "en": "Also staged: Muddu Magale, Adishakti, Moola, Bendkiroottu, Panchagavya, Vrushali, Nagasampige and Darpana Sundari."
+        "kn": "ಇವುಗಳ ಜೊತೆಗೆ: ಮುದ್ದು ಮಗಳೇ, ಮೂಲ ಮತ್ತು ಬೆಂಕಿರೂಟು.",
+        "en": "Also staged: Muddu Magale, Moola and Benkiroutu."
       }
     },
     "team": {
@@ -366,7 +366,7 @@
       "tag": "original",
       "cast": 1,
       "time": 120,
-      "shows": 28,
+      "shows": 30,
       "venues": {
         "kn": [
           "ರಂಗ ಶಂಕರ",
@@ -440,7 +440,7 @@
       "tag": "",
       "cast": "",
       "time": "",
-      "shows": "",
+      "shows": 2,
       "album": "inclusion@Doll",
       "t": {
         "kn": "ಡಾಲ್ ಹೌಸ್",
@@ -498,7 +498,7 @@
       "tag": "original",
       "cast": "1",
       "time": "90",
-      "shows": "15",
+      "shows": 18,
       "soon": false,
       "dir": {
         "kn": "ಡಾ. ಬೇಲೂರು ರಘುನಂದನ್",
@@ -550,6 +550,147 @@
         "en": ""
       },
       "album": "plays"
+    },
+    {
+      "img": "images/plays/panchagavya.jpg",
+      "y": 2025,
+      "tag": "",
+      "cast": 1,
+      "time": "",
+      "shows": 14,
+      "t": {
+        "kn": "ಪಂಚಗವ್ಯ",
+        "en": "Panchagavya"
+      },
+      "line": {
+        "kn": "ಏಷ್ಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್ ಮನ್ನಣೆ ಪಡೆದ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ.",
+        "en": "A solo play with an Asia Book of Records citation."
+      },
+      "story": {
+        "kn": "ಗೋಕುಲ ಸಹೃದಯ ಆರ್. ಅವರು ಹಲವು ಪಾತ್ರಗಳನ್ನು ಒಬ್ಬರೇ ಅಭಿನಯಿಸುವ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ. ಡಾ. ಎಸ್. ಎಲ್. ಎನ್. ಸ್ವಾಮಿ ಅವರು ಬರೆದು, ಪರಿಕಲ್ಪಿಸಿ, ನಿರ್ದೇಶಿಸಿದ್ದಾರೆ. ೨೦೨೫ರ ಮೇ ೨೮ರಂದು ಬೆಂಗಳೂರಿನ ಮಲ್ಲತ್ತಹಳ್ಳಿಯ ಕಲಾಗ್ರಾಮದಲ್ಲಿ ಮೊದಲ ಪ್ರದರ್ಶನ ಕಂಡ ಅದೇ ದಿನ, ಮಹಾಕಾವ್ಯದ ಪಾತ್ರಗಳನ್ನು ಅಭಿನಯಿಸಿದ ಅತಿ ಕಿರಿಯ ಕಲಾವಿದ ಎಂದು ಏಷ್ಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್ ಗೋಕುಲ ಅವರನ್ನು ದಾಖಲಿಸಿತು. ಅದಾದ ಮೇಲೆ ಮೈಸೂರು, ಸುಳ್ಯ, ಬೆಳಗಾವಿ, ಹಾಸನ, ಬಾಗಲಕೋಟೆ ಹಾಗೂ ಮಧ್ಯಪ್ರದೇಶ ಮತ್ತು ಉತ್ತರ ಪ್ರದೇಶದ ಜವಾಹರ ನವೋದಯ ವಿದ್ಯಾಲಯಗಳಲ್ಲಿ ಪ್ರದರ್ಶನಗೊಂಡಿದೆ.",
+        "en": "A solo play in which Gokula Sahrudaya R. enacts multiple roles. Written, conceptualised and directed by Dr. S. L. N. Swamy. It premiered at Kalagrama, Mallathahalli, Bengaluru on 28 May 2025, the day the Asia Book of Records confirmed Gokula as the youngest artist to perform epic characters in a play. It has since travelled to Mysuru, Sullia, Belagavi, Hassan, Bagalkote, and to Jawahar Navodaya Vidyalayas in Madhya Pradesh and Uttar Pradesh."
+      },
+      "writer": {
+        "kn": "ಡಾ. ಎಸ್. ಎಲ್. ಎನ್. ಸ್ವಾಮಿ",
+        "en": "Dr. S. L. N. Swamy"
+      },
+      "dir": {
+        "kn": "ಡಾ. ಎಸ್. ಎಲ್. ಎನ್. ಸ್ವಾಮಿ",
+        "en": "Dr. S. L. N. Swamy"
+      },
+      "album": "records"
+    },
+    {
+      "img": "images/plays/adishakti.jpg",
+      "y": 2024,
+      "tag": "",
+      "cast": "",
+      "time": "",
+      "shows": 5,
+      "t": {
+        "kn": "ಆದಿಶಕ್ತಿ",
+        "en": "Adishakti"
+      },
+      "line": {
+        "kn": "೨೦೨೪ರ ಸೆಪ್ಟೆಂಬರ್‌ನಲ್ಲಿ ಕಲಾಗ್ರಾಮದಲ್ಲಿ ಮೊದಲ ಪ್ರದರ್ಶನ.",
+        "en": "Premiered at Kalagrama in September 2024."
+      },
+      "story": {
+        "kn": "೨೦೨೪ರ ಸೆಪ್ಟೆಂಬರ್ ೧೫ರಂದು ಬೆಂಗಳೂರಿನ ಮಲ್ಲತ್ತಹಳ್ಳಿಯ ಕಲಾಗ್ರಾಮದಲ್ಲಿ ಮೊದಲ ಪ್ರದರ್ಶನ ಕಂಡಿತು. ನಂತರ ಉಡುಪಿಯ ಮುದ್ರಾಡಿಯ ಸುವರ್ಣ ಕರ್ನಾಟಕ ರಂಗೋತ್ಸವ ೫೦, ಹೈದರಾಬಾದಿನ ಕರ್ನಾಟಕ ಸಾಹಿತ್ಯ ಮಂದಿರ, ಲಿಂಗಸುಗೂರು ಮತ್ತು ಬೆಂಗಳೂರಿನ ಡಾ. ಬೇಲೂರು ರಘುನಂದನ್ ನಾಟಕೋತ್ಸವದಲ್ಲಿ ಪ್ರದರ್ಶನಗೊಂಡಿತು.",
+        "en": "Premiered at Kalagrama, Mallathahalli, Bengaluru on 15 September 2024. It was then staged at the Suvarna Karnataka Rangotsava 50 festival in Mudradi, Udupi, at Karnataka Sahitya Mandira in Hyderabad, in Lingsugur, and at the Dr. Belur Raghunandan Natakotsava in Bengaluru."
+      },
+      "writer": {
+        "kn": "",
+        "en": ""
+      },
+      "dir": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
+      "img": "images/plays/vrushali.jpg",
+      "y": 2025,
+      "tag": "",
+      "cast": "",
+      "time": "",
+      "shows": 3,
+      "t": {
+        "kn": "ವೃಷಾಲಿ",
+        "en": "Vrushali"
+      },
+      "line": {
+        "kn": "೨೦೨೫ರ ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಕಲಾಗ್ರಾಮದಲ್ಲಿ ಮೊದಲ ಪ್ರದರ್ಶನ.",
+        "en": "Premiered at Kalagrama in October 2025."
+      },
+      "story": {
+        "kn": "೨೦೨೫ರ ಅಕ್ಟೋಬರ್ ೧೩ರಂದು ಬೆಂಗಳೂರಿನ ಮಲ್ಲತ್ತಹಳ್ಳಿಯ ಕಲಾಗ್ರಾಮದಲ್ಲಿ ಮೊದಲ ಪ್ರದರ್ಶನ ಕಂಡಿತು. ಎರಡನೇ ಪ್ರದರ್ಶನ ಧಾರವಾಡದ ಕರ್ನಾಟಕ ವಿದ್ಯಾವರ್ಧಕ ಸಂಘದ ಹತ್ತು ದಿನಗಳ ರಂಗೋತ್ಸವದಲ್ಲಿ, ಮೂರನೆಯದು ಶಿವಮೊಗ್ಗದ ರಂಗಾಯಣದಲ್ಲಿ ನಡೆಯಿತು.",
+        "en": "Premiered at Kalagrama, Mallathahalli, Bengaluru on 13 October 2025. The second show was part of the ten-day theatre festival of the Karnataka Vidyavardhaka Sangha in Dharwad, and the third was at Rangayana, Shivamogga."
+      },
+      "writer": {
+        "kn": "",
+        "en": ""
+      },
+      "dir": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
+      "img": "images/plays/nagasampige.jpg",
+      "y": 2026,
+      "tag": "",
+      "cast": "",
+      "time": "",
+      "shows": 4,
+      "t": {
+        "kn": "ನಾಗಸಂಪಿಗೆ",
+        "en": "Nagasampige"
+      },
+      "line": {
+        "kn": "೨೦೨೬ರ ಜನವರಿಯಲ್ಲಿ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಮೊದಲ ಪ್ರದರ್ಶನ.",
+        "en": "Premiered in Bengaluru in January 2026."
+      },
+      "story": {
+        "kn": "೨೦೨೬ರ ಜನವರಿ ೨೫ರಂದು ಬೆಂಗಳೂರಿನ ಬಸವೇಶ್ವರನಗರದ ಕೆ.ಇ.ಎ. ಪ್ರಭಾತ್ ರಂಗಮಂದಿರದಲ್ಲಿ ಮೊದಲ ಪ್ರದರ್ಶನ ಕಂಡಿತು. ನಂತರ ಚನ್ನಪಟ್ಟಣದ ಸರ್ಕಾರಿ ಕಾಲೇಜು, ಜಯನಗರದ ಯುವಪಥದಲ್ಲಿ ನಡೆದ ರಂಗಸಾಥೆ ರಾಜ್ಯಮಟ್ಟದ ನಾಟಕ ಸ್ಪರ್ಧೆ ಮತ್ತು ಕಲಾಗ್ರಾಮದ ಕಾಜಾಣ ರಂಗೋತ್ಸವದಲ್ಲಿ ಪ್ರದರ್ಶನಗೊಂಡಿತು.",
+        "en": "Premiered at K.E.A. Prabhat Rangamandira, Basaveshwaranagar, Bengaluru on 25 January 2026. It then played at a government college in Channapatna, at the Rangasathe state-level theatre competition at Yuvapatha, Jayanagar, and at the Kaajaana Theatre Festival at Kalagrama."
+      },
+      "writer": {
+        "kn": "",
+        "en": ""
+      },
+      "dir": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
+      "img": "images/plays/darpana-sundari.jpg",
+      "y": 2026,
+      "tag": "",
+      "cast": "",
+      "time": "",
+      "shows": 1,
+      "t": {
+        "kn": "ದರ್ಪಣ ಸುಂದರಿ",
+        "en": "Darpana Sundari"
+      },
+      "line": {
+        "kn": "೨೦೨೬ರ ಜೂನ್‌ನಲ್ಲಿ ಕಲಾಗ್ರಾಮದಲ್ಲಿ ಮೊದಲ ಪ್ರದರ್ಶನ.",
+        "en": "Premiered at Kalagrama in June 2026."
+      },
+      "story": {
+        "kn": "೨೦೨೬ರ ಜೂನ್ ೧೮ರಂದು ಬೆಂಗಳೂರಿನ ಮಲ್ಲತ್ತಹಳ್ಳಿಯ ಕಲಾಗ್ರಾಮದಲ್ಲಿ, ಕಾಜಾಣದ ಕೂಗು ಕಾರ್ಯಕ್ರಮದ ಸಂದರ್ಭದಲ್ಲಿ ಮೊದಲ ಪ್ರದರ್ಶನ ಕಂಡಿತು.",
+        "en": "Premiered at Kalagrama, Mallathahalli, Bengaluru on 18 June 2026, during the Kaajaanada Koogu programme."
+      },
+      "writer": {
+        "kn": "",
+        "en": ""
+      },
+      "dir": {
+        "kn": "",
+        "en": ""
+      }
     }
   ],
   "journey": [
