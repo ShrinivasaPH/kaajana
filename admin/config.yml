@@ -1511,6 +1511,7 @@ collections:
         fields:
         - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
         - {label: English, name: en, widget: string, required: false}
+    - {label: 'ವಿಮರ್ಶೆ ಬರೆಯಲು ಲಿಂಕ್ · Review form link (a Google Form, must start with https://). Shows a Write a review button; leave empty to hide', name: reviewForm, widget: string, required: false}
     - label: ನೋಂದಾಯಿತ ವಿಳಾಸ · Registered address (contact panel)
       name: regaddr
       widget: object
