@@ -2049,7 +2049,7 @@ function paintShelf(){
   document.getElementById('shelf').style.display = (BOOKS.length || HONOURS.length) ? '' : 'none';
   document.getElementById('bookList').innerHTML = BOOKS.map(b => `
     <div class="dl-row"><span class="dl-y">${n(b.y)}</span>
-      <div><div class="dl-t">${esc(L(b.t))}</div><div class="dl-s">${esc([L(b.by), L(b.k)].filter(Boolean).join(' · '))}</div></div></div>`).join('');
+      <div><div class="dl-t">${esc(L(b.t))}</div><div class="dl-s">${esc([L(b.by), L(b.k), L(b.imp)].filter(Boolean).join(' · '))}</div></div></div>`).join('');
   document.getElementById('honourList').innerHTML = HONOURS.map(h => `
     <div class="dl-row"><span class="dl-y">${n(h.y)}</span>
       <div><div class="dl-t">${esc(L(h.who))}</div>${L(h.a) ? `<div class="dl-s">${esc(L(h.a))}</div>` : ''}</div></div>`).join('');
