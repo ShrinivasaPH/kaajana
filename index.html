@@ -471,6 +471,14 @@ html[data-lang="kn"] .wings-h{letter-spacing:.02em; text-transform:none; font-si
 .wing:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:3px}
 @media (max-width:900px){.wings{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:480px){.wing{padding:15px 14px 14px}.wing b{font-size:15px}.wing span{font-size:13px}}
+.recog{margin-top:24px; background:var(--paper); border:1px solid var(--line); border-radius:var(--r); padding:26px 26px 22px; box-shadow:var(--shadow-m)}
+.recog h3{margin:0 0 6px; font-size:22px}
+.recog-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; margin-top:12px}
+.rcg{padding:16px 18px; border-radius:14px; border:1px dashed var(--line); background:var(--stage); display:flex; flex-direction:column; gap:5px}
+.rcg-y{font-size:12.5px; font-weight:700; letter-spacing:.08em; color:var(--violet)}
+.rcg b{font-size:16.5px; line-height:1.35}
+.rcg span{font-size:14px; color:var(--ink2); line-height:1.55}
+.rcg button{align-self:flex-start; margin-top:4px; border:0; background:none; padding:0; color:var(--violet); font:600 13.5px/1.2 inherit; font-family:inherit; cursor:pointer; text-decoration:underline; text-underline-offset:3px}
 .p-hist{display:flex; flex-wrap:wrap; gap:6px; margin-top:12px}
 .p-hist i{font-style:normal; display:inline-flex; gap:6px; align-items:baseline; padding:5px 10px; border-radius:99px; background:rgba(91,60,196,.08); border:1px solid rgba(91,60,196,.18); font-size:12.5px; color:var(--ink2)}
 .p-hist i b{color:var(--violet); font-weight:700}
@@ -1604,6 +1612,11 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
         <div class="shelf-act" data-alb-slot="honours"></div>
       </div>
     </div>
+    <div class="recog rise" id="recogWrap" hidden>
+      <h3 class="display" id="recogH"></h3>
+      <p class="shelf-note" id="recogSub"></p>
+      <div class="recog-grid" id="recog"></div>
+    </div>
   </section>
 
   <!-- GALLERY HUB -->
@@ -1759,6 +1772,7 @@ const UI = {
   'r.allp':        {kn:'ಎಲ್ಲ', en:'All'},
   'c.show1':       {kn:'ಪ್ರದರ್ಶನ', en:'Performance'},
   'd.all':         {kn:'ಎಲ್ಲವೂ', en:'All'},
+  'w.rec':         {kn:'ನಾಟಕದ ವಿವರ', en:'About the play'},
   'd.yrs':         {kn:'ವರ್ಷ', en:'Jump to'},
   'd.about':       {kn:'ನಾಟಕದ ವಿವರ', en:'About the play'},
   'd.revs':        {kn:'ವೀಕ್ಷಕರ ಮಾತು', en:'Viewer reviews'},
@@ -1884,6 +1898,7 @@ function applyContent(C){
   SHOWNAMES = C.shownames || [];
   BOOKS    = C.books      || [];
   WINGS    = C.wings      || [];
+  RECEIVED = C.received   || [];
   HONOURS  = C.honours    || [];
   REGADDR  = C.regaddr    || null;
   VOICES   = C.voices     || [];
@@ -2057,6 +2072,14 @@ function paintShelf(){
   document.getElementById('honourList').innerHTML = HONOURS.map(h => `
     <div class="dl-row"><span class="dl-y">${n(h.y)}</span>
       <div><div class="dl-t">${esc(L(h.who))}</div>${L(h.a) ? `<div class="dl-s">${esc(L(h.a))}</div>` : ''}</div></div>`).join('');
+  document.getElementById('recogWrap').hidden = !RECEIVED.length;
+  document.getElementById('recogH').textContent = t('shelf.recH');
+  document.getElementById('recogSub').textContent = t('shelf.recSub');
+  document.getElementById('recog').innerHTML = RECEIVED.map(r => {
+    const pi = r.play ? PLAYS.findIndex(x => x.t && x.t.en === r.play) : -1;
+    return `<div class="rcg">${r.y ? `<span class="rcg-y">${n(r.y)}</span>` : ''}<b>${esc(L(r.t))}</b><span>${esc(L(r.d))}</span>${pi >= 0 ? `<button type="button" data-openplay="${pi}">${esc(t('w.rec'))}</button>` : ''}</div>`;
+  }).join('');
+  document.querySelectorAll('[data-openplay]').forEach(b => b.onclick = () => openSheet(+b.dataset.openplay));
 }
 
 function paintAddr(){
