@@ -1340,6 +1340,24 @@ collections:
         widget: select
         required: true
         options: [stage, workshop, street, class, pen, leaf, film, smile, drum, book, heart]
+      - label: Milestones shown as small chips (optional)
+        name: hist
+        widget: list
+        required: false
+        summary: '{{fields.y.en}}'
+        fields:
+        - label: Years or date
+          name: y
+          widget: object
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Note
+          name: t
+          widget: object
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
       - {label: 'Stage diary button (optional). Enter a play title, or @ws for workshops', name: diary, widget: string, required: false}
       - label: ಶೀರ್ಷಿಕೆ · Title
         name: t

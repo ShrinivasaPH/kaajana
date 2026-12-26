@@ -375,7 +375,7 @@
   "plays": [
     {
       "img": "images/plays/chitte.jpg",
-      "y": "",
+      "y": "2021",
       "tag": "",
       "cast": "",
       "time": "",
@@ -765,9 +765,22 @@
         "en": "Shwethapriya Publications"
       },
       "p": {
-        "kn": "ಕಾಜಾಣದ ಪುಸ್ತಕ ಪ್ರಕಾಶನ ವಿಭಾಗ ಶ್ವೇತಪ್ರಿಯ ಪ್ರಕಾಶನ ಎಂಬ ಹೆಸರಿನಲ್ಲಿ ಆರಂಭವಾಯಿತು.",
-        "en": "Kaajaana’s book publishing wing begins its work as Shwethapriya Publications."
-      }
+        "kn": "ಕಾಜಾಣದ ಪುಸ್ತಕ ಪ್ರಕಾಶನ ವಿಭಾಗ ಶ್ವೇತಪ್ರಿಯ ಪ್ರಕಾಶನ ಎಂಬ ಹೆಸರಿನಲ್ಲಿ ಆರಂಭವಾಯಿತು. ಮೊದಲ ಪುಸ್ತಕ ಕವಿಶೈಲದ ಕವಿತೆಗಳು.",
+        "en": "Kaajaana’s book publishing wing begins as Shwethapriya Publications. Its first book is Kavishailada Kavitegalu."
+      },
+      "album": "books"
+    },
+    {
+      "y": 2011,
+      "h": {
+        "kn": "ಕಮ್ಮಟದ ವರ್ಷಗಳು",
+        "en": "The Kammata years"
+      },
+      "p": {
+        "kn": "ಕಾಜಾಣ ಕಮ್ಮಟ ೨೦೧೧ರಿಂದ ೨೦೧೯ರವರೆಗೆ ನಡೆಯಿತು.",
+        "en": "Kaajaana Kammata runs from 2011 to 2019."
+      },
+      "album": "kammata"
     },
     {
       "y": 2011,
@@ -844,14 +857,26 @@
     {
       "y": 2019,
       "h": {
-        "kn": "ರಂಗಯಾನ ಆರಂಭ",
-        "en": "The theatre journey begins"
+        "kn": "ಮೋಹನ ತರಂಗಿಣಿ ರಂಗದ ಮೇಲೆ",
+        "en": "Mohana Tarangini on stage"
       },
       "p": {
-        "kn": "ಮೋಹನ ತರಂಗಿಣಿ ನಾಟಕದೊಂದಿಗೆ ರಂಗಭೂಮಿಗೆ ಪಯಣ. ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ ಕುರಿತ ಕಾವ್ಯ ಕಮ್ಮಟ.",
-        "en": "The first play, Mohana Tarangini, opens the way to theatre. A poetry workshop on people’s culture and democracy is held."
+        "kn": "ಮೋಹನ ತರಂಗಿಣಿ ನಾಟಕ ಪ್ರದರ್ಶನ. ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ ಕುರಿತ ಕಾವ್ಯ ಕಮ್ಮಟ.",
+        "en": "Mohana Tarangini is staged. A poetry workshop on people’s culture and democracy is held."
       },
       "album": "plays, kammata@2019"
+    },
+    {
+      "y": 2021,
+      "h": {
+        "kn": "ಚಿಟ್ಟೆ, ಮೊದಲ ನಿರ್ಮಾಣ",
+        "en": "Chitte, the first production"
+      },
+      "p": {
+        "kn": "ಮಕ್ಕಳ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ ಚಿಟ್ಟೆ ಕಾಜಾಣದ ಮೊದಲ ನಿರ್ಮಾಣವಾಯಿತು.",
+        "en": "Chitte, a children’s solo play, becomes Kaajaana’s first production."
+      },
+      "album": "children, records"
     },
     {
       "y": 2022,
@@ -880,12 +905,12 @@
     {
       "y": 2025,
       "h": {
-        "kn": "ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ",
-        "en": "Poetry, theatre and cinema workshop"
+        "kn": "ಕಮ್ಮಟ ಮತ್ತೆ ಆರಂಭ",
+        "en": "Kammata restarts"
       },
       "p": {
-        "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ. ಹೊಸ ಪುಸ್ತಕ: ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ.",
-        "en": "A poetry, theatre and cinema workshop at Kuppalli. A new book, Devaru Karubida Preeti, is published."
+        "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ ಮತ್ತೆ ಆರಂಭ. ಹೊಸ ಪುಸ್ತಕ: ದೇವರು ಕರುಬಿದ ಪ್ರೀತಿ.",
+        "en": "The poetry, theatre and cinema Kammata restarts at Kuppalli. A new book, Devaru Karubida Preeti, is published."
       },
       "album": "kammata@2025, books"
     },
@@ -1072,7 +1097,39 @@
         "kn": "ಕುಪ್ಪಳ್ಳಿಯ ಕುವೆಂಪು ಪ್ರತಿಷ್ಠಾನದ ಹೇಮಾಂಗಣದಲ್ಲಿ ಮೂರು ದಿನಗಳ ಕಮ್ಮಟ. ಕಮ್ಮಟಾರ್ಥಿಗಳು, ಸಂಘಟಕರು ಮತ್ತು ಸಂಪನ್ಮೂಲ ವ್ಯಕ್ತಿಗಳು ಸೇರಿ ಸುಮಾರು 100 ಜನ. ಇದುವರೆಗೆ 10 ಕಮ್ಮಟಗಳು.",
         "en": "Three days at the Kuvempu Pratishthana’s Hemangana in Kuppalli, with about 100 participants, organisers and resource persons. Ten workshops so far."
       },
-      "album": "kammata"
+      "album": "kammata",
+      "hist": [
+        {
+          "y": {
+            "kn": "೨೦೧೧ರಿಂದ ೨೦೧೯",
+            "en": "2011 to 2019"
+          },
+          "t": {
+            "kn": "ಮೊದಲ ಹಂತ",
+            "en": "The first run"
+          }
+        },
+        {
+          "y": {
+            "kn": "೨೦೨೫",
+            "en": "2025"
+          },
+          "t": {
+            "kn": "ಮರು ಆರಂಭ",
+            "en": "Restarted"
+          }
+        },
+        {
+          "y": {
+            "kn": "ಜನವರಿ ೨೦೨೭",
+            "en": "January 2027"
+          },
+          "t": {
+            "kn": "ಕಮ್ಮಟ ೨೦೨೭",
+            "en": "Kammata 2027"
+          }
+        }
+      ]
     },
     {
       "icon": "workshop",
