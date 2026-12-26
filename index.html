@@ -1412,6 +1412,34 @@ footer{background:linear-gradient(180deg,#fff,#F7F4FF)}
 .vmod-box iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .vmod-cap{color:rgba(255,255,255,.75); font-size:14.5px; text-align:center}
 .vmod-x{position:absolute; top:max(12px,env(safe-area-inset-top)); right:16px; width:44px; height:44px; border-radius:50%; border:1px solid rgba(255,255,255,.25); background:rgba(255,255,255,.08); color:#fff; font-size:26px; line-height:1; cursor:pointer}
+
+/* video reviews */
+.vr-wrap{margin-top:46px}
+.vr-wrap[hidden]{display:none}
+.vr-wrap>h3{font-size:clamp(23px,3vw,30px); margin:0 0 4px}
+.vr-sub{margin:0 0 18px; color:var(--ink2); font-size:16px}
+.vr-chips{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px}
+.vr-chips button{display:inline-flex; align-items:center; gap:7px; padding:8px 15px; border-radius:99px; border:1px solid var(--line); background:var(--paper); color:var(--ink2); font:500 14px/1 inherit; font-family:inherit; cursor:pointer; transition:.2s var(--ease)}
+.vr-chips button i{font-style:normal; font-size:12px; font-weight:700; background:var(--violet-soft); color:var(--violet); padding:2px 8px; border-radius:99px}
+.vr-chips button:hover{border-color:rgba(91,60,196,.4); color:var(--violet)}
+.vr-chips button.on{background:var(--violet); border-color:var(--violet); color:#fff; box-shadow:0 10px 18px -10px rgba(91,60,196,.7)}
+.vr-chips button.on i{background:rgba(255,255,255,.22); color:#fff}
+.vr-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr)); gap:22px}
+.vr-sm{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr)); gap:14px; margin-bottom:24px}
+.vr-card{display:flex; flex-direction:column; gap:6px; text-align:left; padding:0 0 14px; border-radius:20px; border:1px solid var(--line); background:var(--paper); box-shadow:var(--shadow-s); cursor:pointer; overflow:hidden; font-family:inherit; color:inherit; transition:transform .32s var(--ease), box-shadow .32s var(--ease)}
+.vr-card:hover{transform:translateY(-4px); box-shadow:0 26px 44px -26px rgba(61,38,140,.42)}
+.vr-card:focus-visible{outline:3px solid var(--violet); outline-offset:3px}
+.vr-th{position:relative; display:block; aspect-ratio:16/9; background:linear-gradient(135deg,#1d1540,#4a2a8a); overflow:hidden}
+.vr-th img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .5s var(--ease), filter .3s}
+.vr-card:hover .vr-th img{transform:scale(1.05); filter:brightness(.85)}
+.vr-th .vplay{width:54px; height:54px; margin:-27px 0 0 -27px}
+.vr-th .vplay svg{width:23px; height:23px}
+.vr-card:hover .vplay{transform:scale(1.08)}
+.vr-t{padding:8px 16px 0; font-weight:600; font-size:16.5px; line-height:1.45; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.vr-m{padding:0 16px; font-size:13.5px; color:var(--ink2)}
+.vr-more{margin-top:22px; display:flex; justify-content:center}
+.vr-more:empty{display:none}
+@media (hover:none){.vr-card:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -1640,6 +1668,13 @@ footer{background:linear-gradient(180deg,#fff,#F7F4FF)}
     </div>
     <div class="rv-rail rise" id="rvRail"></div>
     <div class="rv-cta rise" id="rvCta"></div>
+    <div class="vr-wrap rise" id="vrWrap" hidden>
+      <h3 class="display" id="vrH"></h3>
+      <p class="vr-sub" id="vrSub"></p>
+      <div class="vr-chips" id="vrChips" role="group"></div>
+      <div class="vr-grid" id="vrGrid"></div>
+      <div class="vr-more" id="vrMore"></div>
+    </div>
   </section>
 
   <!-- PROGRAMMES -->
@@ -1856,6 +1891,11 @@ const UI = {
   'd.all':         {kn:'ಎಲ್ಲವೂ', en:'All'},
   'r.write':       {kn:'ನಿಮ್ಮ ವಿಮರ್ಶೆ ಬರೆಯಿರಿ', en:'Write a review'},
   'r.note':        {kn:'ಪ್ರತಿ ವಿಮರ್ಶೆಯನ್ನೂ ನಮ್ಮ ತಂಡ ಓದಿದ ನಂತರವೇ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ.', en:'Every review is read by our team before it is published.'},
+  'vr.h':         {kn:'ವಿಡಿಯೋ ವಿಮರ್ಶೆಗಳು', en:'Video reviews'},
+  'vr.sub':       {kn:'ನಮ್ಮ ನಾಟಕಗಳು ಮತ್ತು ಚಟುವಟಿಕೆಗಳ ಬಗ್ಗೆ ಜನರು ಹೇಳಿದ ಮಾತುಗಳು, ವಿಡಿಯೋದಲ್ಲಿ.', en:'What people say about our plays and work, on video.'},
+  'vr.all':       {kn:'ಎಲ್ಲವೂ', en:'All'},
+  'vr.other':     {kn:'ಇತರ ಚಟುವಟಿಕೆಗಳು', en:'Other activities'},
+  'vr.more':      {kn:'ಇನ್ನಷ್ಟು ವಿಡಿಯೋಗಳು', en:'Show more videos'},
   'v.watch':      {kn:'ಪೂರ್ಣ ನಾಟಕ ನೋಡಿ', en:'Watch the full play'},
   'v.play':       {kn:'ವಿಡಿಯೋ ಪ್ಲೇ ಮಾಡಿ', en:'Play video'},
   'v.yt':         {kn:'YouTube ನಲ್ಲಿ ತೆರೆಯಿರಿ', en:'Open on YouTube'},
@@ -1962,7 +2002,7 @@ const monogram = p => L(p.mono) || initialOf(L(p.n));   // stored initials win
 
 let STR = Object.assign({}, UI);
 let LEDGER = [], UPCOMING = [], TAGS = [], PLAYS = [], JOURNEY = [],
-    LEADS = [], CREW = [], SVCS = [], VOICES = [], SOCIAL = [], REACH = [], PROGS = [], BOOKS = [], HONOURS = [], REGADDR = null, WINGS = [], RECEIVED = [], REVFORM = '', VIDS = [];
+    LEADS = [], CREW = [], SVCS = [], VOICES = [], SOCIAL = [], REACH = [], PROGS = [], BOOKS = [], HONOURS = [], REGADDR = null, WINGS = [], RECEIVED = [], REVFORM = '', VIDS = [], VREVS = [];
 
 function applyContent(C){
   const flat = {};                                     // {about:{h:…}} -> {'about.h':…}
@@ -1988,6 +2028,7 @@ function applyContent(C){
   WINGS    = C.wings      || [];
   RECEIVED = C.received   || [];
   VIDS     = (C.videos || []).filter(v => v && ytId(v.u));
+  VREVS    = (C.videoReviews || []).filter(v => v && ytId(v.u));
   REVFORM  = /^https:\/\//i.test(String(C.reviewForm || '').trim()) ? String(C.reviewForm).trim() : '';
   HONOURS  = C.honours    || [];
   REGADDR  = C.regaddr    || null;
@@ -2347,7 +2388,8 @@ function rvExcerpt(r){
 }
 function paintRevHome(){
   const sec = document.getElementById('reviews');
-  sec.style.display = REVS.length ? '' : 'none';
+  sec.style.display = (REVS.length || VREVS.length) ? '' : 'none';
+  document.getElementById('rvRail').style.display = REVS.length ? '' : 'none';
   const feat = REVHOME.map(id => REVS.find(r => r.id === id)).filter(Boolean).slice(0, 6);
   document.getElementById('rvRail').innerHTML = feat.map(r => `
     <button type="button" class="rvc" data-rid="${esc(r.id)}">
@@ -2656,7 +2698,7 @@ function openVid(v, opener){
   const id = ytId(v.u); if (!id) return;
   vmodOpener = opener || null;
   vmod.querySelector('.vmod-box').innerHTML = vidFrame(id);
-  vmod.querySelector('.vmod-cap').textContent = [diaName(v.play), vidCap(v)].filter(Boolean).join(' · ');
+  vmod.querySelector('.vmod-cap').textContent = v.t ? [L(v.t), L(v.who)].filter(Boolean).join(' · ') : [diaName(v.play), vidCap(v)].filter(Boolean).join(' · ');
   vmod.hidden = false; document.body.style.overflow = 'hidden';
   vmod.querySelector('.vmod-x').focus();
 }
@@ -2671,6 +2713,43 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && !vmod.hidd
 document.addEventListener('click', e => {
   const f = e.target.closest('.vfac'); if (f){ f.outerHTML = `<div class="vlive">${vidFrame(f.dataset.yt)}</div>`; return; }
   const w = e.target.closest('[data-vidw]'); if (w){ const v = VIDS[+w.dataset.vidw]; if (v) openVid(v, w); }
+});
+
+/* ── video reviews ───────────────────────────────────────── */
+let vrCat = '', vrAll = false;
+const VR_PAGE = 6;
+function vrCard(v, i){
+  const id = ytId(v.u);
+  const meta = [L(v.who), v.play ? rvPlayTitle(v.play) : ''].filter(Boolean).join(' · ');
+  return `<button type="button" class="vr-card" data-vr="${i}">
+    <span class="vr-th"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="vplay"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z"/></svg></span></span>
+    <span class="vr-t">${esc(L(v.t) || meta)}</span>${L(v.t) && meta ? `<span class="vr-m">${esc(meta)}</span>` : ''}</button>`;
+}
+function paintVR(){
+  const wrap = document.getElementById('vrWrap');
+  wrap.hidden = !VREVS.length; if (!VREVS.length) return;
+  document.getElementById('vrH').textContent = t('vr.h');
+  document.getElementById('vrSub').textContent = t('vr.sub');
+  const keys = [...new Set(VREVS.map(v => v.play || '@o'))];
+  if (!keys.includes(vrCat)) vrCat = '';
+  const cnt = k => VREVS.filter(v => (v.play || '@o') === k).length;
+  const ch = document.getElementById('vrChips');
+  ch.style.display = keys.length > 1 ? '' : 'none';
+  ch.innerHTML = [''].concat(keys).map(k => `<button type="button" data-vc="${esc(k)}"${k === vrCat ? ' class="on"' : ''}>${esc(k === '' ? t('vr.all') : k === '@o' ? t('vr.other') : rvPlayTitle(k))} <i>${n(k === '' ? VREVS.length : cnt(k))}</i></button>`).join('');
+  const idx = VREVS.map((v, i) => i).filter(i => !vrCat || (VREVS[i].play || '@o') === vrCat);
+  const shown = vrAll ? idx : idx.slice(0, VR_PAGE);
+  document.getElementById('vrGrid').innerHTML = shown.map(i => vrCard(VREVS[i], i)).join('');
+  document.getElementById('vrMore').innerHTML = idx.length > shown.length ? `<button type="button" class="rv-all" data-vrmore>${esc(t('vr.more'))} <span>${n(idx.length - shown.length)}</span></button>` : '';
+}
+function sheetVR(p){
+  const en = p.t && p.t.en; const ix = VREVS.map((v, i) => i).filter(i => VREVS[i].play === en);
+  if (!ix.length) return '';
+  return `<h3 class="display" style="font-size:21px;margin:0 0 10px">${esc(t('vr.h'))}</h3><div class="vr-grid vr-sm">${ix.map(i => vrCard(VREVS[i], i)).join('')}</div>`;
+}
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-vr]'); if (c){ const v = VREVS[+c.dataset.vr]; if (v) openVid(v, c); return; }
+  const k = e.target.closest('[data-vc]'); if (k){ vrCat = k.dataset.vc; vrAll = false; paintVR(); return; }
+  if (e.target.closest('[data-vrmore]')){ vrAll = true; paintVR(); }
 });
 
 /* play detail sheet */
@@ -2702,6 +2781,7 @@ function openSheet(idx){
   document.getElementById('sheetBody').innerHTML = `
     ${credits ? `<dl class="credits">${credits}</dl>` : ''}
     ${sheetVids(p)}
+    ${sheetVR(p)}
     ${story ? `<h3 class="display" style="font-size:21px;margin:0 0 8px">${esc(t('sheet.story'))}</h3>
     <p style="margin:0 0 22px;color:var(--ink2);font-size:17px">${esc(story)}</p>` : ''}
     ${venues.length ? `<h3 class="display" style="font-size:21px;margin:0 0 4px">${esc(t('sheet.venues'))}</h3>
@@ -3115,7 +3195,7 @@ async function boot(){
 function render(){
   paintStatic(); paintTicker(); paintKammata(); paintLedger(); paintWings(); paintChips(); paintPlays();
   paintSocial(); paintCall(); paintOffice();
-  paintJourney(); paintTeam(); paintSvc(); paintProg(); paintShelf(); paintAddr(); paintVoices(); paintHub(); paintAlbumLinks(); paintRevHome(); if (!document.getElementById('rev').hidden) paintRev(); paintDiaCta(); if (!document.getElementById('dia').hidden) paintDia(); if (curAlb) { curAlb = albById(curAlb.id) || curAlb; paintAlbum(); } paintReach();
+  paintJourney(); paintTeam(); paintSvc(); paintProg(); paintShelf(); paintAddr(); paintVoices(); paintHub(); paintAlbumLinks(); paintRevHome(); paintVR(); if (!document.getElementById('rev').hidden) paintRev(); paintDiaCta(); if (!document.getElementById('dia').hidden) paintDia(); if (curAlb) { curAlb = albById(curAlb.id) || curAlb; paintAlbum(); } paintReach();
   document.title = lang === 'kn' ? 'ಕಾಜಾಣ ರಂಗತಂಡ · ಬೆಂಗಳೂರು' : 'Kaajaana Theatre · Bengaluru';
 }
 boot().then?.(() => {});

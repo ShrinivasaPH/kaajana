@@ -1468,6 +1468,28 @@ collections:
           widget: string
           required: false
       summary: '{{fields.y}} {{fields.who.en}}'
+    - label: 🎙 ವಿಡಿಯೋ ವಿಮರ್ಶೆಗಳು · Video reviews and features (YouTube)
+      name: videoReviews
+      widget: list
+      collapsed: true
+      summary: '{{fields.t.en}}'
+      fields:
+      - {label: 'YouTube link', name: u, widget: string}
+      - label: ಶೀರ್ಷಿಕೆ · Title of the video
+        name: t
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - label: ಯಾರು · Who speaks or reviews (optional)
+        name: who
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
+      - {label: 'Play title in English, exactly as on the play card (optional. Leave empty for activities, workshops, Kammata and so on)', name: play, widget: string, required: false}
     - label: 🎬 ಪೂರ್ಣ ನಾಟಕ ವಿಡಿಯೋ · Full play videos (YouTube)
       name: videos
       widget: list
