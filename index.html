@@ -1440,6 +1440,21 @@ footer{background:linear-gradient(180deg,#fff,#F7F4FF)}
 .vr-more{margin-top:22px; display:flex; justify-content:center}
 .vr-more:empty{display:none}
 @media (hover:none){.vr-card:hover{transform:none}}
+
+/* compact hero (added) */
+.hero{padding-top:52px}
+.badge-stage{--s:.30; margin:28px auto 16px}
+.hero .founder{margin:0}
+html[data-lang="kn"] .hero h1{margin-top:12px; font-size:clamp(30px,5.2vw,56px)}
+html[data-lang="en"] .hero h1{margin-top:12px; font-size:clamp(30px,5.2vw,56px)}
+.hero-eyebrow{margin-top:4px}
+.cta-row{margin-top:16px}
+.cta-row .btn{padding-block:11px}
+.bell{margin-top:26px}
+.rig{width:min(100%,1080px)}
+@media (max-width:760px){.hero{padding-top:44px}.badge-stage{--s:.26; margin:22px auto 12px}.bell{margin-top:20px}.cta-row{margin-top:12px}}
+@media (max-width:400px){.badge-stage{--s:.24}}
+
 </style>
 </head>
 <body>
