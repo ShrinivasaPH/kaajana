@@ -607,6 +607,54 @@ footer{margin-top:92px; border-top:1px solid var(--line); background:var(--paper
 .rv-card footer .rv-pl{padding:2px 9px; border-radius:99px; background:rgba(91,60,196,.1); color:var(--violet)}
 .rv-card footer a{font-size:12.5px; font-weight:600; color:var(--violet)}
 @media (max-width:700px){.rv-grid{column-width:100%}.rvc{flex-basis:80vw}}
+/* stage diary */
+.dia-cta{margin-top:22px}
+.dia-btn{display:flex; align-items:center; gap:16px; width:100%; max-width:700px; padding:12px 16px 12px 16px; border-radius:24px; border:1.5px solid rgba(91,60,196,.26); background:linear-gradient(120deg,#fff,#F3EEFF); text-align:left; cursor:pointer; font:inherit; color:var(--ink); transition:transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s}
+.dia-th{display:flex; flex:none; padding-left:14px}
+.dia-th img{width:52px; height:52px; border-radius:15px; object-fit:cover; border:2.5px solid #fff; margin-left:-14px; box-shadow:0 8px 16px -8px rgba(36,27,87,.55); background:#d9d2f5}
+.dia-tx{display:flex; flex-direction:column; gap:3px; min-width:0}
+.dia-tx b{font-size:17px; line-height:1.25}
+.dia-tx span{font-size:13.5px; color:var(--ink2); line-height:1.4}
+.dia-go{margin-left:auto; flex:none; width:38px; height:38px; border-radius:50%; display:grid; place-items:center; background:var(--violet); transition:transform .25s var(--ease)}
+.dia-go svg{width:18px; height:18px; fill:none; stroke:#fff; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+@media (hover:hover){.dia-btn:hover{transform:translateY(-2px); border-color:rgba(91,60,196,.55); box-shadow:0 18px 30px -20px rgba(91,60,196,.6)}.dia-btn:hover .dia-go{transform:translateX(3px)}}
+.dia-btn:focus-visible{outline:3px solid rgba(91,60,196,.4); outline-offset:3px}
+.sheet-dia{margin-top:24px; padding-top:22px; border-top:1px solid var(--line)}
+.sheet-dia h3{font-size:21px; margin:0 0 12px}
+.dia-y{display:flex; align-items:baseline; gap:14px; margin:34px 0 14px; font-family:'Fraunces',serif; color:#FFD08A}
+.dia-y:first-child{margin-top:20px}
+.dia-y b{font-size:36px; line-height:1; font-weight:600}
+.dia-y span{font:600 13px/1 inherit; font-family:inherit; color:rgba(255,255,255,.58); letter-spacing:.06em; text-transform:uppercase}
+.dia-y::after{content:""; flex:1; height:1px; background:linear-gradient(90deg,rgba(255,208,138,.45),transparent)}
+.dia-list{display:grid; gap:12px}
+.dia-card{display:grid; grid-template-columns:78px minmax(0,1fr) auto; gap:18px; align-items:center; padding:14px 16px 14px 14px; border-radius:22px; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12); box-shadow:0 18px 34px -24px rgba(0,0,0,.9); animation:albIn .5s var(--ease) both}
+.dia-card.nophoto{grid-template-columns:78px minmax(0,1fr)}
+.dia-d{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; width:78px; min-height:84px; padding:8px 4px; border-radius:17px; background:linear-gradient(180deg,#FFE3A6,#E8B04A); color:#3A2410; text-align:center}
+.dia-d b{font-family:'Fraunces',serif; font-size:24px; line-height:1; font-weight:600; white-space:nowrap}
+.dia-d span{font-size:12px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; white-space:nowrap}
+.dia-d em{font-style:normal; font-size:11px; opacity:.7}
+.dia-m{min-width:0}
+.dia-m h4{margin:0; color:#fff; font:600 17px/1.35 inherit; font-family:inherit}
+.dia-m p{margin:5px 0 0; color:rgba(255,255,255,.72); font-size:14px; line-height:1.5}
+.dia-bd{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:7px}
+.dia-bd:empty{display:none}
+.dia-bd i{font-style:normal; font-size:11.5px; font-weight:600; padding:3px 10px; border-radius:99px; background:rgba(255,255,255,.14); color:#fff}
+.dia-bd .b1{background:#FFD08A; color:#2E1A06; font-weight:700}
+.dia-bd .bw{background:#9ADFC0; color:#0C3A28}
+.dia-bd .bp{background:rgba(160,132,255,.38)}
+.dia-ph{display:flex; gap:7px}
+.dia-pt{position:relative; width:88px; height:88px; border:0; padding:0; border-radius:15px; overflow:hidden; cursor:pointer; background:#2a2150; flex:none}
+.dia-pt img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .4s var(--ease)}
+@media (hover:hover){.dia-pt:hover img{transform:scale(1.08)}}
+.dia-pt:focus-visible{outline:3px solid #FFD08A; outline-offset:2px}
+.dia-more{position:absolute; inset:0; display:grid; place-items:center; background:rgba(15,10,40,.62); color:#fff; font-weight:700; font-size:18px}
+@media (max-width:700px){
+  .dia-card,.dia-card.nophoto{grid-template-columns:66px minmax(0,1fr); gap:12px 14px; padding:12px}
+  .dia-d{width:66px; min-height:72px}.dia-d b{font-size:20px}
+  .dia-ph{grid-column:1/-1}
+  .dia-pt{flex:1; width:auto; height:84px}
+  .dia-btn{padding:10px 12px; gap:12px}.dia-th img{width:44px; height:44px}.dia-tx b{font-size:16px}
+}
 /* contact panel */
 .cpanel{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); border-radius:30px; overflow:hidden; color:#fff; position:relative; isolation:isolate;
   background:radial-gradient(120% 90% at 0% 0%,#3B2A86 0%,#241B57 48%,#17123A 100%); box-shadow:0 40px 70px -34px rgba(23,18,58,.75), 0 0 0 1px rgba(255,255,255,.08) inset}
@@ -1450,6 +1498,7 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
     <div class="chips rise" id="chips" role="group"></div>
     <div class="plays" id="playGrid"></div>
     <p class="plays-more rise" data-i18n="plays.more"></p>
+    <div class="dia-cta rise" id="diaCta"></div>
   </section>
 
   <!-- PUBLIC REVIEWS -->
@@ -1571,6 +1620,16 @@ html[data-lang="kn"] .k-regbtn{font-family:'Baloo Tamma 2',sans-serif; font-size
   </div>
 </footer>
 
+<!-- Stage diary viewer -->
+<div class="alb rv dia" id="dia" role="dialog" aria-modal="true" aria-labelledby="diaT" hidden>
+  <div class="alb-top">
+    <div class="alb-hd"><div class="alb-eb" id="diaEb"></div><h2 class="display" id="diaT"></h2><p id="diaS"></p></div>
+    <button class="alb-x" id="diaX" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="alb-chips" id="diaChips" role="group"></div>
+  <div class="alb-body" id="diaBody"></div>
+</div>
+
 <!-- Reviews viewer -->
 <div class="alb rv" id="rev" role="dialog" aria-modal="true" aria-labelledby="rvT" hidden>
   <div class="alb-top">
@@ -1668,6 +1727,18 @@ const UI = {
   'r.trans':       {kn:'', en:'Show the translation'},
   'r.src':         {kn:'ಮೂಲ ಲೇಖನ ಓದಿ', en:'Read the original'},
   'r.allp':        {kn:'ಎಲ್ಲ', en:'All'},
+  'c.show1':       {kn:'ಪ್ರದರ್ಶನ', en:'Performance'},
+  'd.all':         {kn:'ಎಲ್ಲವೂ', en:'All'},
+  'd.ws':          {kn:'ಕಾರ್ಯಾಗಾರಗಳು', en:'Workshops'},
+  'd.ws1':         {kn:'ಕಾರ್ಯಾಗಾರ', en:'Workshop'},
+  'd.prem':        {kn:'ಮೊದಲ ಪ್ರದರ್ಶನ', en:'Premiere'},
+  'd.n':           {kn:'ದಾಖಲೆಗಳು', en:'entries'},
+  'd.open':        {kn:'ರಂಗ ದಿನಚರಿ ತೆರೆಯಿರಿ', en:'Open the stage diary'},
+  'd.in':          {kn:'ದಿನಾಂಕ, ವೇದಿಕೆ, ಚಿತ್ರಗಳೊಂದಿಗೆ', en:'dates, venues and photos'},
+  'd.ph':          {kn:'ಚಿತ್ರಗಳು', en:'photos'},
+  'd.dated':       {kn:'ದಿನಾಂಕ ಸಹಿತ ಪ್ರದರ್ಶನಗಳು', en:'dated shows'},
+  'd.sheet':       {kn:'ರಂಗ ದಿನಚರಿ', en:'Stage diary'},
+  'd.read':        {kn:'ಎಲ್ಲ ಪ್ರದರ್ಶನಗಳನ್ನು ನೋಡಿ', en:'See every show'},
   'r.say':         {kn:'ನೋಡಿದವರು ಹೇಳಿದ್ದು', en:'What viewers said'},
   'g.more':        {kn:'ಇನ್ನಷ್ಟು ಆಲ್ಬಮ್‌ಗಳು', en:'More albums'},
   'g.album':       {kn:'ಆಲ್ಬಮ್', en:'Album'},
@@ -1711,6 +1782,7 @@ const ICONS = {
   email:      'M4 4h16v16H4zM4 7l8 6 8-6',
   phone:      'M22 16.9v3a2 2 0 0 1-2.2 2 19 19 0 0 1-8.3-3 18.6 18.6 0 0 1-5.7-5.7 19 19 0 0 1-3-8.4A2 2 0 0 1 4.8 3h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L9 10.7a15 15 0 0 0 5.7 5.7l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z',
   quote:      'M7 7h4v5a4 4 0 0 1-4 4M15 7h4v5a4 4 0 0 1-4 4',
+  diary:      'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2V4zM9 8h6M9 12h6M9 16h3',
   images:     'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M9 9h.01',
   pen:        'M4 20l4-1 11-11-3-3L5 16zM14 6l3 3',
   leaf:       'M5 19c0-8 5-14 15-14 0 9-5 15-13 15M5 19l8-8',
@@ -1774,6 +1846,8 @@ function applyContent(C){
   PROGS    = C.programmes || [];
   ALBUMS   = C.gallery    || [];
   REVS     = C.reviews    || [];
+  SHOWS    = (C.shows || []).slice().sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
+  SHOWNAMES = C.shownames || [];
   BOOKS    = C.books      || [];
   HONOURS  = C.honours    || [];
   REGADDR  = C.regaddr    || null;
@@ -1873,7 +1947,7 @@ function paintPlays(){
         <span class="tagline">${esc(L(p.line))}</span>
         <span class="play-foot">
           ${tag ? `<span class="pill">${esc(L(tag))}</span>` : ''}
-          <span class="more">${p.soon ? esc(t('plays.soon')) : `${p.shows ? n(p.shows) + ' ' + esc(t('c.shows')) : esc(t('c.details'))} →`}</span>
+          <span class="more">${p.soon ? esc(t('plays.soon')) : `${p.shows ? n(p.shows) + ' ' + esc(t(p.shows === 1 ? 'c.show1' : 'c.shows')) : esc(t('c.details'))} →`}</span>
         </span>
       </span>`;
     if (!p.soon) card.onclick = () => openSheet(PLAYS.indexOf(p));
@@ -1928,6 +2002,7 @@ function paintProg(){
       <h3>${esc(L(s.t))}</h3>
       <p>${esc(L(s.d))}</p>
       ${s.album ? albBtn(s.album) : ''}
+      ${s.diary && SHOWS.some(x => s.diary === '@ws' ? !x.play : x.play === s.diary) ? `<div class="alb-links"><button class="alb-link" type="button" data-diary="${esc(s.diary)}"><svg viewBox="0 0 24 24"><path d="${icon('diary')}"/></svg>${esc(t('d.sheet'))}</button></div>` : ''}
     </div>`).join('');
 }
 
@@ -1948,7 +2023,7 @@ function paintAddr(){
 
 
 /* ── gallery: album hub, album viewer, lightbox ─────────────── */
-let REVS = [], revPlay = '', ALBUMS = [], curAlb = null, albOpener = null, lbList = [], lbI = 0;
+let REVS = [], SHOWS = [], SHOWNAMES = [], diaPlay = null, diaOpener = null, lbBack = null, revPlay = '', ALBUMS = [], curAlb = null, albOpener = null, lbList = [], lbI = 0;
 const albById = id => ALBUMS.find(a => a.id === id);
 const albBtn = ref => {
   const refs = String(ref || '').split(',').map(x => x.trim()).filter(Boolean)
@@ -2046,16 +2121,17 @@ function lbShow(){
   document.getElementById('lbCap').textContent = (cap ? cap + '   ' : '') + n(lbI + 1) + ' / ' + n(lbList.length);
   [lbI - 1, lbI + 1].forEach(j => { if (lbList[j]) { const p = new Image(); p.src = lbList[j].src; } });
 }
-function openLb(i){
-  if (!curAlb) return;
-  lbList = curAlb.items; lbI = i; lbShow();
+function openLb(i, list, back){
+  if (list){ lbList = list; lbBack = back || null; }
+  else { if (!curAlb) return; lbList = curAlb.items; lbBack = null; }
+  lbI = i; lbShow();
   const b = document.getElementById('lb'); b.hidden = false; requestAnimationFrame(() => b.classList.add('open'));
   document.getElementById('lbX').focus({preventScroll:true});
 }
 function closeLb(){
   const b = document.getElementById('lb'); if (b.hidden) return;
   b.classList.remove('open'); b.hidden = true;
-  const th = document.querySelector(`#albBody .alb-th[data-i="${lbI}"]`); if (th) th.focus({preventScroll:true});
+  const th = lbBack || document.querySelector(`#albBody .alb-th[data-i="${lbI}"]`); if (th && th.focus) th.focus({preventScroll:true});
 }
 const lbStep = d => { lbI = (lbI + d + lbList.length) % lbList.length; lbShow(); };
 
@@ -2074,7 +2150,7 @@ document.getElementById('alb').addEventListener('click', e => { if (e.target.id 
 document.addEventListener('keydown', e => {
   const lb = document.getElementById('lb'), alb = document.getElementById('alb');
   if (!lb.hidden){
-    if (e.key === 'Escape'){ closeLb(); e.stopPropagation(); }
+    if (e.key === 'Escape'){ closeLb(); e.stopImmediatePropagation(); }
     else if (e.key === 'ArrowLeft') lbStep(-1);
     else if (e.key === 'ArrowRight') lbStep(1);
   } else if (!alb.hidden && e.key === 'Escape') closeAlbum();
@@ -2085,7 +2161,9 @@ document.addEventListener('keydown', e => {
   b.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) lbStep(dx < 0 ? 1 : -1); x0 = null; });
 })();
 window.addEventListener('popstate', () => {
-  const m = /^#album=(.+)$/.exec(location.hash), rv = /^#reviews(?:=(.+))?$/.exec(location.hash);
+  const m = /^#album=(.+)$/.exec(location.hash), rv = /^#reviews(?:=(.+))?$/.exec(location.hash), dv = /^#diary(?:=(.+))?$/.exec(location.hash);
+  if (dv){ hideAlbum(); hideReviews(); showDiary(dv[1] ? decodeURIComponent(dv[1]) : '', false); return; }
+  hideDiary();
   if (rv){ hideAlbum(); showReviews(rv[1] ? decodeURIComponent(rv[1]) : '', '', false); return; }
   hideReviews();
   if (m && albById(m[1])) showAlbum(m[1], false); else hideAlbum();
@@ -2192,6 +2270,108 @@ document.getElementById('rvX').onclick = closeReviews;
 document.getElementById('rev').addEventListener('click', e => { if (e.target.id === 'rev') closeReviews(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !document.getElementById('rev').hidden && document.getElementById('lb').hidden) closeReviews(); });
 
+/* ── stage diary ────────────────────────────────────────────── */
+const diaName = k => { if (!k) return t('d.ws1'); const p = PLAYS.find(x => x.t && x.t.en === k); if (p) return L(p.t); const q = SHOWNAMES.find(x => x.en === k); return q ? L(q) : k; };
+const diaCount = k => SHOWS.filter(s => k === '' ? true : k === '@ws' ? !s.play : s.play === k).length;
+const ordEn = x => { const v = x % 100; return x + (['th','st','nd','rd'][(v - 20) % 10] || ['th','st','nd','rd'][v] || 'th'); };
+const diaOrd = x => document.documentElement.getAttribute('data-lang') === 'en' ? ordEn(x) + ' show' : n(x) + 'ನೇ ಪ್ರದರ್ಶನ';
+function diaDate(s){
+  const lg = document.documentElement.getAttribute('data-lang') === 'en' ? 'en' : 'kn';
+  const pa = d => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d); return m ? {y: m[1], m: +m[2], d: +m[3]} : null; };
+  const a = pa(s.date), b = s.end ? pa(s.end) : null; if (!a) return {day:'', mon:'', yr:''};
+  if (b && (b.m !== a.m || b.d !== a.d)) return {day: n(a.d) + '–' + n(b.d), mon: MON[lg][a.m - 1] + (b.m !== a.m ? '–' + MON[lg][b.m - 1] : ''), yr: n(a.y)};
+  return {day: n(a.d), mon: MON[lg][a.m - 1], yr: n(a.y)};
+}
+function paintDiaCta(){
+  const box = document.getElementById('diaCta'); if (!box) return;
+  box.style.display = SHOWS.length ? '' : 'none';
+  if (!SHOWS.length){ box.innerHTML = ''; return; }
+  const ys = SHOWS.map(s => +s.date.slice(0, 4)), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const thumbs = SHOWS.filter(s => s.ph && s.ph[0]).slice(0, 4).map(s => `<img src="${esc(s.ph[0].th)}" alt="" loading="lazy" decoding="async">`).join('');
+  box.innerHTML = `<button type="button" class="dia-btn" data-diary="">
+    <span class="dia-th">${thumbs}</span>
+    <span class="dia-tx"><b>${esc(t('diary.eyebrow'))}</b><span>${n(SHOWS.length)} ${esc(t('d.n'))} · ${n(y0)}${y1 !== y0 ? ' – ' + n(y1) : ''} · ${esc(t('d.in'))}</span></span>
+    <span class="dia-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>`;
+}
+function sheetDia(p){
+  const key = p.t && p.t.en, list = SHOWS.filter(s => s.play === key);
+  if (!list.length) return '';
+  const ph = list.reduce((a, s) => a + (s.ph ? s.ph.length : 0), 0);
+  const thumbs = list.filter(s => s.ph && s.ph[0]).slice(0, 3).map(s => `<img src="${esc(s.ph[0].th)}" alt="" loading="lazy" decoding="async">`).join('');
+  return `<div class="sheet-dia"><h3 class="display">${esc(t('d.sheet'))}</h3>
+    <button type="button" class="dia-btn" data-diary="${esc(key)}">
+      <span class="dia-th">${thumbs}</span>
+      <span class="dia-tx"><b>${n(list.length)} ${esc(t('d.dated'))}</b><span>${n(+list[list.length - 1].date.slice(0, 4))}${+list[0].date.slice(0, 4) !== +list[list.length - 1].date.slice(0, 4) ? ' – ' + n(+list[0].date.slice(0, 4)) : ''}${ph ? ' · ' + n(ph) + ' ' + esc(t('d.ph')) : ''}</span></span>
+      <span class="dia-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></div>`;
+}
+function diaCard(s, multi, i){
+  const d = diaDate(s), ph = s.ph || [], extra = ph.length - 3;
+  const badges = [];
+  if (s.n === 1 && s.play) badges.push(`<i class="b1">${esc(t('d.prem'))}</i>`);
+  else if (s.n && (s.n % 25 === 0 || s.n === 50)) badges.push(`<i class="b1">${esc(diaOrd(s.n))}</i>`);
+  else if (s.n) badges.push(`<i>${esc(diaOrd(s.n))}</i>`);
+  if (!s.play) badges.push(`<i class="bw">${esc(t('d.ws1'))}</i>`);
+  if (multi && s.play) badges.push(`<i class="bp">${esc(diaName(s.play))}</i>`);
+  return `<article class="dia-card${ph.length ? '' : ' nophoto'}" id="${esc(s.id)}">
+    <div class="dia-d"><b>${esc(d.day)}</b><span>${esc(d.mon)}</span><em>${esc(d.yr)}</em></div>
+    <div class="dia-m">
+      <div class="dia-bd">${badges.join('')}</div>
+      <h4>${esc(s.v)}</h4>
+      ${s.o ? `<p>${esc(s.o)}</p>` : ''}
+    </div>
+    ${ph.length ? `<div class="dia-ph">${ph.slice(0, 3).map((x, j) => `<button type="button" class="dia-pt" data-s="${esc(s.id)}" data-j="${j}" aria-label="${esc(s.v)} ${n(j + 1)}"><img src="${esc(x.th)}" alt="" loading="lazy" decoding="async">${(j === 2 && extra > 0) ? `<span class="dia-more">+${n(extra)}</span>` : ''}</button>`).join('')}</div>` : ''}
+  </article>`;
+}
+function paintDia(){
+  const keys = [''].concat([...new Set(SHOWS.map(s => s.play).filter(Boolean))].sort((a, b) => diaCount(b) - diaCount(a)));
+  if (SHOWS.some(s => !s.play)) keys.push('@ws');
+  const cur = diaPlay === null ? '' : diaPlay;
+  const list = SHOWS.filter(s => cur === '' ? true : cur === '@ws' ? !s.play : s.play === cur);
+  document.getElementById('diaEb').textContent = t('diary.eyebrow');
+  document.getElementById('diaT').textContent = cur === '' ? t('diary.h') : cur === '@ws' ? t('d.ws') : diaName(cur);
+  document.getElementById('diaS').textContent = n(list.length) + ' ' + t('d.n') + (cur === '' ? ' · ' + t('diary.sub') : '');
+  document.getElementById('diaX').setAttribute('aria-label', t('g.close'));
+  const chips = document.getElementById('diaChips');
+  chips.innerHTML = keys.map(k => `<button type="button" data-dp="${esc(k)}"${k === cur ? ' class="on"' : ''}>${esc(k === '' ? t('d.all') : k === '@ws' ? t('d.ws') : diaName(k))} <i>${n(diaCount(k))}</i></button>`).join('');
+  chips.querySelectorAll('button').forEach(b => b.onclick = () => { diaPlay = b.dataset.dp; paintDia(); document.getElementById('diaBody').scrollTop = 0; history.replaceState(history.state, '', '#diary' + (diaPlay && diaPlay !== '' ? '=' + encodeURIComponent(diaPlay) : '')); const on = chips.querySelector('.on'); if (on && on.scrollIntoView) on.scrollIntoView({block:'nearest', inline:'center'}); });
+  let html = '', y = null;
+  list.forEach((s, i) => {
+    const yy = s.date.slice(0, 4);
+    if (yy !== y){ if (y !== null) html += '</div>'; y = yy; const c = list.filter(x => x.date.slice(0, 4) === yy).length; html += `<h3 class="dia-y"><b>${n(yy)}</b><span>${n(c)} ${esc(t('d.n'))}</span></h3><div class="dia-list">`; }
+    html += diaCard(s, cur === '' || cur === '@ws', i);
+  });
+  html += y !== null ? '</div>' : '';
+  const body = document.getElementById('diaBody'); body.innerHTML = html;
+  body.querySelectorAll('.dia-pt').forEach(b => b.onclick = () => { const s = SHOWS.find(x => x.id === b.dataset.s); if (!s) return; openLb(+b.dataset.j, s.ph.map(x => Object.assign({}, x, {c: {en: s.v, kn: s.v}})), b); });
+}
+function showDiary(play, push){
+  if (!SHOWS.length) return;
+  diaPlay = play || '';
+  paintDia();
+  const box = document.getElementById('dia'), body = document.getElementById('diaBody');
+  box.hidden = false; requestAnimationFrame(() => box.classList.add('open'));
+  body.scrollTop = 0; document.body.style.overflow = 'hidden';
+  const hash = '#diary' + (diaPlay ? '=' + encodeURIComponent(diaPlay) : '');
+  if (push){ if (history.state && history.state.dia) history.replaceState({dia: 1}, '', hash); else history.pushState({dia: 1}, '', hash); }
+  setTimeout(() => document.getElementById('diaX').focus({preventScroll:true}), 60);
+}
+function hideDiary(){
+  const box = document.getElementById('dia'); if (box.hidden) return;
+  box.classList.remove('open'); box.hidden = true;
+  if (!sheet.classList.contains('open') && document.getElementById('alb').hidden && document.getElementById('rev').hidden) document.body.style.overflow = '';
+  if (diaOpener && diaOpener.focus) { try { diaOpener.focus({preventScroll:true}); } catch (e) {} }
+}
+function closeDiary(){ if (history.state && history.state.dia) history.back(); else hideDiary(); }
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-diary]'); if (!b) return;
+  e.preventDefault(); diaOpener = b;
+  if (sheet.classList.contains('open')) closeSheet();
+  showDiary(b.dataset.diary || '', true);
+});
+document.getElementById('diaX').onclick = closeDiary;
+document.getElementById('dia').addEventListener('click', e => { if (e.target.id === 'dia') closeDiary(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !document.getElementById('dia').hidden && document.getElementById('lb').hidden) closeDiary(); });
+
 function paintVoices(){
   document.getElementById('voices').style.display = VOICES.length ? '' : 'none';
   document.getElementById('voiceGrid').innerHTML = VOICES.map(v => `
@@ -2280,6 +2460,7 @@ function openSheet(idx){
     <p style="margin:0 0 22px;color:var(--ink2);font-size:17px">${esc(story)}</p>` : ''}
     ${venues.length ? `<h3 class="display" style="font-size:21px;margin:0 0 4px">${esc(t('sheet.venues'))}</h3>
     <div class="venues">${venues.map(v => `<span>${esc(v)}</span>`).join('')}</div>` : ''}
+    ${sheetDia(p)}
     ${sheetRev(p)}
     ${p.album ? `<div class="sheet-alb">${albBtn(p.album)}</div>` : ''}`;
   sheet.classList.add('open');
@@ -2676,11 +2857,11 @@ async function boot(){
 function render(){
   paintStatic(); paintTicker(); paintKammata(); paintLedger(); paintChips(); paintPlays();
   paintSocial(); paintCall(); paintOffice();
-  paintJourney(); paintTeam(); paintSvc(); paintProg(); paintShelf(); paintAddr(); paintVoices(); paintHub(); paintAlbumLinks(); paintRevHome(); if (!document.getElementById('rev').hidden) paintRev(); if (curAlb) { curAlb = albById(curAlb.id) || curAlb; paintAlbum(); } paintReach();
+  paintJourney(); paintTeam(); paintSvc(); paintProg(); paintShelf(); paintAddr(); paintVoices(); paintHub(); paintAlbumLinks(); paintRevHome(); if (!document.getElementById('rev').hidden) paintRev(); paintDiaCta(); if (!document.getElementById('dia').hidden) paintDia(); if (curAlb) { curAlb = albById(curAlb.id) || curAlb; paintAlbum(); } paintReach();
   document.title = lang === 'kn' ? 'ಕಾಜಾಣ ರಂಗತಂಡ · ಬೆಂಗಳೂರು' : 'Kaajaana Theatre · Bengaluru';
 }
 boot().then?.(() => {});
-(function(){ const t0=setInterval(()=>{ if(ALBUMS.length||REVS.length){ clearInterval(t0); const m=/^#album=(.+)$/.exec(location.hash), rv=/^#reviews(?:=(.+))?$/.exec(location.hash); if(m&&albById(m[1])) showAlbum(m[1],false); else if(rv) showReviews(rv[1]?decodeURIComponent(rv[1]):'','',false); } },150); setTimeout(()=>clearInterval(t0),6000); })();
+(function(){ const t0=setInterval(()=>{ if(ALBUMS.length||REVS.length||SHOWS.length){ clearInterval(t0); const m=/^#album=(.+)$/.exec(location.hash), rv=/^#reviews(?:=(.+))?$/.exec(location.hash), dv=/^#diary(?:=(.+))?$/.exec(location.hash); if(m&&albById(m[1])) showAlbum(m[1],false); else if(rv) showReviews(rv[1]?decodeURIComponent(rv[1]):'','',false); else if(dv) showDiary(dv[1]?decodeURIComponent(dv[1]):'',false); } },150); setTimeout(()=>clearInterval(t0),6000); })();
 </script>
 </body>
 </html>

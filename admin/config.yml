@@ -570,6 +570,32 @@ collections:
           fields:
           - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
           - {label: English, name: en, widget: string, required: false}
+      - label: ರಂಗ ದಿನಚರಿ · Stage diary header
+        name: diary
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Heading
+          name: h
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Sub text
+          name: sub
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
       - label: ವಿಮರ್ಶೆ ವಿಭಾಗ · Reviews section
         name: reviews
         widget: object
@@ -1124,6 +1150,35 @@ collections:
           widget: string
           required: false
       summary: '{{fields.w.en}}'
+    - label: 📅 ರಂಗ ದಿನಚರಿ · Stage diary (shows and workshops)
+      name: shows
+      widget: list
+      collapsed: true
+      summary: '{{fields.date}} · {{fields.play}} · {{fields.v}}'
+      fields:
+      - {label: 'Entry id (short, unique, e.g. sh167)', name: id, widget: string}
+      - {label: 'Play (English title exactly as in Plays, e.g. Chitte). Leave empty for a workshop', name: play, widget: string, required: false}
+      - {label: 'Date', name: date, widget: string, hint: 'Format YYYY-MM-DD, e.g. 2026-06-22'}
+      - {label: 'End date (workshops over several days, optional)', name: end, widget: string, required: false}
+      - {label: 'Nth performance (optional; 1 shows a Premiere badge)', name: n, widget: number, required: false, value_type: int}
+      - {label: 'Venue (shown in English in both languages)', name: v, widget: string}
+      - {label: 'Occasion or note (optional)', name: o, widget: string, required: false}
+      - label: Photos
+        name: ph
+        widget: list
+        required: false
+        summary: '{{fields.src}}'
+        fields:
+        - {label: Full image, name: src, widget: image, allow_multiple: false}
+        - {label: Thumbnail (small copy), name: th, widget: image, required: false, allow_multiple: false}
+    - label: ರಂಗ ದಿನಚರಿಯ ನಾಟಕ ಹೆಸರುಗಳು · Names of plays that have no card
+      name: shownames
+      widget: list
+      collapsed: true
+      summary: '{{fields.en}}'
+      fields:
+      - {label: English, name: en, widget: string}
+      - {label: ಕನ್ನಡ, name: kn, widget: string}
     - label: 💬 ವಿಮರ್ಶೆಗಳು · Public reviews
       name: reviews
       widget: list
@@ -1228,6 +1283,7 @@ collections:
         widget: select
         required: true
         options: [stage, workshop, street, class, pen, leaf, film, smile, drum, book, heart]
+      - {label: 'Stage diary button (optional). Enter a play title, or @ws for workshops', name: diary, widget: string, required: false}
       - label: ಶೀರ್ಷಿಕೆ · Title
         name: t
         widget: object

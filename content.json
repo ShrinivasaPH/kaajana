@@ -268,6 +268,20 @@
         "kn": "ಪ್ರೇಕ್ಷಕರು, ಕಲಾವಿದರು ಮತ್ತು ಬರಹಗಾರರ ಮಾತುಗಳು, ಅವರದೇ ಧ್ವನಿಯಲ್ಲಿ.",
         "en": "Words from audiences, artists and writers, in their own voice."
       }
+    },
+    "diary": {
+      "eyebrow": {
+        "kn": "ರಂಗ ದಿನಚರಿ",
+        "en": "Stage diary"
+      },
+      "h": {
+        "kn": "ಪ್ರದರ್ಶನದಿಂದ ಪ್ರದರ್ಶನಕ್ಕೆ",
+        "en": "Show by show"
+      },
+      "sub": {
+        "kn": "ಇದುವರೆಗಿನ ಪ್ರದರ್ಶನಗಳು ಮತ್ತು ಕಾರ್ಯಾಗಾರಗಳು, ದಿನಾಂಕ, ವೇದಿಕೆ ಮತ್ತು ಚಿತ್ರಗಳೊಂದಿಗೆ.",
+        "en": "Every performance and workshop on record, with the date, the venue and the pictures."
+      }
     }
   },
   "ledger": [
@@ -1065,7 +1079,8 @@
       "d": {
         "kn": "ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತ ಅಭಿನಯ ಕಾರ್ಯಾಗಾರ. ಮಧ್ಯಪ್ರದೇಶ ಮತ್ತು ಉತ್ತರ ಪ್ರದೇಶದ ಜವಾಹರ್ ನವೋದಯ ವಿದ್ಯಾಲಯಗಳಲ್ಲೂ ರಂಗ ತರಬೇತಿ.",
         "en": "Free acting workshops for government and private college students, and theatre training at Jawahar Navodaya Vidyalayas in Madhya Pradesh and Uttar Pradesh."
-      }
+      },
+      "diary": "@ws"
     },
     {
       "icon": "drum",
@@ -2891,6 +2906,3096 @@
         "kn": "\"ಚಿಟ್ಟೆ\" ನಾಟಕ ಪ್ರದರ್ಶನ\nನೋಡಿ ಎದೆ ಕಲಕಿತು ... ಅಪಾರದೊಳಗಿನ ವಿಸ್ತಾರ, ಸಹೃದಯಿ ಗೋಕುಲನ ಏಕ ವ್ಯಕ್ತಿ ಅಭಿನಯದ ಅಭಿವ್ಯಕ್ತಿ ಅಪಾರದೊಳಗಿನ ವಿಸ್ತಾರದಿ ಬೆಳ್ಳಕ್ಕಿಯಂತೆ ಕಾಡಿ ಕಾಡುತ್ತಿರುವುದು.\nನೆಲದೊಡಲ ಹಾಡುಗಾರ್ತಿ ಸವಿತವ್ವಳ ಹಾಡು, ಸಂಗೀತ ಅನನ್ಯ.\nನಾಟಕದಲ್ಲಿ ಗೋಕುಲ ಸಹೃದಯನ ಅದ್ಭುತ ಅಭಿನಯ ನೋಡ ನೋಡುತ್ತಾ ನನ್ನ ಬಾಲ್ಯದ ಬದುಕು ಬಡತನದ ಹಸಿವು, ಸಂಕಟ ನೋವು ತಾಪ ಎಲ್ಲಾ ನೆನಪಾಗಿ ಕಣ್ಣುಗಳು ಒದ್ದೆಯಾದವು...\nಚಿಟ್ಟೆಯ 75 ನೂರಾರು ಜೀವನದಿಯಾಗಿ ಹರಿಯಲು ದಯಮಾಡಿ ಎಲ್ಲರೂ ಈ ನಾಟಕ ನೋಡಿ ಪ್ರೋತ್ಸಾಹ ,ಒತ್ತಾಸೆ ನೀಡಿ.",
         "en": "The play \"Chitte\" (written by Dr. Beluru Raghunandana; direction and music by Krishnamurthy Kavatar).\nIt stirred my heart. Sahrudaya Gokula's solo expression haunts me like a white egret in the vastness within the infinite. The songs and music of Savitavva, the singer of the earth's womb, are unique.\nWatching Gokula Sahrudaya's wonderful acting in the play, I remembered my own childhood, the hunger of poverty, the anguish and the pain, and my eyes became wet.\nSo that Chitte's 75 shows may flow on like hundreds of life rivers, please everyone watch this play and give it encouragement and support."
       }
+    }
+  ],
+  "shows": [
+    {
+      "id": "sh000",
+      "play": "Chitte",
+      "date": "2022-04-17",
+      "v": "Chinnara Mela, Rangayana, Kalaburagi",
+      "ph": [
+        {
+          "src": "images/shows/s124.jpg",
+          "th": "images/shows/t124.jpg"
+        },
+        {
+          "src": "images/shows/s125.jpg",
+          "th": "images/shows/t125.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh001",
+      "play": "Chitte",
+      "date": "2022-04-25",
+      "v": "Children’s Literature and Cultural Camp, Sringeri",
+      "ph": [
+        {
+          "src": "images/shows/s126.jpg",
+          "th": "images/shows/t126.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh002",
+      "play": "Chitte",
+      "date": "2022-04-30",
+      "v": "Bannerghatta, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s127.jpg",
+          "th": "images/shows/t127.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh003",
+      "play": "Chitte",
+      "date": "2022-06-04",
+      "v": "Arehole Pratishthana, Arehole Village, Mangaluru",
+      "ph": [
+        {
+          "src": "images/shows/s128.jpg",
+          "th": "images/shows/t128.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh004",
+      "play": "Chitte",
+      "date": "2022-06-04",
+      "v": "St. Aloysius College, Mangaluru",
+      "o": "In association with Arehole Pratishthana",
+      "ph": [
+        {
+          "src": "images/shows/s129.jpg",
+          "th": "images/shows/t129.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh005",
+      "play": "Chitte",
+      "date": "2022-06-07",
+      "v": "Stage Bengaluru, Nayana Auditorium, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s130.jpg",
+          "th": "images/shows/t130.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh006",
+      "play": "Chitte",
+      "date": "2022-07-17",
+      "v": "Rangayana, Dharwad",
+      "ph": [
+        {
+          "src": "images/shows/s131.jpg",
+          "th": "images/shows/t131.jpg"
+        },
+        {
+          "src": "images/shows/s132.jpg",
+          "th": "images/shows/t132.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh007",
+      "play": "Chitte",
+      "date": "2022-08-01",
+      "v": "Sharada Pratishthana, Kalagrama, Bengaluru",
+      "n": 50,
+      "o": "Celebration of the 50th performance",
+      "ph": [
+        {
+          "src": "images/shows/s133.jpg",
+          "th": "images/shows/t133.jpg"
+        },
+        {
+          "src": "images/shows/s134.jpg",
+          "th": "images/shows/t134.jpg"
+        },
+        {
+          "src": "images/shows/s135.jpg",
+          "th": "images/shows/t135.jpg"
+        },
+        {
+          "src": "images/shows/s136.jpg",
+          "th": "images/shows/t136.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh008",
+      "play": "Chitte",
+      "date": "2022-08-03",
+      "v": "Gandharva Cultural Arts Forum, Nayana Auditorium, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s137.jpg",
+          "th": "images/shows/t137.jpg"
+        },
+        {
+          "src": "images/shows/s138.jpg",
+          "th": "images/shows/t138.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh009",
+      "play": "Chitte",
+      "date": "2022-09-04",
+      "v": "Masada Manthana",
+      "o": "Organized by Tapovana Sannidhya Trust",
+      "ph": [
+        {
+          "src": "images/shows/s141.jpg",
+          "th": "images/shows/t141.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh010",
+      "play": "Chitte",
+      "date": "2022-09-05",
+      "v": "Kannada Jyothi Youth Association, Kasapura Village",
+      "ph": [
+        {
+          "src": "images/shows/s142.jpg",
+          "th": "images/shows/t142.jpg"
+        },
+        {
+          "src": "images/shows/s143.jpg",
+          "th": "images/shows/t143.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh011",
+      "play": "Chitte",
+      "date": "2022-09-06",
+      "v": "Ranga Shankara, J. P. Nagar, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s144.jpg",
+          "th": "images/shows/t144.jpg"
+        },
+        {
+          "src": "images/shows/s145.jpg",
+          "th": "images/shows/t145.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh012",
+      "play": "Chitte",
+      "date": "2022-09-15",
+      "v": "Nayana Auditorium, Bengaluru",
+      "o": "Rangapatake, Lions International",
+      "ph": [
+        {
+          "src": "images/shows/s146.jpg",
+          "th": "images/shows/t146.jpg"
+        },
+        {
+          "src": "images/shows/s147.jpg",
+          "th": "images/shows/t147.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh013",
+      "play": "Chitte",
+      "date": "2022-09-30",
+      "v": "Karnataka Sahitya Mandira, Hyderabad, Telangana",
+      "ph": [
+        {
+          "src": "images/shows/s148.jpg",
+          "th": "images/shows/t148.jpg"
+        },
+        {
+          "src": "images/shows/s149.jpg",
+          "th": "images/shows/t149.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh014",
+      "play": "Chitte",
+      "date": "2022-10-11",
+      "v": "Karnataka Nataka Academy, Nayana Auditorium, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s150.jpg",
+          "th": "images/shows/t150.jpg"
+        },
+        {
+          "src": "images/shows/s151.jpg",
+          "th": "images/shows/t151.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh015",
+      "play": "Chitte",
+      "date": "2022-11-13",
+      "v": "Karunada Cultural Festival, Vijayanagar Library Auditorium, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s152.jpg",
+          "th": "images/shows/t152.jpg"
+        },
+        {
+          "src": "images/shows/s153.jpg",
+          "th": "images/shows/t153.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh016",
+      "play": "Chitte",
+      "date": "2022-11-14",
+      "v": "Sukanksha Charitable Trust and Ashwini Angadi Trust, Vinayakanagar, Kadabagere",
+      "ph": [
+        {
+          "src": "images/shows/s154.jpg",
+          "th": "images/shows/t154.jpg"
+        },
+        {
+          "src": "images/shows/s155.jpg",
+          "th": "images/shows/t155.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh017",
+      "play": "Chitte",
+      "date": "2022-11-26",
+      "v": "Jindal College, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s157.jpg",
+          "th": "images/shows/t157.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh018",
+      "play": "Chitte",
+      "date": "2022-12-03",
+      "v": "Vijayanagar Library Auditorium, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s158.jpg",
+          "th": "images/shows/t158.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh019",
+      "play": "Chitte",
+      "date": "2022-12-06",
+      "v": "Port Blair, Andaman",
+      "ph": []
+    },
+    {
+      "id": "sh020",
+      "play": "Chitte",
+      "date": "2022-12-17",
+      "v": "Mount Carmel School campus, J. P. Nagar, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s159.jpg",
+          "th": "images/shows/t159.jpg"
+        },
+        {
+          "src": "images/shows/s160.jpg",
+          "th": "images/shows/t160.jpg"
+        },
+        {
+          "src": "images/shows/s161.jpg",
+          "th": "images/shows/t161.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh021",
+      "play": "Chitte",
+      "date": "2022-12-24",
+      "v": "Taluk Kannada Sahitya Sammelana, Hebasuru, Hubballi",
+      "ph": [
+        {
+          "src": "images/shows/s162.jpg",
+          "th": "images/shows/t162.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh022",
+      "play": "Chitte",
+      "date": "2022-12-26",
+      "v": "Avva Auditorium, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s163.jpg",
+          "th": "images/shows/t163.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh023",
+      "play": "Chitte",
+      "date": "2023-01-06",
+      "v": "Government Girls College, Chintamani",
+      "ph": [
+        {
+          "src": "images/shows/s164.jpg",
+          "th": "images/shows/t164.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh024",
+      "play": "Chitte",
+      "date": "2023-01-07",
+      "v": "Avva Auditorium, Bengaluru",
+      "o": "Mata Theatre rehearsal programme",
+      "ph": [
+        {
+          "src": "images/shows/s165.jpg",
+          "th": "images/shows/t165.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh025",
+      "play": "Chitte",
+      "date": "2023-01-08",
+      "v": "Kaajana and Jointly Pravara Theatre, Kalagrama, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s166.jpg",
+          "th": "images/shows/t166.jpg"
+        },
+        {
+          "src": "images/shows/s167.jpg",
+          "th": "images/shows/t167.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh026",
+      "play": "Chitte",
+      "date": "2023-01-29",
+      "v": "Kannada Sahitya Parishat, Akkamahadevi Auditorium, Chamarajapete, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s168.jpg",
+          "th": "images/shows/t168.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh027",
+      "play": "Chitte",
+      "date": "2023-01-31",
+      "v": "Kittur Rani Chennamma Residential School and College, Anekal",
+      "ph": [
+        {
+          "src": "images/shows/s169.jpg",
+          "th": "images/shows/t169.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh028",
+      "play": "Chitte",
+      "date": "2023-02-05",
+      "v": "Vijaya Karnataka Kannada Festival, Gnanajyothi Auditorium, Central College, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s170.jpg",
+          "th": "images/shows/t170.jpg"
+        },
+        {
+          "src": "images/shows/s171.jpg",
+          "th": "images/shows/t171.jpg"
+        },
+        {
+          "src": "images/shows/s172.jpg",
+          "th": "images/shows/t172.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh029",
+      "play": "Chitte",
+      "date": "2023-02-07",
+      "v": "Avva Auditorium, Bengaluru",
+      "o": "Chitte – Kappanna 75: Hale Beru Hosha Chiguru",
+      "ph": [
+        {
+          "src": "images/shows/s173.jpg",
+          "th": "images/shows/t173.jpg"
+        },
+        {
+          "src": "images/shows/s174.jpg",
+          "th": "images/shows/t174.jpg"
+        },
+        {
+          "src": "images/shows/s175.jpg",
+          "th": "images/shows/t175.jpg"
+        },
+        {
+          "src": "images/shows/s178.jpg",
+          "th": "images/shows/t178.jpg"
+        },
+        {
+          "src": "images/shows/s179.jpg",
+          "th": "images/shows/t179.jpg"
+        },
+        {
+          "src": "images/shows/s182.jpg",
+          "th": "images/shows/t182.jpg"
+        },
+        {
+          "src": "images/shows/s183.jpg",
+          "th": "images/shows/t183.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh030",
+      "play": "Chitte",
+      "date": "2023-02-14",
+      "v": "Kaajana Natakotsava, Ravindra Kalakshetra, J. C. Road, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s184.jpg",
+          "th": "images/shows/t184.jpg"
+        },
+        {
+          "src": "images/shows/s185.jpg",
+          "th": "images/shows/t185.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh031",
+      "play": "Chitte",
+      "date": "2023-02-17",
+      "v": "Sarvodaya National Public School, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s186.jpg",
+          "th": "images/shows/t186.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh032",
+      "play": "Chitte",
+      "date": "2023-02-25",
+      "v": "Palm Medios Resort, Whitefield, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s187.jpg",
+          "th": "images/shows/t187.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh033",
+      "play": "Akkai",
+      "date": "2022-05-10",
+      "v": "Kuvempu Auditorium, JKVK, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s188.jpg",
+          "th": "images/shows/t188.jpg"
+        },
+        {
+          "src": "images/shows/s189.jpg",
+          "th": "images/shows/t189.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh034",
+      "play": "Akkai",
+      "date": "2022-06-16",
+      "v": "Shantaveri Gopalagowda Auditorium, Tirthahalli",
+      "ph": [
+        {
+          "src": "images/shows/s190.jpg",
+          "th": "images/shows/t190.jpg"
+        },
+        {
+          "src": "images/shows/s191.jpg",
+          "th": "images/shows/t191.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh035",
+      "play": "Akkai",
+      "date": "2022-08-20",
+      "v": "Kirurangamandira, Kalamandira Campus, Mysuru",
+      "ph": [
+        {
+          "src": "images/shows/s192.jpg",
+          "th": "images/shows/t192.jpg"
+        },
+        {
+          "src": "images/shows/s193.jpg",
+          "th": "images/shows/t193.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh036",
+      "play": "Akkai",
+      "date": "2022-08-25",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s194.jpg",
+          "th": "images/shows/t194.jpg"
+        },
+        {
+          "src": "images/shows/s195.jpg",
+          "th": "images/shows/t195.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh037",
+      "play": "Akkai",
+      "date": "2022-09-24",
+      "v": "Karnataka High Court",
+      "ph": [
+        {
+          "src": "images/shows/s196.jpg",
+          "th": "images/shows/t196.jpg"
+        },
+        {
+          "src": "images/shows/s197.jpg",
+          "th": "images/shows/t197.jpg"
+        },
+        {
+          "src": "images/shows/s198.jpg",
+          "th": "images/shows/t198.jpg"
+        },
+        {
+          "src": "images/gallery/g86.jpg",
+          "th": "images/gallery/t86.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh038",
+      "play": "Chitte",
+      "date": "2023-04-10",
+      "v": "Rangachirantana Theatre Club, GFGC, Vijayanagar, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s200.jpg",
+          "th": "images/shows/t200.jpg"
+        },
+        {
+          "src": "images/shows/s201.jpg",
+          "th": "images/shows/t201.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh039",
+      "play": "Chitte",
+      "date": "2023-05-14",
+      "v": "Rangasampada, Lokmanya Rangamandira, Belagavi",
+      "ph": [
+        {
+          "src": "images/shows/s202.jpg",
+          "th": "images/shows/t202.jpg"
+        },
+        {
+          "src": "images/shows/s203.jpg",
+          "th": "images/shows/t203.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh040",
+      "play": "Chitte",
+      "date": "2023-05-28",
+      "v": "Mysore Association Auditorium, Mumbai",
+      "ph": [
+        {
+          "src": "images/shows/s204.jpg",
+          "th": "images/shows/t204.jpg"
+        },
+        {
+          "src": "images/shows/s205.jpg",
+          "th": "images/shows/t205.jpg"
+        },
+        {
+          "src": "images/shows/s206.jpg",
+          "th": "images/shows/t206.jpg"
+        },
+        {
+          "src": "images/shows/s207.jpg",
+          "th": "images/shows/t207.jpg"
+        },
+        {
+          "src": "images/shows/s208.jpg",
+          "th": "images/shows/t208.jpg"
+        },
+        {
+          "src": "images/shows/s209.jpg",
+          "th": "images/shows/t209.jpg"
+        },
+        {
+          "src": "images/shows/s210.jpg",
+          "th": "images/shows/t210.jpg"
+        },
+        {
+          "src": "images/shows/s211.jpg",
+          "th": "images/shows/t211.jpg"
+        },
+        {
+          "src": "images/shows/s212.jpg",
+          "th": "images/shows/t212.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh041",
+      "play": "Chitte",
+      "date": "2023-06-01",
+      "v": "Avva Auditorium, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s213.jpg",
+          "th": "images/shows/t213.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh042",
+      "play": "Chitte",
+      "date": "2023-06-01",
+      "v": "DD Chandana television recording",
+      "o": "Telecast session",
+      "ph": [
+        {
+          "src": "images/shows/s214.jpg",
+          "th": "images/shows/t214.jpg"
+        },
+        {
+          "src": "images/shows/s215.jpg",
+          "th": "images/shows/t215.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh043",
+      "play": "Chitte",
+      "date": "2023-06-25",
+      "v": "NSS Camp, Mallasandra",
+      "o": "Organized by GFGC Vijayanagar, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s216.jpg",
+          "th": "images/shows/t216.jpg"
+        },
+        {
+          "src": "images/shows/s217.jpg",
+          "th": "images/shows/t217.jpg"
+        },
+        {
+          "src": "images/shows/s218.jpg",
+          "th": "images/shows/t218.jpg"
+        },
+        {
+          "src": "images/shows/s219.jpg",
+          "th": "images/shows/t219.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh044",
+      "play": "Chitte",
+      "date": "2023-07-01",
+      "v": "Seshadripuram Academy of Business Studies, Kengeri, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s220.jpg",
+          "th": "images/shows/t220.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh045",
+      "play": "Chitte",
+      "date": "2023-07-03",
+      "v": "Sri Sai Mandir, Boranakanive",
+      "ph": [
+        {
+          "src": "images/shows/s221.jpg",
+          "th": "images/shows/t221.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh046",
+      "play": "Chitte",
+      "date": "2023-07-12",
+      "v": "Jawahar Navodaya Vidyalaya, Khandwa, Madhya Pradesh",
+      "ph": [
+        {
+          "src": "images/shows/s222.jpg",
+          "th": "images/shows/t222.jpg"
+        },
+        {
+          "src": "images/shows/s223.jpg",
+          "th": "images/shows/t223.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh047",
+      "play": "Chitte",
+      "date": "2023-07-14",
+      "v": "Jawahar Navodaya Vidyalaya, Manpur, Indore, Madhya Pradesh",
+      "ph": [
+        {
+          "src": "images/shows/s224.jpg",
+          "th": "images/shows/t224.jpg"
+        },
+        {
+          "src": "images/shows/s225.jpg",
+          "th": "images/shows/t225.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh048",
+      "play": "Chitte",
+      "date": "2023-07-17",
+      "v": "Jawahar Navodaya Vidyalaya, Mandaphiya, Rajasthan",
+      "ph": [
+        {
+          "src": "images/shows/s226.jpg",
+          "th": "images/shows/t226.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh049",
+      "play": "Chitte",
+      "date": "2023-08-05",
+      "v": "K. V. Subbanna Aptha Rangamandira, Banashankari, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s227.jpg",
+          "th": "images/shows/t227.jpg"
+        },
+        {
+          "src": "images/shows/s228.jpg",
+          "th": "images/shows/t228.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh050",
+      "play": "Chitte",
+      "date": "2023-09-29",
+      "v": "Reva University, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s229.jpg",
+          "th": "images/shows/t229.jpg"
+        },
+        {
+          "src": "images/shows/s230.jpg",
+          "th": "images/shows/t230.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh051",
+      "play": "Chitte",
+      "date": "2023-10-02",
+      "v": "Abhivyakti Balaga, Tumari, Sagar",
+      "ph": [
+        {
+          "src": "images/shows/s231.jpg",
+          "th": "images/shows/t231.jpg"
+        },
+        {
+          "src": "images/shows/s232.jpg",
+          "th": "images/shows/t232.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh052",
+      "play": "Chitte",
+      "date": "2023-10-25",
+      "v": "Minchulli, Hemangana, Kuppali",
+      "ph": [
+        {
+          "src": "images/shows/s233.jpg",
+          "th": "images/shows/t233.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh053",
+      "play": "Chitte",
+      "date": "2023-12-02",
+      "v": "Vikasana, Rotary Club, Sri Krishna Matha, Udupi",
+      "ph": [
+        {
+          "src": "images/shows/s234.jpg",
+          "th": "images/shows/t234.jpg"
+        },
+        {
+          "src": "images/shows/s235.jpg",
+          "th": "images/shows/t235.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh054",
+      "play": "Chitte",
+      "date": "2024-03-02",
+      "v": "Sharada Pratishthana, Ravindra Kalakshetra, J. C. Road, Bengaluru",
+      "o": "Chitte, 100th performance celebration",
+      "ph": [
+        {
+          "src": "images/shows/s236.jpg",
+          "th": "images/shows/t236.jpg"
+        },
+        {
+          "src": "images/gallery/g68.jpg",
+          "th": "images/gallery/t68.jpg"
+        },
+        {
+          "src": "images/shows/s238.jpg",
+          "th": "images/shows/t238.jpg"
+        },
+        {
+          "src": "images/shows/s239.jpg",
+          "th": "images/shows/t239.jpg"
+        },
+        {
+          "src": "images/shows/s240.jpg",
+          "th": "images/shows/t240.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh055",
+      "play": "Chitte",
+      "date": "2024-01-31",
+      "v": "Karnataka Bala Vikas Academy Kumuta, Kuppali",
+      "ph": []
+    },
+    {
+      "id": "sh056",
+      "play": "Chitte",
+      "date": "2024-02-18",
+      "v": "Navodaya Residential School, Kyarakoppa, Dharwad",
+      "ph": [
+        {
+          "src": "images/shows/s241.jpg",
+          "th": "images/shows/t241.jpg"
+        },
+        {
+          "src": "images/shows/s242.jpg",
+          "th": "images/shows/t242.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh057",
+      "play": "Chitte",
+      "date": "2024-02-18",
+      "v": "K.P.E.S College, Dharwad",
+      "ph": [
+        {
+          "src": "images/shows/s243.jpg",
+          "th": "images/shows/t243.jpg"
+        },
+        {
+          "src": "images/shows/s244.jpg",
+          "th": "images/shows/t244.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh058",
+      "play": "Chitte",
+      "date": "2024-02-17",
+      "v": "Bala Balaga School, Dharwad",
+      "ph": [
+        {
+          "src": "images/shows/s245.jpg",
+          "th": "images/shows/t245.jpg"
+        },
+        {
+          "src": "images/shows/s246.jpg",
+          "th": "images/shows/t246.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh059",
+      "play": "Chitte",
+      "date": "2024-02-18",
+      "v": "Pavan School, Dharwad",
+      "ph": [
+        {
+          "src": "images/shows/s247.jpg",
+          "th": "images/shows/t247.jpg"
+        },
+        {
+          "src": "images/shows/s248.jpg",
+          "th": "images/shows/t248.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh060",
+      "play": "Chitte",
+      "date": "2024-02-19",
+      "v": "University Public School, Dharwad",
+      "ph": [
+        {
+          "src": "images/shows/s251.jpg",
+          "th": "images/shows/t251.jpg"
+        },
+        {
+          "src": "images/shows/s252.jpg",
+          "th": "images/shows/t252.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh061",
+      "play": "Maatha",
+      "date": "2023-05-17",
+      "v": "Nani Rangamandira, Suchitra Film Society, Bengaluru",
+      "n": 1,
+      "ph": [
+        {
+          "src": "images/shows/s253.jpg",
+          "th": "images/shows/t253.jpg"
+        },
+        {
+          "src": "images/shows/s254.jpg",
+          "th": "images/shows/t254.jpg"
+        },
+        {
+          "src": "images/shows/s255.jpg",
+          "th": "images/shows/t255.jpg"
+        },
+        {
+          "src": "images/shows/s256.jpg",
+          "th": "images/shows/t256.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh062",
+      "play": "Maatha",
+      "date": "2023-05-18",
+      "v": "KLE Law College, Bengaluru",
+      "n": 2,
+      "ph": [
+        {
+          "src": "images/shows/s257.jpg",
+          "th": "images/shows/t257.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh063",
+      "play": "Maatha",
+      "date": "2023-05-20",
+      "v": "Durgadasa Open-Air Theatre, Mariyammanahalli",
+      "n": 3,
+      "ph": [
+        {
+          "src": "images/shows/s258.jpg",
+          "th": "images/shows/t258.jpg"
+        },
+        {
+          "src": "images/shows/s259.jpg",
+          "th": "images/shows/t259.jpg"
+        },
+        {
+          "src": "images/shows/s260.jpg",
+          "th": "images/shows/t260.jpg"
+        },
+        {
+          "src": "images/shows/s261.jpg",
+          "th": "images/shows/t261.jpg"
+        },
+        {
+          "src": "images/shows/s262.jpg",
+          "th": "images/shows/t262.jpg"
+        },
+        {
+          "src": "images/shows/s263.jpg",
+          "th": "images/shows/t263.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh064",
+      "play": "Maatha",
+      "date": "2023-05-20",
+      "v": "K. H. Kalasoudha, Hanumanthanagar, Bengaluru",
+      "n": 4,
+      "ph": [
+        {
+          "src": "images/shows/s264.jpg",
+          "th": "images/shows/t264.jpg"
+        },
+        {
+          "src": "images/shows/s265.jpg",
+          "th": "images/shows/t265.jpg"
+        },
+        {
+          "src": "images/shows/s266.jpg",
+          "th": "images/shows/t266.jpg"
+        },
+        {
+          "src": "images/shows/s267.jpg",
+          "th": "images/shows/t267.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh065",
+      "play": "Maatha",
+      "date": "2023-06-17",
+      "v": "Rangamancha, Koteel Ashok Pai Memorial College, Shivamogga",
+      "n": 5,
+      "ph": [
+        {
+          "src": "images/shows/s268.jpg",
+          "th": "images/shows/t268.jpg"
+        },
+        {
+          "src": "images/shows/s269.jpg",
+          "th": "images/shows/t269.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh066",
+      "play": "Maatha",
+      "date": "2023-06-17",
+      "v": "Kuvempu Rangamandira, Shivamogga",
+      "n": 6,
+      "ph": [
+        {
+          "src": "images/shows/s270.jpg",
+          "th": "images/shows/t270.jpg"
+        },
+        {
+          "src": "images/shows/s271.jpg",
+          "th": "images/shows/t271.jpg"
+        },
+        {
+          "src": "images/shows/s272.jpg",
+          "th": "images/shows/t272.jpg"
+        },
+        {
+          "src": "images/shows/s273.jpg",
+          "th": "images/shows/t273.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh067",
+      "play": "Maatha",
+      "date": "2023-06-26",
+      "v": "Maharani Lakshmi Ammanni College for Women, Malleshwaram, Bengaluru",
+      "n": 7,
+      "ph": [
+        {
+          "src": "images/shows/s274.jpg",
+          "th": "images/shows/t274.jpg"
+        },
+        {
+          "src": "images/shows/s275.jpg",
+          "th": "images/shows/t275.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh068",
+      "play": "Maatha",
+      "date": "2023-07-06",
+      "v": "Ravindra Kalakshetra, J. C. Road, Bengaluru",
+      "n": 8,
+      "ph": [
+        {
+          "src": "images/shows/s276.jpg",
+          "th": "images/shows/t276.jpg"
+        },
+        {
+          "src": "images/shows/s277.jpg",
+          "th": "images/shows/t277.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh069",
+      "play": "Maatha",
+      "date": "2023-07-13",
+      "v": "T. V. Raman Pai Convention Centre, Kodialbail, Mangaluru",
+      "n": 9,
+      "ph": [
+        {
+          "src": "images/shows/s278.jpg",
+          "th": "images/shows/t278.jpg"
+        },
+        {
+          "src": "images/shows/s279.jpg",
+          "th": "images/shows/t279.jpg"
+        },
+        {
+          "src": "images/shows/s280.jpg",
+          "th": "images/shows/t280.jpg"
+        },
+        {
+          "src": "images/shows/s281.jpg",
+          "th": "images/shows/t281.jpg"
+        },
+        {
+          "src": "images/gallery/g83.jpg",
+          "th": "images/gallery/t83.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh070",
+      "play": "Maatha",
+      "date": "2023-07-14",
+      "v": "Sawai Gandharva Hall, Deshpande Nagar, Hubballi",
+      "n": 10,
+      "ph": [
+        {
+          "src": "images/shows/s282.jpg",
+          "th": "images/shows/t282.jpg"
+        },
+        {
+          "src": "images/shows/s283.jpg",
+          "th": "images/shows/t283.jpg"
+        },
+        {
+          "src": "images/shows/s284.jpg",
+          "th": "images/shows/t284.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh071",
+      "play": "Maatha",
+      "date": "2023-08-13",
+      "v": "Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 11,
+      "ph": [
+        {
+          "src": "images/shows/s285.jpg",
+          "th": "images/shows/t285.jpg"
+        },
+        {
+          "src": "images/shows/s286.jpg",
+          "th": "images/shows/t286.jpg"
+        },
+        {
+          "src": "images/shows/s287.jpg",
+          "th": "images/shows/t287.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh072",
+      "play": "Maatha",
+      "date": "2023-09-03",
+      "v": "Ravindra Mantapa, MGM College, Udupi",
+      "n": 12,
+      "ph": [
+        {
+          "src": "images/shows/s288.jpg",
+          "th": "images/shows/t288.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh073",
+      "play": "Maatha",
+      "date": "2023-09-16",
+      "v": "Ravindra Kalakshetra, J. C. Road, Bengaluru",
+      "n": 13,
+      "ph": [
+        {
+          "src": "images/shows/s289.jpg",
+          "th": "images/shows/t289.jpg"
+        },
+        {
+          "src": "images/shows/s290.jpg",
+          "th": "images/shows/t290.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh074",
+      "play": "Maatha",
+      "date": "2023-09-29",
+      "v": "Adima Cultural Centre, Shivagange, Terahalli Betta, Kolar",
+      "n": 14,
+      "ph": [
+        {
+          "src": "images/shows/s291.jpg",
+          "th": "images/shows/t291.jpg"
+        },
+        {
+          "src": "images/shows/s292.jpg",
+          "th": "images/shows/t292.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh075",
+      "play": "Maatha",
+      "date": "2023-10-15",
+      "v": "Shri Chakrapuravasini Chakreshwari Jyotirvijyana Research Centre, Sukshetra, Ranna Belagali, Bagalkote",
+      "n": 15,
+      "ph": [
+        {
+          "src": "images/shows/s293.jpg",
+          "th": "images/shows/t293.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh076",
+      "play": "Maatha",
+      "date": "2023-10-15",
+      "v": "Dr. B. R. Ambedkar Bhavan, Bagalkote",
+      "n": 16,
+      "ph": [
+        {
+          "src": "images/shows/s294.jpg",
+          "th": "images/shows/t294.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh077",
+      "play": "Maatha",
+      "date": "2023-10-22",
+      "v": "Karnataka Sahitya Mandira, Lingampally, Hyderabad",
+      "n": 17,
+      "ph": [
+        {
+          "src": "images/shows/s295.jpg",
+          "th": "images/shows/t295.jpg"
+        },
+        {
+          "src": "images/shows/s296.jpg",
+          "th": "images/shows/t296.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh078",
+      "play": "Maatha",
+      "date": "2023-10-23",
+      "v": "Ravindra Bharathi, Telangana, Hyderabad",
+      "n": 18,
+      "ph": [
+        {
+          "src": "images/shows/s297.jpg",
+          "th": "images/shows/t297.jpg"
+        },
+        {
+          "src": "images/shows/s298.jpg",
+          "th": "images/shows/t298.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh079",
+      "play": "Maatha",
+      "date": "2023-10-31",
+      "v": "Ambigara Chowdaiah Community Hall, Hanchira Oni (Hale Bazar), Sindhanur",
+      "n": 19,
+      "ph": [
+        {
+          "src": "images/shows/s299.jpg",
+          "th": "images/shows/t299.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh080",
+      "play": "Maatha",
+      "date": "2023-11-16",
+      "v": "Yuvapatha, Jayanagar, Bengaluru",
+      "n": 20,
+      "ph": [
+        {
+          "src": "images/shows/s300.jpg",
+          "th": "images/shows/t300.jpg"
+        },
+        {
+          "src": "images/shows/s301.jpg",
+          "th": "images/shows/t301.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh081",
+      "play": "Maatha",
+      "date": "2024-02-13",
+      "v": "Ranga Shankara, R. K. Colony, J. P. Nagar, Bengaluru",
+      "n": 21,
+      "ph": [
+        {
+          "src": "images/shows/s302.jpg",
+          "th": "images/shows/t302.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh082",
+      "play": "Chitte",
+      "date": "2024-04-13",
+      "v": "Chinnara Mela, Rangayana, Mysuru",
+      "ph": [
+        {
+          "src": "images/shows/s303.jpg",
+          "th": "images/shows/t303.jpg"
+        },
+        {
+          "src": "images/shows/s304.jpg",
+          "th": "images/shows/t304.jpg"
+        },
+        {
+          "src": "images/shows/s305.jpg",
+          "th": "images/shows/t305.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh083",
+      "play": "Chitte",
+      "date": "2024-04-24",
+      "v": "Hejje Mela, Sarangaranga, Malur",
+      "ph": [
+        {
+          "src": "images/shows/s306.jpg",
+          "th": "images/shows/t306.jpg"
+        },
+        {
+          "src": "images/shows/s307.jpg",
+          "th": "images/shows/t307.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh084",
+      "play": "Chitte",
+      "date": "2024-11-22",
+      "v": "Abhimanch, National School of Drama (NSD), New Delhi",
+      "ph": [
+        {
+          "src": "images/shows/s308.jpg",
+          "th": "images/shows/t308.jpg"
+        },
+        {
+          "src": "images/shows/s309.jpg",
+          "th": "images/shows/t309.jpg"
+        },
+        {
+          "src": "images/shows/s312.jpg",
+          "th": "images/shows/t312.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh085",
+      "play": "Maatha",
+      "date": "2024-10-05",
+      "v": "B. V. Karanth Open-Air Theatre, Natkaduru, Mudradi, Udupi",
+      "n": 22,
+      "ph": [
+        {
+          "src": "images/shows/s313.jpg",
+          "th": "images/shows/t313.jpg"
+        },
+        {
+          "src": "images/shows/s314.jpg",
+          "th": "images/shows/t314.jpg"
+        },
+        {
+          "src": "images/shows/s317.jpg",
+          "th": "images/shows/t317.jpg"
+        },
+        {
+          "src": "images/shows/s318.jpg",
+          "th": "images/shows/t318.jpg"
+        },
+        {
+          "src": "images/shows/s319.jpg",
+          "th": "images/shows/t319.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh086",
+      "play": "Maatha",
+      "date": "2024-10-11",
+      "v": "Sri Kshetra Huliigi, Huliigi Taluk, Koppal",
+      "n": 23,
+      "ph": [
+        {
+          "src": "images/shows/s320.jpg",
+          "th": "images/shows/t320.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh087",
+      "play": "Maatha",
+      "date": "2024-11-22",
+      "v": "Abhimanch, National School of Drama (NSD), New Delhi",
+      "n": 24,
+      "ph": [
+        {
+          "src": "images/shows/s321.jpg",
+          "th": "images/shows/t321.jpg"
+        },
+        {
+          "src": "images/shows/s309.jpg",
+          "th": "images/shows/t309.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh088",
+      "play": "Maatha",
+      "date": "2025-02-26",
+      "v": "Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 25,
+      "ph": [
+        {
+          "src": "images/shows/s324.jpg",
+          "th": "images/shows/t324.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh089",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2024-07-08",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 1,
+      "o": "Premiere, organized by Kaajaana",
+      "ph": [
+        {
+          "src": "images/shows/s325.jpg",
+          "th": "images/shows/t325.jpg"
+        },
+        {
+          "src": "images/shows/s326.jpg",
+          "th": "images/shows/t326.jpg"
+        },
+        {
+          "src": "images/shows/s327.jpg",
+          "th": "images/shows/t327.jpg"
+        },
+        {
+          "src": "images/shows/s328.jpg",
+          "th": "images/shows/t328.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh090",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2024-08-15",
+      "v": "Dr. C. Ashwath Kalabhavana, N. R. Colony, Bengaluru",
+      "o": "As part of a memorial program dedicated to theatre director Mico Shivanna",
+      "ph": [
+        {
+          "src": "images/shows/s329.jpg",
+          "th": "images/shows/t329.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh091",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2024-09-15",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "o": "Organized by Kaajaana",
+      "ph": [
+        {
+          "src": "images/gallery/g50.jpg",
+          "th": "images/gallery/t50.jpg"
+        },
+        {
+          "src": "images/shows/s331.jpg",
+          "th": "images/shows/t331.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh092",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2024-09-26",
+      "v": "Ambedkar Bhavan, Vasanth Nagar, Bengaluru",
+      "o": "113th birth anniversary celebration of Thimmakka",
+      "ph": [
+        {
+          "src": "images/shows/s332.jpg",
+          "th": "images/shows/t332.jpg"
+        },
+        {
+          "src": "images/shows/s333.jpg",
+          "th": "images/shows/t333.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh093",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2024-11-07",
+      "v": "Yuvapatha Auditorium, Jayanagar, Bengaluru",
+      "o": "As part of the Kannada Rajyotsava 2024 program organized by the Inner Wheel Club of Bangalore Banashankari",
+      "ph": [
+        {
+          "src": "images/shows/s334.jpg",
+          "th": "images/shows/t334.jpg"
+        },
+        {
+          "src": "images/shows/s335.jpg",
+          "th": "images/shows/t335.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh094",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2024-12-14",
+      "v": "Belur",
+      "ph": [
+        {
+          "src": "images/shows/s336.jpg",
+          "th": "images/shows/t336.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh095",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2025-01-27",
+      "v": "Natak Bengaluru 25, Kalagrama, Mallathahalli, Bengaluru",
+      "o": "Organized by Kaajana",
+      "ph": [
+        {
+          "src": "images/shows/s337.jpg",
+          "th": "images/shows/t337.jpg"
+        },
+        {
+          "src": "images/shows/s338.jpg",
+          "th": "images/shows/t338.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh096",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2025-02-26",
+      "v": "Dr. Belur Raghunandan Natakotsava, held at Ravindra Kalakshetra, J. C. Road, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s339.jpg",
+          "th": "images/shows/t339.jpg"
+        },
+        {
+          "src": "images/shows/s340.jpg",
+          "th": "images/shows/t340.jpg"
+        },
+        {
+          "src": "images/shows/s341.jpg",
+          "th": "images/shows/t341.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh097",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2025-03-14",
+      "v": "Silicon City College, Girinagar, Bengaluru",
+      "o": "Organized by Alpha Arts Academy",
+      "ph": [
+        {
+          "src": "images/shows/s342.jpg",
+          "th": "images/shows/t342.jpg"
+        },
+        {
+          "src": "images/shows/s343.jpg",
+          "th": "images/shows/t343.jpg"
+        },
+        {
+          "src": "images/shows/s344.jpg",
+          "th": "images/shows/t344.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh098",
+      "play": "Adishakti",
+      "date": "2024-09-15",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 1,
+      "ph": [
+        {
+          "src": "images/gallery/g52.jpg",
+          "th": "images/gallery/t52.jpg"
+        },
+        {
+          "src": "images/shows/s346.jpg",
+          "th": "images/shows/t346.jpg"
+        },
+        {
+          "src": "images/shows/s347.jpg",
+          "th": "images/shows/t347.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh099",
+      "play": "Adishakti",
+      "date": "2024-09-28",
+      "v": "Suvarna Karnataka Rangotsava 50 festival, held at B. V. Karanth Open-Air Theatre, Natkaduru, Mudradi, Udupi",
+      "n": 2,
+      "ph": [
+        {
+          "src": "images/shows/s348.jpg",
+          "th": "images/shows/t348.jpg"
+        },
+        {
+          "src": "images/shows/s349.jpg",
+          "th": "images/shows/t349.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh100",
+      "play": "Adishakti",
+      "date": "2024-10-05",
+      "v": "Karnataka Sahitya Mandira, Lingampally, Hyderabad",
+      "n": 3,
+      "ph": [
+        {
+          "src": "images/shows/s350.jpg",
+          "th": "images/shows/t350.jpg"
+        },
+        {
+          "src": "images/shows/s351.jpg",
+          "th": "images/shows/t351.jpg"
+        },
+        {
+          "src": "images/shows/s352.jpg",
+          "th": "images/shows/t352.jpg"
+        },
+        {
+          "src": "images/shows/s353.jpg",
+          "th": "images/shows/t353.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh101",
+      "play": "Adishakti",
+      "date": "2024-10-10",
+      "v": "Lingsugur",
+      "n": 4,
+      "ph": [
+        {
+          "src": "images/shows/s354.jpg",
+          "th": "images/shows/t354.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh102",
+      "play": "Adishakti",
+      "date": "2025-02-27",
+      "v": "Dr. Belur Raghunandan Natakotsava, held at Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 5,
+      "ph": [
+        {
+          "src": "images/shows/s324.jpg",
+          "th": "images/shows/t324.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh103",
+      "play": "Panchavarne",
+      "date": "2024-10-30",
+      "v": "Malleshwaram Ladies Association",
+      "n": 1,
+      "o": "Premiere, organized by Kaajaana",
+      "ph": [
+        {
+          "src": "images/shows/s356.jpg",
+          "th": "images/shows/t356.jpg"
+        },
+        {
+          "src": "images/shows/s357.jpg",
+          "th": "images/shows/t357.jpg"
+        },
+        {
+          "src": "images/shows/s361.jpg",
+          "th": "images/shows/t361.jpg"
+        },
+        {
+          "src": "images/shows/s362.jpg",
+          "th": "images/shows/t362.jpg"
+        },
+        {
+          "src": "images/shows/s363.jpg",
+          "th": "images/shows/t363.jpg"
+        },
+        {
+          "src": "images/shows/s367.jpg",
+          "th": "images/shows/t367.jpg"
+        },
+        {
+          "src": "images/shows/s369.jpg",
+          "th": "images/shows/t369.jpg"
+        },
+        {
+          "src": "images/shows/s370.jpg",
+          "th": "images/shows/t370.jpg"
+        },
+        {
+          "src": "images/shows/s372.jpg",
+          "th": "images/shows/t372.jpg"
+        },
+        {
+          "src": "images/shows/s373.jpg",
+          "th": "images/shows/t373.jpg"
+        },
+        {
+          "src": "images/shows/s377.jpg",
+          "th": "images/shows/t377.jpg"
+        },
+        {
+          "src": "images/shows/s378.jpg",
+          "th": "images/shows/t378.jpg"
+        },
+        {
+          "src": "images/shows/s381.jpg",
+          "th": "images/shows/t381.jpg"
+        },
+        {
+          "src": "images/shows/s382.jpg",
+          "th": "images/shows/t382.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh104",
+      "play": "Panchavarne",
+      "date": "2025-02-24",
+      "v": "Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 2,
+      "ph": [
+        {
+          "src": "images/shows/s383.jpg",
+          "th": "images/shows/t383.jpg"
+        },
+        {
+          "src": "images/shows/s384.jpg",
+          "th": "images/shows/t384.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh105",
+      "play": "Panchavarne",
+      "date": "2025-02-26",
+      "v": "Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 3,
+      "o": "Dr. Belur Raghunandan Natakotsava, organized by Rangabaduku Trust",
+      "ph": [
+        {
+          "src": "images/shows/s385.jpg",
+          "th": "images/shows/t385.jpg"
+        },
+        {
+          "src": "images/shows/s324.jpg",
+          "th": "images/shows/t324.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh106",
+      "play": "Panchavarne",
+      "date": "2025-03-16",
+      "v": "Seva Sadan, Malleshwaram, Bengaluru",
+      "n": 4,
+      "ph": [
+        {
+          "src": "images/gallery/g51.jpg",
+          "th": "images/gallery/t51.jpg"
+        },
+        {
+          "src": "images/shows/s388.jpg",
+          "th": "images/shows/t388.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh107",
+      "play": "Panchavarne",
+      "date": "2025-03-18",
+      "v": "Sindhi College, Hebbal, Bengaluru",
+      "n": 5,
+      "o": "As part of the International Women’s Day 2025 celebrations",
+      "ph": [
+        {
+          "src": "images/shows/s389.jpg",
+          "th": "images/shows/t389.jpg"
+        },
+        {
+          "src": "images/shows/s390.jpg",
+          "th": "images/shows/t390.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh108",
+      "play": "Benkiroutu",
+      "date": "2024-12-01",
+      "v": "Ravindra Kalakshetra, Bengaluru",
+      "n": 1,
+      "ph": [
+        {
+          "src": "images/shows/s391.jpg",
+          "th": "images/shows/t391.jpg"
+        },
+        {
+          "src": "images/gallery/g54.jpg",
+          "th": "images/gallery/t54.jpg"
+        },
+        {
+          "src": "images/shows/s393.jpg",
+          "th": "images/shows/t393.jpg"
+        },
+        {
+          "src": "images/shows/s394.jpg",
+          "th": "images/shows/t394.jpg"
+        },
+        {
+          "src": "images/shows/s395.jpg",
+          "th": "images/shows/t395.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh109",
+      "play": "Novinallu Nakku Bidi",
+      "date": "2024-10-05",
+      "v": "Karnataka Sahitya Mandira, Hyderabad",
+      "o": "As part of the 89th Nadahabba Utsava 2024 celebrations",
+      "ph": [
+        {
+          "src": "images/shows/s350.jpg",
+          "th": "images/shows/t350.jpg"
+        },
+        {
+          "src": "images/shows/s397.jpg",
+          "th": "images/shows/t397.jpg"
+        },
+        {
+          "src": "images/shows/s398.jpg",
+          "th": "images/shows/t398.jpg"
+        },
+        {
+          "src": "images/shows/s399.jpg",
+          "th": "images/shows/t399.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh110",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2025-09-16",
+      "v": "Ravindra Bharathi, Hyderabad",
+      "o": "During the Kohinoor Theatre Carnival–2025, a national theatre festival organized by the Kohinoor Theatre Carnival team",
+      "ph": [
+        {
+          "src": "images/shows/s400.jpg",
+          "th": "images/shows/t400.jpg"
+        },
+        {
+          "src": "images/shows/s401.jpg",
+          "th": "images/shows/t401.jpg"
+        },
+        {
+          "src": "images/shows/s404.jpg",
+          "th": "images/shows/t404.jpg"
+        },
+        {
+          "src": "images/shows/s405.jpg",
+          "th": "images/shows/t405.jpg"
+        },
+        {
+          "src": "images/shows/s406.jpg",
+          "th": "images/shows/t406.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh111",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2025-12-30",
+      "v": "Kannada Kasturi Felicitation Programme held in Sullia, Shivamogga",
+      "ph": [
+        {
+          "src": "images/shows/s407.jpg",
+          "th": "images/shows/t407.jpg"
+        },
+        {
+          "src": "images/shows/s408.jpg",
+          "th": "images/shows/t408.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh112",
+      "play": "Saalu Maragala Taayi Timmakka",
+      "date": "2026-02-02",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "o": "During the 25th International Bharat Rang Mahotsav and Rangaparishe–2026 theatre festival",
+      "ph": [
+        {
+          "src": "images/shows/s409.jpg",
+          "th": "images/shows/t409.jpg"
+        },
+        {
+          "src": "images/shows/s410.jpg",
+          "th": "images/shows/t410.jpg"
+        },
+        {
+          "src": "images/shows/s411.jpg",
+          "th": "images/shows/t411.jpg"
+        },
+        {
+          "src": "images/shows/s412.jpg",
+          "th": "images/shows/t412.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh113",
+      "play": "Panchavarne",
+      "date": "2025-04-10",
+      "v": "Dharwad",
+      "n": 6,
+      "ph": [
+        {
+          "src": "images/shows/s413.jpg",
+          "th": "images/shows/t413.jpg"
+        },
+        {
+          "src": "images/shows/s414.jpg",
+          "th": "images/shows/t414.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh114",
+      "play": "Panchavarne",
+      "date": "2025-04-27",
+      "v": "Babburukamme Seva Samiti Auditorium, Bengaluru",
+      "n": 7,
+      "o": "As part of Samskruthi Sourabha–15, organized by Babburamma Seva Samiti",
+      "ph": [
+        {
+          "src": "images/shows/s415.jpg",
+          "th": "images/shows/t415.jpg"
+        },
+        {
+          "src": "images/shows/s416.jpg",
+          "th": "images/shows/t416.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh115",
+      "play": "Panchavarne",
+      "date": "2025-04-29",
+      "v": "Smt. Lalithamma Channabasappa Auditorium, SJR Women's Degree College, Rajajinagar, Bengaluru",
+      "n": 8,
+      "o": "As part of the State-Level Art and Cultural Festival",
+      "ph": [
+        {
+          "src": "images/shows/s417.jpg",
+          "th": "images/shows/t417.jpg"
+        },
+        {
+          "src": "images/shows/s418.jpg",
+          "th": "images/shows/t418.jpg"
+        },
+        {
+          "src": "images/shows/s419.jpg",
+          "th": "images/shows/t419.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh116",
+      "play": "Panchavarne",
+      "date": "2025-05-03",
+      "v": "Sheshadripuram Academy of Business Studies Auditorium, Kengeri, Bengaluru",
+      "n": 9,
+      "o": "Organized by Srushti Cultural Committee, Sheshadripuram",
+      "ph": [
+        {
+          "src": "images/shows/s422.jpg",
+          "th": "images/shows/t422.jpg"
+        },
+        {
+          "src": "images/shows/s423.jpg",
+          "th": "images/shows/t423.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh117",
+      "play": "Panchavarne",
+      "date": "2025-05-14",
+      "v": "Sheshadripuram College, Yelahanka, Bengaluru",
+      "n": 10,
+      "o": "Organized by the IQAC, the Department of Kannada, and Kalakusuma",
+      "ph": [
+        {
+          "src": "images/shows/s424.jpg",
+          "th": "images/shows/t424.jpg"
+        },
+        {
+          "src": "images/shows/s425.jpg",
+          "th": "images/shows/t425.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh118",
+      "play": "Panchavarne",
+      "date": "2025-05-24",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 11,
+      "o": "Organized by Stage Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s426.jpg",
+          "th": "images/shows/t426.jpg"
+        },
+        {
+          "src": "images/shows/s427.jpg",
+          "th": "images/shows/t427.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh119",
+      "play": "Panchavarne",
+      "date": "2025-05-27",
+      "v": "Sheshadripuram College, Sheshadripuram, Bengaluru",
+      "n": 12,
+      "o": "Organized by the Rangarashmi Theatre Group",
+      "ph": [
+        {
+          "src": "images/shows/s428.jpg",
+          "th": "images/shows/t428.jpg"
+        },
+        {
+          "src": "images/shows/s429.jpg",
+          "th": "images/shows/t429.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh120",
+      "play": "Panchavarne",
+      "date": "2025-06-14",
+      "v": "Sheshadripuram Pre-University College, Tumakuru",
+      "n": 13,
+      "o": "Organized by the Rangarashmi Theatre Group",
+      "ph": [
+        {
+          "src": "images/shows/s430.jpg",
+          "th": "images/shows/t430.jpg"
+        },
+        {
+          "src": "images/shows/s431.jpg",
+          "th": "images/shows/t431.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh121",
+      "play": "Panchavarne",
+      "date": "2025-07-29",
+      "v": "Sheshadripuram College, Mysuru",
+      "n": 14,
+      "o": "Under the auspices of the Garima – Women Empowerment Cell programme",
+      "ph": [
+        {
+          "src": "images/shows/s432.jpg",
+          "th": "images/shows/t432.jpg"
+        },
+        {
+          "src": "images/shows/s433.jpg",
+          "th": "images/shows/t433.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh122",
+      "play": "Panchavarne",
+      "date": "2026-03-30",
+      "v": "Nayana Auditorium, Kannada Bhavana, J.C. Road, Bengaluru",
+      "n": 15,
+      "o": "Organized by Parampara Cultural Foundation",
+      "ph": [
+        {
+          "src": "images/shows/s434.jpg",
+          "th": "images/shows/t434.jpg"
+        },
+        {
+          "src": "images/shows/s435.jpg",
+          "th": "images/shows/t435.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh123",
+      "play": "Vrushali",
+      "date": "2025-10-13",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 1,
+      "ph": [
+        {
+          "src": "images/shows/s436.jpg",
+          "th": "images/shows/t436.jpg"
+        },
+        {
+          "src": "images/shows/s437.jpg",
+          "th": "images/shows/t437.jpg"
+        },
+        {
+          "src": "images/shows/s438.jpg",
+          "th": "images/shows/t438.jpg"
+        },
+        {
+          "src": "images/gallery/g56.jpg",
+          "th": "images/gallery/t56.jpg"
+        },
+        {
+          "src": "images/shows/s439.jpg",
+          "th": "images/shows/t439.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh124",
+      "play": "Vrushali",
+      "date": "2025-11-16",
+      "v": "Nadoja Dr. Patil Puttappa Sabhavana, Dharwad",
+      "n": 2,
+      "o": "As part of the Karnataka Vidyavardhaka Sangha Dharwad – 10-Day Theatre Festival 2025",
+      "ph": [
+        {
+          "src": "images/shows/s440.jpg",
+          "th": "images/shows/t440.jpg"
+        },
+        {
+          "src": "images/shows/s441.jpg",
+          "th": "images/shows/t441.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh125",
+      "play": "Vrushali",
+      "date": "2025-12-28",
+      "v": "Rangayana, Shivamogga",
+      "n": 3,
+      "o": "Organized by Namma Halli Theatre",
+      "ph": [
+        {
+          "src": "images/shows/s442.jpg",
+          "th": "images/shows/t442.jpg"
+        },
+        {
+          "src": "images/shows/s443.jpg",
+          "th": "images/shows/t443.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh126",
+      "play": "Nagasampige",
+      "date": "2026-01-25",
+      "v": "K.E.A. Prabhat Rangamandira, Basaveshwaranagar, Bengaluru",
+      "n": 1,
+      "ph": [
+        {
+          "src": "images/gallery/g55.jpg",
+          "th": "images/gallery/t55.jpg"
+        },
+        {
+          "src": "images/shows/s445.jpg",
+          "th": "images/shows/t445.jpg"
+        },
+        {
+          "src": "images/shows/s446.jpg",
+          "th": "images/shows/t446.jpg"
+        },
+        {
+          "src": "images/shows/s447.jpg",
+          "th": "images/shows/t447.jpg"
+        },
+        {
+          "src": "images/shows/s448.jpg",
+          "th": "images/shows/t448.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh127",
+      "play": "Nagasampige",
+      "date": "2026-02-04",
+      "v": "Government Boys' Pre-University College, Channapatna",
+      "n": 2,
+      "ph": [
+        {
+          "src": "images/shows/s449.jpg",
+          "th": "images/shows/t449.jpg"
+        },
+        {
+          "src": "images/shows/s450.jpg",
+          "th": "images/shows/t450.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh128",
+      "play": "Maatha",
+      "date": "2025-05-22",
+      "v": "Wadia Hall, Azim Premji University, Basavanagudi, Bengaluru",
+      "n": 26,
+      "ph": [
+        {
+          "src": "images/shows/s451.jpg",
+          "th": "images/shows/t451.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh129",
+      "play": "Maatha",
+      "date": "2025-05-24",
+      "v": "Sri Amareshwara Matha, Kotekal, Guledagudda",
+      "n": 27,
+      "ph": [
+        {
+          "src": "images/shows/s452.jpg",
+          "th": "images/shows/t452.jpg"
+        },
+        {
+          "src": "images/shows/s453.jpg",
+          "th": "images/shows/t453.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh130",
+      "play": "Maatha",
+      "date": "2025-05-25",
+      "v": "Madhurakhandi",
+      "n": 28,
+      "o": "During the Appana Nenapu programme, organized by the Appa Pratishthana",
+      "ph": [
+        {
+          "src": "images/shows/s454.jpg",
+          "th": "images/shows/t454.jpg"
+        },
+        {
+          "src": "images/shows/s455.jpg",
+          "th": "images/shows/t455.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh131",
+      "play": "Maatha",
+      "date": "2025-11-16",
+      "v": "Naani Rangamandira, Suchitra Film Society, Bengaluru",
+      "n": 29,
+      "o": "Presented by Stage Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s456.jpg",
+          "th": "images/shows/t456.jpg"
+        },
+        {
+          "src": "images/shows/s457.jpg",
+          "th": "images/shows/t457.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh132",
+      "play": "Chitte",
+      "date": "2025-04-04",
+      "v": "Indian Heritage Academy, Koramangala, Bengaluru",
+      "o": "In association with Azim Premji University",
+      "ph": []
+    },
+    {
+      "id": "sh133",
+      "play": "Chitte",
+      "date": "2025-07-25",
+      "v": "Mariyapura",
+      "ph": []
+    },
+    {
+      "id": "sh134",
+      "play": "Chitte",
+      "date": "2025-11-02",
+      "v": "Naani Angala, Suchitra Film Society, Bengaluru",
+      "ph": [
+        {
+          "src": "images/shows/s458.jpg",
+          "th": "images/shows/t458.jpg"
+        },
+        {
+          "src": "images/shows/s459.jpg",
+          "th": "images/shows/t459.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh135",
+      "play": "Chitte",
+      "date": "2025-12-07",
+      "v": "Kavi Shaila, Kuppalli",
+      "o": "As part of the Kaajaana Kaavya, Theatre and Cinema Workshop–10, organized by the Kaajaana Theatre Group",
+      "ph": [
+        {
+          "src": "images/shows/s460.jpg",
+          "th": "images/shows/t460.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh136",
+      "play": "Chitte",
+      "date": "2025-12-09",
+      "v": "Kuvempu Rangamandira, Shivamogga",
+      "o": "As part of the Chiguru–2025 programme, organized in collaboration with the Department of Kannada and Culture, Shivamogga",
+      "ph": [
+        {
+          "src": "images/shows/s461.jpg",
+          "th": "images/shows/t461.jpg"
+        },
+        {
+          "src": "images/shows/s462.jpg",
+          "th": "images/shows/t462.jpg"
+        },
+        {
+          "src": "images/shows/s463.jpg",
+          "th": "images/shows/t463.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh137",
+      "play": "Chitte",
+      "date": "2026-02-26",
+      "v": "Sir Puttanna Chetty Town Hall, J. C. Road, Bengaluru",
+      "ph": []
+    },
+    {
+      "id": "sh138",
+      "play": "",
+      "date": "2025-07-22",
+      "v": "Mount Carmel College",
+      "end": "2025-08-05",
+      "o": "Fifteen-day acting workshop for students",
+      "ph": [
+        {
+          "src": "images/shows/s464.jpg",
+          "th": "images/shows/t464.jpg"
+        },
+        {
+          "src": "images/shows/s465.jpg",
+          "th": "images/shows/t465.jpg"
+        },
+        {
+          "src": "images/shows/s466.jpg",
+          "th": "images/shows/t466.jpg"
+        },
+        {
+          "src": "images/shows/s470.jpg",
+          "th": "images/shows/t470.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh139",
+      "play": "",
+      "date": "2026-01-05",
+      "v": "Government Model Primary School, Mallathahalli",
+      "end": "2026-01-07",
+      "o": "Three-day acting workshop for students",
+      "ph": [
+        {
+          "src": "images/shows/s471.jpg",
+          "th": "images/shows/t471.jpg"
+        },
+        {
+          "src": "images/shows/s472.jpg",
+          "th": "images/shows/t472.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh140",
+      "play": "",
+      "date": "2026-02-23",
+      "v": "Government First Grade College, Rangachirantana",
+      "end": "2026-03-11",
+      "o": "Fifteen-day acting workshop for students",
+      "ph": [
+        {
+          "src": "images/shows/s473.jpg",
+          "th": "images/shows/t473.jpg"
+        },
+        {
+          "src": "images/shows/s474.jpg",
+          "th": "images/shows/t474.jpg"
+        },
+        {
+          "src": "images/shows/s475.jpg",
+          "th": "images/shows/t475.jpg"
+        },
+        {
+          "src": "images/shows/s476.jpg",
+          "th": "images/shows/t476.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh141",
+      "play": "",
+      "date": "2026-03-28",
+      "v": "PM SHRI School, Jawahar Navodaya Vidyalaya, Pandhana, Khandwa, Madhya Pradesh",
+      "end": "2026-03-30",
+      "o": "Three-day theatre acting workshop for children",
+      "ph": [
+        {
+          "src": "images/shows/s477.jpg",
+          "th": "images/shows/t477.jpg"
+        },
+        {
+          "src": "images/shows/s478.jpg",
+          "th": "images/shows/t478.jpg"
+        },
+        {
+          "src": "images/shows/s479.jpg",
+          "th": "images/shows/t479.jpg"
+        },
+        {
+          "src": "images/shows/s480.jpg",
+          "th": "images/shows/t480.jpg"
+        },
+        {
+          "src": "images/shows/s481.jpg",
+          "th": "images/shows/t481.jpg"
+        },
+        {
+          "src": "images/shows/s482.jpg",
+          "th": "images/shows/t482.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh142",
+      "play": "Panchavarne",
+      "date": "2026-05-02",
+      "v": "District Kannada Bhavana, Tumakuru",
+      "n": 16,
+      "o": "As part of a programme organized by the Zen Team",
+      "ph": [
+        {
+          "src": "images/shows/s486.jpg",
+          "th": "images/shows/t486.jpg"
+        },
+        {
+          "src": "images/shows/s487.jpg",
+          "th": "images/shows/t487.jpg"
+        },
+        {
+          "src": "images/shows/s488.jpg",
+          "th": "images/shows/t488.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh143",
+      "play": "Panchavarne",
+      "date": "2026-05-23",
+      "v": "Sri Rama Vittala Sabhabhavana, Sri Pejavara Adhokshaja Matha, Udupi",
+      "n": 17,
+      "o": "As part of the Nudisambhrama '26 State-Level Fourth Annual Conference",
+      "ph": [
+        {
+          "src": "images/shows/s489.jpg",
+          "th": "images/shows/t489.jpg"
+        },
+        {
+          "src": "images/shows/s490.jpg",
+          "th": "images/shows/t490.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh144",
+      "play": "Panchavarne",
+      "date": "2026-06-22",
+      "v": "Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 18,
+      "o": "During the book release programme of Sharmishte, organized by the Rangachandira Theatre Group",
+      "ph": [
+        {
+          "src": "images/shows/s491.jpg",
+          "th": "images/shows/t491.jpg"
+        },
+        {
+          "src": "images/shows/s492.jpg",
+          "th": "images/shows/t492.jpg"
+        },
+        {
+          "src": "images/shows/s493.jpg",
+          "th": "images/shows/t493.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh145",
+      "play": "Nagasampige",
+      "date": "2026-04-22",
+      "v": "Yuvapatha Auditorium, Jayanagar, Bengaluru",
+      "n": 3,
+      "o": "As part of the Rangasathe State-Level Theatre Competition",
+      "ph": [
+        {
+          "src": "images/shows/s494.jpg",
+          "th": "images/shows/t494.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh146",
+      "play": "Nagasampige",
+      "date": "2026-04-30",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 4,
+      "o": "As part of the Kaajaana Theatre Festival",
+      "ph": [
+        {
+          "src": "images/shows/s495.jpg",
+          "th": "images/shows/t495.jpg"
+        },
+        {
+          "src": "images/gallery/g40.jpg",
+          "th": "images/gallery/t40.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh147",
+      "play": "Maatha",
+      "date": "2026-06-22",
+      "v": "Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 30,
+      "o": "During the book release programme of Sharmishte, organized by the Rangachandira Theatre Group",
+      "ph": [
+        {
+          "src": "images/shows/s491.jpg",
+          "th": "images/shows/t491.jpg"
+        },
+        {
+          "src": "images/shows/s497.jpg",
+          "th": "images/shows/t497.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh148",
+      "play": "Chitte",
+      "date": "2026-06-20",
+      "v": "Hasanamba Kalakshetra, Hassan",
+      "o": "As part of the Gokula Theatre Festival",
+      "ph": [
+        {
+          "src": "images/shows/s498.jpg",
+          "th": "images/shows/t498.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh149",
+      "play": "Panchagavya",
+      "date": "2025-05-28",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 1,
+      "o": "By the Kaajaana Theatre Group, setting an Asia Book of Records achievement",
+      "ph": [
+        {
+          "src": "images/shows/s499.jpg",
+          "th": "images/shows/t499.jpg"
+        },
+        {
+          "src": "images/shows/s500.jpg",
+          "th": "images/shows/t500.jpg"
+        },
+        {
+          "src": "images/gallery/g53.jpg",
+          "th": "images/gallery/t53.jpg"
+        },
+        {
+          "src": "images/shows/s505.jpg",
+          "th": "images/shows/t505.jpg"
+        },
+        {
+          "src": "images/shows/s506.jpg",
+          "th": "images/shows/t506.jpg"
+        },
+        {
+          "src": "images/shows/s507.jpg",
+          "th": "images/shows/t507.jpg"
+        },
+        {
+          "src": "images/shows/s508.jpg",
+          "th": "images/shows/t508.jpg"
+        },
+        {
+          "src": "images/shows/s509.jpg",
+          "th": "images/shows/t509.jpg"
+        },
+        {
+          "src": "images/shows/s510.jpg",
+          "th": "images/shows/t510.jpg"
+        },
+        {
+          "src": "images/shows/s512.jpg",
+          "th": "images/shows/t512.jpg"
+        },
+        {
+          "src": "images/shows/s514.jpg",
+          "th": "images/shows/t514.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh150",
+      "play": "Panchagavya",
+      "date": "2025-06-16",
+      "v": "Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 2,
+      "o": "During the Nudi Ranga Namana programme in honour of Smt. Theresamma D'Souza, organized by Rangabaduku Trust",
+      "ph": [
+        {
+          "src": "images/shows/s517.jpg",
+          "th": "images/shows/t517.jpg"
+        },
+        {
+          "src": "images/shows/s518.jpg",
+          "th": "images/shows/t518.jpg"
+        },
+        {
+          "src": "images/shows/s519.jpg",
+          "th": "images/shows/t519.jpg"
+        },
+        {
+          "src": "images/shows/s520.jpg",
+          "th": "images/shows/t520.jpg"
+        },
+        {
+          "src": "images/shows/s521.jpg",
+          "th": "images/shows/t521.jpg"
+        },
+        {
+          "src": "images/shows/s522.jpg",
+          "th": "images/shows/t522.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh151",
+      "play": "Panchagavya",
+      "date": "2025-07-05",
+      "v": "Kirurangamandira, Kalamandira Campus, Mysuru",
+      "n": 3,
+      "o": "During the Rangachandira and CGK 75 – Monthly Memorial programme, organized by the G.P.I.E.R. Theatre Group",
+      "ph": [
+        {
+          "src": "images/shows/s523.jpg",
+          "th": "images/shows/t523.jpg"
+        },
+        {
+          "src": "images/shows/s524.jpg",
+          "th": "images/shows/t524.jpg"
+        },
+        {
+          "src": "images/shows/s525.jpg",
+          "th": "images/shows/t525.jpg"
+        },
+        {
+          "src": "images/shows/s526.jpg",
+          "th": "images/shows/t526.jpg"
+        },
+        {
+          "src": "images/shows/s527.jpg",
+          "th": "images/shows/t527.jpg"
+        },
+        {
+          "src": "images/shows/s528.jpg",
+          "th": "images/shows/t528.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh152",
+      "play": "Panchagavya",
+      "date": "2025-08-05",
+      "v": "Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 4,
+      "o": "As part of the Pada – Three-Day Mythological Theatre Festival",
+      "ph": [
+        {
+          "src": "images/shows/s529.jpg",
+          "th": "images/shows/t529.jpg"
+        },
+        {
+          "src": "images/shows/s530.jpg",
+          "th": "images/shows/t530.jpg"
+        },
+        {
+          "src": "images/shows/s531.jpg",
+          "th": "images/shows/t531.jpg"
+        },
+        {
+          "src": "images/shows/s532.jpg",
+          "th": "images/shows/t532.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh153",
+      "play": "Panchagavya",
+      "date": "2025-08-23",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 5,
+      "o": "As part of the 12th Anniversary celebrations of Pravara Theatre",
+      "ph": [
+        {
+          "src": "images/shows/s533.jpg",
+          "th": "images/shows/t533.jpg"
+        },
+        {
+          "src": "images/shows/s534.jpg",
+          "th": "images/shows/t534.jpg"
+        },
+        {
+          "src": "images/shows/s535.jpg",
+          "th": "images/shows/t535.jpg"
+        },
+        {
+          "src": "images/shows/s536.jpg",
+          "th": "images/shows/t536.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh154",
+      "play": "Panchagavya",
+      "date": "2025-11-29",
+      "v": "BSK 2nd Stage, Bengaluru",
+      "n": 6,
+      "o": "Organized by the U3A–India Team",
+      "ph": [
+        {
+          "src": "images/shows/s537.jpg",
+          "th": "images/shows/t537.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh155",
+      "play": "Panchagavya",
+      "date": "2025-12-31",
+      "v": "A. S. Vijayakumar Auditorium, C.A. Bank, Sullia, Shivamogga",
+      "n": 7,
+      "ph": [
+        {
+          "src": "images/shows/s538.jpg",
+          "th": "images/shows/t538.jpg"
+        },
+        {
+          "src": "images/shows/s539.jpg",
+          "th": "images/shows/t539.jpg"
+        },
+        {
+          "src": "images/shows/s540.jpg",
+          "th": "images/shows/t540.jpg"
+        },
+        {
+          "src": "images/shows/s541.jpg",
+          "th": "images/shows/t541.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh156",
+      "play": "Panchagavya",
+      "date": "2026-03-27",
+      "v": "Lokamanya Rangamandira, Belagavi",
+      "n": 8,
+      "o": "During the World Theatre Day celebration organized by the Rangasampada Theatre",
+      "ph": [
+        {
+          "src": "images/shows/s542.jpg",
+          "th": "images/shows/t542.jpg"
+        },
+        {
+          "src": "images/shows/s543.jpg",
+          "th": "images/shows/t543.jpg"
+        },
+        {
+          "src": "images/shows/s546.jpg",
+          "th": "images/shows/t546.jpg"
+        },
+        {
+          "src": "images/shows/s547.jpg",
+          "th": "images/shows/t547.jpg"
+        },
+        {
+          "src": "images/shows/s548.jpg",
+          "th": "images/shows/t548.jpg"
+        },
+        {
+          "src": "images/shows/s549.jpg",
+          "th": "images/shows/t549.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh157",
+      "play": "Panchagavya",
+      "date": "2026-03-29",
+      "v": "PM SHRI School, Jawahar Navodaya Vidyalaya, Pandhana, Khandwa, Madhya Pradesh",
+      "n": 9,
+      "ph": [
+        {
+          "src": "images/shows/s550.jpg",
+          "th": "images/shows/t550.jpg"
+        },
+        {
+          "src": "images/shows/s551.jpg",
+          "th": "images/shows/t551.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh158",
+      "play": "Panchagavya",
+      "date": "2026-04-01",
+      "v": "PM SHRI School, Jawahar Navodaya Vidyalaya, Tewa, Kaushambi, Uttar Pradesh",
+      "n": 10,
+      "ph": [
+        {
+          "src": "images/shows/s552.jpg",
+          "th": "images/shows/t552.jpg"
+        },
+        {
+          "src": "images/shows/s553.jpg",
+          "th": "images/shows/t553.jpg"
+        },
+        {
+          "src": "images/shows/s554.jpg",
+          "th": "images/shows/t554.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh159",
+      "play": "Panchagavya",
+      "date": "2026-04-30",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 11,
+      "o": "As part of the Kaajaana Theatre Festival",
+      "ph": [
+        {
+          "src": "images/gallery/g40.jpg",
+          "th": "images/gallery/t40.jpg"
+        },
+        {
+          "src": "images/shows/s555.jpg",
+          "th": "images/shows/t555.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh160",
+      "play": "Panchagavya",
+      "date": "2026-06-21",
+      "v": "Hasanamba Kalakshetra, Hassan",
+      "n": 12,
+      "o": "As part of the Belur Gokulotsava Festival",
+      "ph": [
+        {
+          "src": "images/shows/s498.jpg",
+          "th": "images/shows/t498.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh161",
+      "play": "Panchagavya",
+      "date": "2026-06-28",
+      "v": "Bayalu Rangamandira, Madhurakhandi, Bagalkote",
+      "n": 13,
+      "o": "As part of the Appa Theatre Festival 2026",
+      "ph": [
+        {
+          "src": "images/shows/s556.jpg",
+          "th": "images/shows/t556.jpg"
+        },
+        {
+          "src": "images/shows/s557.jpg",
+          "th": "images/shows/t557.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh162",
+      "play": "Panchagavya",
+      "date": "2026-06-29",
+      "v": "Open-Air Kumar Gandharva Kalamandira, Belagavi",
+      "n": 14,
+      "o": "Presented by the Kaajaana Theatre Group",
+      "ph": [
+        {
+          "src": "images/shows/s558.jpg",
+          "th": "images/shows/t558.jpg"
+        },
+        {
+          "src": "images/shows/s559.jpg",
+          "th": "images/shows/t559.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh163",
+      "play": "Doll House",
+      "date": "2026-06-18",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 1,
+      "o": "During the Kaajaanada Koogu programme organized by the Kaajaana Theatre Group",
+      "ph": [
+        {
+          "src": "images/shows/s560.jpg",
+          "th": "images/shows/t560.jpg"
+        },
+        {
+          "src": "images/gallery/g91.jpg",
+          "th": "images/gallery/t91.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh164",
+      "play": "Doll House",
+      "date": "2026-06-22",
+      "v": "Nayana Auditorium, Kannada Bhavana, J. C. Road, Bengaluru",
+      "n": 2,
+      "o": "During the book release programme of Sharmishte, organized by the Rangachandira Theatre Group",
+      "ph": [
+        {
+          "src": "images/shows/s491.jpg",
+          "th": "images/shows/t491.jpg"
+        },
+        {
+          "src": "images/shows/s563.jpg",
+          "th": "images/shows/t563.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sh165",
+      "play": "Darpana Sundari",
+      "date": "2026-06-18",
+      "v": "Kalagrama, Mallathahalli, Bengaluru",
+      "n": 1,
+      "o": "During the Kaajaanada Koogu programme organized by the Kaajaana Theatre Group",
+      "ph": [
+        {
+          "src": "images/gallery/g57.jpg",
+          "th": "images/gallery/t57.jpg"
+        },
+        {
+          "src": "images/shows/s565.jpg",
+          "th": "images/shows/t565.jpg"
+        },
+        {
+          "src": "images/shows/s566.jpg",
+          "th": "images/shows/t566.jpg"
+        }
+      ]
+    }
+  ],
+  "shownames": [
+    {
+      "en": "Benkiroutu",
+      "kn": "ಬೆಂಕಿರೂಟು"
+    },
+    {
+      "en": "Novinallu Nakku Bidi",
+      "kn": "ನೋವಿನಲ್ಲೂ ನಕ್ಕು ಬಿಡಿ"
     }
   ]
 }
