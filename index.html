@@ -914,6 +914,10 @@ html[data-lang="kn"] .cd b{font-family:'Baloo Tamma 2',sans-serif}
 .cd small{font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,236,205,.75)}
 html[data-lang="kn"] .cd small{letter-spacing:0; text-transform:none; font-size:12.5px}
 .cd.is-live{display:block}
+.cd .nowday{display:block; margin-top:6px; font-size:13.5px; font-weight:500; color:rgba(255,236,205,.82); text-align:center}
+.k-tk-bot .cd.is-live{flex-direction:column; align-items:center}
+.cd.is-live .nowpill{animation:kLiveGlow 2.6s ease-in-out infinite}
+@keyframes kLiveGlow{0%,100%{box-shadow:0 0 0 0 rgba(255,86,86,0)}50%{box-shadow:0 0 22px 2px rgba(255,86,86,.28)}}
 .cd .nowpill{display:inline-flex; align-items:center; gap:10px; min-width:0; padding:11px 20px; border-radius:99px; background:rgba(255,86,86,.14); border:1px solid rgba(255,120,120,.5); font-weight:700; font-size:17px; color:#fff}
 
 .k-venue{display:flex; align-items:center; flex-wrap:wrap; gap:10px 14px; margin-top:22px; font-size:19px; font-weight:600}
@@ -2592,7 +2596,10 @@ const KUI = {
   'k.togo':   {kn:'ದಿನ ಬಾಕಿ', en:'days to go'},
   'k.togo1':  {kn:'ದಿನ ಬಾಕಿ', en:'day to go'},
   'k.hours':  {kn:'ಕೆಲವೇ ಗಂಟೆಗಳಲ್ಲಿ', en:'Starts in hours'},
-  'k.live':   {kn:'ಈಗ ನಡೆಯುತ್ತಿದೆ', en:'Happening now'},
+  'k.live':   {kn:'ತೆರೆ ಸರಿದಿದೆ!', en:'The curtain is up!'},
+  'k.liveEb': {kn:'ಈಗ ನಡೆಯುತ್ತಿದೆ', en:'Live now'},
+  'k.liveB':  {kn:'ಈಗ', en:'LIVE'},
+  'k.liveDay':{kn:'{b} ದಿನಗಳಲ್ಲಿ {a}ನೇ ದಿನ · ಬನ್ನಿ ಜೊತೆಯಾಗಿ', en:'Day {a} of {b} · Come, be part of it'},
   'k.d':{kn:'ದಿನ', en:'Days'}, 'k.h':{kn:'ಗಂಟೆ', en:'Hours'}, 'k.m':{kn:'ನಿಮಿಷ', en:'Min'}, 'k.s':{kn:'ಸೆಕೆಂಡ್', en:'Sec'},
   'k.call':   {kn:'ಕರೆ ಮಾಡಿ', en:'Call'},
   'k.reg':    {kn:'ಈಗಲೇ ನೋಂದಣಿ ಮಾಡಿ', en:'Register now'},
@@ -2637,7 +2644,7 @@ function kChipText(){
 }
 function kCdHTML(){
   const s = kState();
-  if (s.st === 'live') return `<div class="cd is-live" data-st="live"><span class="nowpill"><i class="livedot"></i>${esc(kt('k.live'))}</span></div>`;
+  if (s.st === 'live') return `<div class="cd is-live" data-st="live"><span class="nowpill"><i class="livedot"></i>${esc(kt('k.live'))}</span><span class="nowday" data-nowday></span></div>`;
   if (isNaN(s.ms)) return '';
   return `<div class="cd" data-st="soon" role="timer" aria-label="${esc(kChipText())}">` +
     ['d','h','m','s'].map(u => `<div><b data-cd="${u}">00</b><small>${esc(kt('k.' + u))}</small></div>`).join('') + `</div>`;
@@ -2646,9 +2653,15 @@ function kTick(){
   if (!KAM) return;
   const s = kState();
   if (s.st === 'over'){ paintKammata(); return; }
+  if (kTick.st !== s.st){ paintKammata(); return; }
   document.querySelectorAll('.cdwrap').forEach(w => {
     const cur = w.firstElementChild;
     if (!cur || cur.dataset.st !== s.st) w.innerHTML = kCdHTML();
+    if (s.st === 'live'){
+      const wn = kWin(), a = Math.min(Math.floor((Date.now() - wn.s) / MS_DAY) + 1, Math.round((wn.e - wn.s) / MS_DAY)), b = Math.round((wn.e - wn.s) / MS_DAY);
+      const line = kt('k.liveDay').replace('{a}', n(a)).replace('{b}', n(b));
+      w.querySelectorAll('[data-nowday]').forEach(x => { if (x.textContent !== line) x.textContent = line; });
+    }
     if (s.st === 'soon' && !isNaN(s.ms)){
       const ms = s.ms, v = {d:Math.floor(ms / MS_DAY), h:Math.floor(ms / 36e5) % 24, m:Math.floor(ms / 6e4) % 60, s:Math.floor(ms / 1e3) % 60};
       w.querySelectorAll('[data-cd]').forEach(b => { const x = v[b.dataset.cd]; b.textContent = n(b.dataset.cd === 'd' ? x : String(x).padStart(2, '0')); });
@@ -2701,6 +2714,8 @@ function paintKammata(){
   const on = kOn();
   ['kstrip','kammata','navK'].forEach(id => { const x = document.getElementById(id); if (x) x.hidden = !on; });
   if (!on){ if (STORY.open) closeStory(); return; }
+  kTick.st = kState().st;
+  const isLive = kTick.st === 'live';
   const K = KAM, P = kUrl(), yr = n(K.year || '');
   const title = [L(K.title), yr].filter(Boolean).join(' ');
   const dates = kTxt(K.dates), venue = L(K.venue) || '';
@@ -2708,7 +2723,7 @@ function paintKammata(){
   // strip
   document.getElementById('kOpen').innerHTML =
     `<span class="kring"><i${P ? ` style="background-image:${kCss(P)}"` : ''}></i></span>` +
-    `<span class="ktxt"><span class="kl1"><b class="knew">${esc(kt('k.new'))}</b><span class="kt">${esc(title)}</span></span>` +
+    `<span class="ktxt"><span class="kl1"><b class="knew">${esc(kt(isLive ? 'k.liveB' : 'k.new'))}</b><span class="kt">${esc(title)}</span></span>` +
     `<span class="kl2">${esc([dates, venue].filter(Boolean).join(' · '))}</span></span>`;
   document.getElementById('kOpen').setAttribute('aria-label', kt('k.story') + ': ' + title);
   document.getElementById('kGoT').textContent = kt('k.details');
@@ -2724,10 +2739,10 @@ function paintKammata(){
   document.getElementById('kPoster').style.display = P ? '' : 'none';
   if (P){ if (img.getAttribute('src') !== P) img.src = P; img.alt = [title, dates, venue].filter(Boolean).join(' · '); }
   document.getElementById('kcard').classList.toggle('nopost', !P);
-  document.getElementById('kNew').textContent = kt('k.new');
+  document.getElementById('kNew').textContent = kt(isLive ? 'k.liveB' : 'k.new');
   document.getElementById('kPlayT').textContent = kt('k.story');
   document.getElementById('kPoster').setAttribute('aria-label', kt('k.story') + ': ' + title);
-  document.getElementById('kEb').textContent = L(K.eyebrow) || '';
+  document.getElementById('kEb').textContent = isLive ? kt('k.liveEb') : (L(K.eyebrow) || '');
   document.getElementById('kTitle').innerHTML = esc(L(K.title) || '') + (yr ? ` <em>${esc(yr)}</em>` : '');
   document.getElementById('kWords').innerHTML = (K.words || []).map(w => `<span>${esc(L(w) || '')}</span>`).join('');
   const ab = document.getElementById('kAbout'); ab.textContent = L(K.about) || ''; ab.style.display = ab.textContent ? '' : 'none';
