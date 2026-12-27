@@ -1688,7 +1688,9 @@ html[data-lang="en"] .stg-quote{font-family:'Fraunces',serif; font-style:italic;
 .mp-ctl button svg{width:18px; height:18px; fill:#fff}
 .mp-ctl .mp-go{width:56px; height:56px; background:linear-gradient(135deg,#FFD58A,#F2A93B); border:0; box-shadow:0 10px 22px -8px rgba(242,169,59,.7)}
 .mp-ctl .mp-go svg{width:24px; height:24px; fill:#3B2300}
-.mp-list{display:flex; flex-direction:column; gap:6px; margin:6px 0 0}
+.mp-list{display:flex; flex-direction:column; gap:6px; margin:6px 0 0; position:relative; max-height:440px; overflow-y:auto; padding-right:6px; scrollbar-width:thin; overscroll-behavior:contain}
+.mp-grp{position:sticky; top:0; z-index:1; margin-top:6px; padding:7px 4px 5px; background:#fff; font:700 12.5px/1.2 'Inter',sans-serif; letter-spacing:.09em; text-transform:uppercase; color:var(--violet)}
+.mp-grp:first-child{margin-top:0}
 .mp-row{display:flex; align-items:center; gap:12px; text-align:left; padding:10px 14px; border-radius:12px; border:1px solid var(--line); background:var(--paper); cursor:pointer; font-family:inherit; transition:all .2s}
 .mp-row:hover{border-color:var(--violet)}
 .mp-row.on{background:var(--violet-soft); border-color:#CFC4F2}
@@ -2386,7 +2388,7 @@ function paintWings(){
 function paintWingPanel(){
   const el = document.getElementById('wgPanel'); el.setAttribute('aria-labelledby', 'wgt-' + wgSel);
   el.innerHTML = ({theatre: wgTheatre, music: wgMusic, books: wgBooks, cinema: wgCinema}[wgSel] || wgTheatre)();
-  if (wgSel === 'music') bindMusic();
+  if (wgSel === 'music'){ bindMusic(); const on = el.querySelector('.mp-row.on'), ls = document.getElementById('mpList'); if (on && ls && on.offsetTop + on.offsetHeight > ls.scrollTop + ls.clientHeight || on && ls && on.offsetTop < ls.scrollTop) ls.scrollTop = Math.max(0, on.offsetTop - 60); }
 }
 const wgStat = (v, lab) => `<span><b>${v}</b><small>${esc(lab)}</small></span>`;
 function wgTheatre(){
@@ -2421,7 +2423,7 @@ const pauseMusic = () => { try { AUD.pause(); } catch (e) {} };
 function wgMusic(){
   const k = TRACKS[tI] || TRACKS[0];
   return `<div class="wg-t"><h3 class="display">${esc(t('wg.music'))}</h3><p>${esc(t('wings.musicP'))}</p>
-    <div class="mp-list">${TRACKS.map((x, i) => `<button type="button" class="mp-row${i === tI ? ' on' : ''}" data-mt="${i}"><span class="mp-n">${n(i + 1)}</span><span><b>${esc(L(x.t))}</b>${L(x.by) ? `<small>${esc(L(x.by))}</small>` : ''}</span></button>`).join('')}</div></div>
+    <div class="mp-list" id="mpList">${TRACKS.map((x, i) => `${L(x.by) && (i === 0 || L(TRACKS[i - 1].by) !== L(x.by)) ? `<div class="mp-grp">${esc(L(x.by))}</div>` : ''}<button type="button" class="mp-row${i === tI ? ' on' : ''}" data-mt="${i}"><span class="mp-n">${n(i + 1)}</span><span><b>${esc(L(x.t))}</b></span></button>`).join('')}</div></div>
     <div class="wg-v"><div class="mp" id="mp">
       <div class="mp-now"><span class="mp-disc"><img src="${esc(k.cover || 'images/kaajaana-mark.png')}" alt="" onerror="this.src='images/kaajaana-mark.png'"></span>
         <span class="mp-tt"><b id="mpT">${esc(L(k.t))}</b><small id="mpB">${esc(L(k.by))}</small></span></div>
