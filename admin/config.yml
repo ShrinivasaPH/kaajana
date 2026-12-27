@@ -308,18 +308,6 @@ collections:
         widget: object
         collapsed: true
         fields:
-        - label: Top badge
-          name: badge
-          widget: object
-          fields:
-          - label: ಕನ್ನಡ
-            name: kn
-            widget: string
-            required: false
-          - label: English
-            name: en
-            widget: string
-            required: false
         - label: Quote under the name
           name: quote
           widget: object
