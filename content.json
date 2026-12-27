@@ -267,14 +267,6 @@
       "booksNote": {
         "kn": "೨೦೦೯ರಲ್ಲಿ ಶ್ವೇತಪ್ರಿಯ ಪ್ರಕಾಶನವಾಗಿ ಆರಂಭ. ೨೦೧೧ರಿಂದ ಕಾಜಾಣ ಪ್ರಕಾಶನ.",
         "en": "Begun in 2009 as Shwethapriya Publications, and known as Kaajaana Publication since 2011."
-      },
-      "recH": {
-        "kn": "ದಾಖಲೆ ಮತ್ತು ಮನ್ನಣೆ",
-        "en": "Records and recognition"
-      },
-      "recSub": {
-        "kn": "ನಾಟಕಗಳು ಮತ್ತು ಕಲಾವಿದರಿಗೆ ದೊರೆತ ಗೌರವ.",
-        "en": "What the plays and their artists have received."
       }
     },
     "gallery": {
@@ -331,7 +323,21 @@
         "en": "workshops"
       }
     },
-    "sheet": {}
+    "sheet": {},
+    "recog": {
+      "eyebrow": {
+        "kn": "ಮನ್ನಣೆ",
+        "en": "Recognition"
+      },
+      "h": {
+        "kn": "ಪ್ರಶಸ್ತಿ ಮತ್ತು ಮನ್ನಣೆ",
+        "en": "Awards and recognition"
+      },
+      "sub": {
+        "kn": "ಕಾಜಾಣಕ್ಕೆ ಮತ್ತು ಅದರ ನಾಟಕಗಳಿಗೆ ದೊರೆತ ಗೌರವಗಳು.",
+        "en": "Honours that have come to Kaajaana and its plays."
+      }
+    },
   },
   "ledger": [
     {
@@ -7288,6 +7294,56 @@
   ],
   "received": [
     {
+      "feature": true,
+      "kind": {
+        "kn": "ಭಾರತ ಸರ್ಕಾರ",
+        "en": "Government of India"
+      },
+      "y": "",
+      "icon": "stage",
+      "t": {
+        "kn": "ಗುರುಶಿಷ್ಯ ಪರಂಪರೆಯ ಮನ್ನಣೆ",
+        "en": "Guru Shishya Parampara recognition"
+      },
+      "d": {
+        "kn": "ಕೇಂದ್ರ ಸರ್ಕಾರದ ಸಂಸ್ಕೃತಿ ಮಂತ್ರಾಲಯದಿಂದ ಕಾಜಾಣಕ್ಕೆ ದೊರೆತ ಗುರುಶಿಷ್ಯ ಪರಂಪರೆಯ ಮನ್ನಣೆ.",
+        "en": "Kaajaana has received the Guru Shishya Parampara recognition from the Ministry of Culture, Government of India."
+      },
+      "pics": []
+    },
+    {
+      "kind": {
+        "kn": "ಪ್ರಶಸ್ತಿ",
+        "en": "Award"
+      },
+      "y": "",
+      "t": {
+        "kn": "ಸಿಜಿಕೆ ಪ್ರಶಸ್ತಿ",
+        "en": "CGK Award"
+      },
+      "d": {
+        "kn": "",
+        "en": ""
+      },
+      "pics": []
+    },
+    {
+      "kind": {
+        "kn": "ಮನ್ನಣೆ",
+        "en": "Recognition"
+      },
+      "y": "",
+      "t": {
+        "kn": "ಅಭಿಮಂಚ್, ದೆಹಲಿ",
+        "en": "Abhimanch, Delhi"
+      },
+      "d": {
+        "kn": "",
+        "en": ""
+      },
+      "pics": []
+    },
+    {
       "icon": "stage",
       "y": "",
       "t": {
@@ -7298,7 +7354,12 @@
         "kn": "ಚಿಟ್ಟೆ: ಕನ್ನಡ ರಂಗಭೂಮಿಯಲ್ಲಿ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ ಮಾಡಿದ ಅತಿ ಕಿರಿಯ ಕಲಾವಿದ ಗೋಕುಲ ಸಹೃದಯ ಆರ್.",
         "en": "Chitte: Gokula Sahrudaya R. recorded as the youngest artist to perform a one-man play in Kannada theatre."
       },
-      "play": "Chitte"
+      "play": "Chitte",
+      "kind": {
+        "kn": "ದಾಖಲೆ",
+        "en": "Record"
+      },
+      "pics": []
     },
     {
       "icon": "stage",
@@ -7311,7 +7372,12 @@
         "kn": "ಪಂಚಗವ್ಯ: ನಾಟಕದಲ್ಲಿ ಪೌರಾಣಿಕ ಪಾತ್ರಗಳನ್ನು ಅಭಿನಯಿಸಿದ ಅತಿ ಕಿರಿಯ ಕಲಾವಿದ ಗೋಕುಲ ಸಹೃದಯ ಆರ್. ಪ್ರಮಾಣಪತ್ರದ ದಿನಾಂಕ ೨೮ ಮೇ ೨೦೨೫.",
         "en": "Panchagavya: Gokula Sahrudaya R. confirmed as the youngest artist to perform epic characters in a play. Certificate dated 28 May 2025."
       },
-      "play": "Panchagavya"
+      "play": "Panchagavya",
+      "kind": {
+        "kn": "ದಾಖಲೆ",
+        "en": "Record"
+      },
+      "pics": []
     },
     {
       "icon": "stage",
@@ -7324,57 +7390,12 @@
         "kn": "ಅಕ್ಕಯ್ ನಾಟಕ ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್ ಕಟ್ಟಡದಲ್ಲಿ ಪ್ರದರ್ಶನಗೊಂಡ ಮೊದಲ ನಾಟಕ ಎಂದು ವರದಿಯಾಗಿದೆ.",
         "en": "Akkai, reported as the first play ever performed at the Karnataka High Court building."
       },
-      "play": "Akkai"
-    }
-  ],
-  "wings": [
-    {
-      "icon": "book",
-      "href": "#shelf",
-      "t": {
-        "kn": "ಸಾಹಿತ್ಯ ಮತ್ತು ಪ್ರಕಾಶನ",
-        "en": "Literature and Publication"
+      "play": "Akkai",
+      "kind": {
+        "kn": "ಮೈಲಿಗಲ್ಲು",
+        "en": "Milestone"
       },
-      "d": {
-        "kn": "೨೦೦೯ರಿಂದ ಹತ್ತು ಪುಸ್ತಕಗಳು, ಯುವ ಬರಹಗಾರರಿಗೆ ಪುರಸ್ಕಾರ.",
-        "en": "Ten books since 2009, and awards for young writers."
-      }
-    },
-    {
-      "icon": "film",
-      "href": "#programmes",
-      "t": {
-        "kn": "ಸಿನಿಮಾ",
-        "en": "Cinema"
-      },
-      "d": {
-        "kn": "೨೦೧೩ರಿಂದ ಉಮಾಶ್ರೀ ಸಿನಿಮೋತ್ಸವ ಮತ್ತು ಸಿನಿ ಕಾಜಾಣ.",
-        "en": "Umashree Cinemotsava since 2013, and Cine Kaajaana."
-      }
-    },
-    {
-      "icon": "stage",
-      "href": "#plays",
-      "t": {
-        "kn": "ರಂಗಭೂಮಿ ಮತ್ತು ನಾಟಕಗಳು",
-        "en": "Theatre and Plays"
-      },
-      "d": {
-        "kn": "ಮಕ್ಕಳು ಮತ್ತು ದೊಡ್ಡವರ ನಾಟಕಗಳು, ಪ್ರತಿ ಪ್ರದರ್ಶನದ ರಂಗ ದಿನಚರಿ.",
-        "en": "Plays for children and grown-ups, with a stage diary of every show."
-      }
-    },
-    {
-      "icon": "workshop",
-      "href": "#programmes",
-      "t": {
-        "kn": "ಕಮ್ಮಟ ಮತ್ತು ಕಾರ್ಯಾಗಾರಗಳು",
-        "en": "Kammata and Workshops"
-      },
-      "d": {
-        "kn": "ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ಕಾವ್ಯ, ರಂಗ ಮತ್ತು ಸಿನಿಮಾ ಕಮ್ಮಟ.",
-        "en": "Poetry, theatre and cinema at Kuppalli."
-      }
+      "pics": []
     }
   ],
   "videos": [
