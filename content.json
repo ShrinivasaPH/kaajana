@@ -143,8 +143,8 @@
         "en": "On Karnataka stages since 2007"
       },
       "quote": {
-        "kn": "",
-        "en": ""
+        "kn": "ಕಾಜಾಣ ಸಾಹಿತ್ಯ ಕಲೆಗಳ ತಾಣ",
+        "en": "Kaajaana, a home for literature and the arts"
       },
       "titleLead": {
         "kn": "ಕನ್ನಡ ರಂಗಭೂಮಿಯ",
@@ -171,8 +171,8 @@
     },
     "journey": {
       "eyebrow": {
-        "kn": "ಪ್ರಯಾಣ",
-        "en": "Journey"
+        "kn": "ಮೈಲಿಗಲ್ಲುಗಳು",
+        "en": "Milestones"
       },
       "h": {
         "kn": "೨೦೦೭ರಿಂದ ಇಲ್ಲಿಯವರೆಗೆ",
@@ -180,7 +180,7 @@
       },
       "sub": {
         "kn": "ತಂಡದ ದಾರಿಯಲ್ಲಿ ಬಂದ ಮುಖ್ಯ ನಿಲ್ದಾಣಗಳು.",
-        "en": "The stops that shaped the company."
+        "en": "The milestones that shaped the company."
       }
     },
     "plays": {
@@ -371,7 +371,7 @@
   },
   "ledger": [
     {
-      "n": "255",
+      "n": "400",
       "suffix": "+",
       "kn": "ರಂಗ ಪ್ರದರ್ಶನಗಳು",
       "en": "stage performances"
