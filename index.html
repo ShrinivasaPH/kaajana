@@ -1725,6 +1725,89 @@ html[data-lang="en"] .st-bi{font-family:'Fraunces',serif; font-weight:500; lette
 @media (max-width:640px){.vl-w{height:28px; gap:3px}.vl-w i{width:3px}.vl-w i:nth-child(-n+3){display:none}}
 @media (prefers-reduced-motion:reduce){.vl-w i{animation:none}}
 
+/* ── wings v2: each wing keeps its own look (added) ── */
+.wg-tabs{gap:12px; margin-bottom:18px}
+.wg-tab{padding:9px 22px 9px 10px; font-size:15.5px}
+.wg-tab svg{width:32px; height:32px; padding:7px; border-radius:50%; background:rgba(0,0,0,.06); stroke-width:1.9; transition:all .25s var(--ease)}
+#wgt-theatre{--ta:#7A1F3D; --tb:#B8365F}
+#wgt-music{--ta:#0E6A82; --tb:#2DB3A3}
+#wgt-books{--ta:#8A5A1F; --tb:#C9873A}
+#wgt-cinema{--ta:#2A2430; --tb:#E39A2D}
+.wg-tab svg{color:var(--ta)}
+.wg-tab:hover{border-color:var(--ta); color:var(--ta)}
+.wg-tab[aria-selected="true"]{background:linear-gradient(135deg,var(--ta),var(--tb)); box-shadow:0 16px 28px -14px var(--ta)}
+.wg-tab[aria-selected="true"] svg{background:rgba(255,255,255,.22); color:#fff}
+.wg-panel{position:relative; overflow:hidden; isolation:isolate; border:0}
+.wg-panel>*{position:relative; z-index:2}
+.wg-panel>.wg-deco{position:absolute; inset:0; z-index:0; pointer-events:none}
+.wg-panel[data-wg="theatre"],.wg-panel[data-wg="music"],.wg-panel[data-wg="cinema"]{color:#F6EBDD}
+.wg-panel[data-wg="theatre"] .wg-t>p,.wg-panel[data-wg="music"] .wg-t>p,.wg-panel[data-wg="cinema"] .wg-t>p{color:rgba(246,235,221,.88)}
+.wg-panel[data-wg="theatre"] .btn-primary,.wg-panel[data-wg="music"] .btn-primary,.wg-panel[data-wg="cinema"] .btn-primary{background:linear-gradient(135deg,#FFD58A,#F2A93B); color:#3B2300; box-shadow:0 12px 24px -12px rgba(242,169,59,.7)}
+.wg-panel[data-wg="theatre"] .btn-ghost,.wg-panel[data-wg="music"] .btn-ghost,.wg-panel[data-wg="cinema"] .btn-ghost{background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.3); color:#fff; box-shadow:none}
+.wg-panel[data-wg="theatre"] .wg-st span,.wg-panel[data-wg="music"] .wg-st span,.wg-panel[data-wg="cinema"] .wg-st span{background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14)}
+.wg-panel[data-wg="theatre"] .wg-st small,.wg-panel[data-wg="music"] .wg-st small,.wg-panel[data-wg="cinema"] .wg-st small{color:rgba(246,235,221,.8)}
+/* theatre: velvet wings, brass line, footlights */
+.wg-panel[data-wg="theatre"]{background:radial-gradient(90% 120% at 50% 0%,#5a1738 0%,#3b0f2c 55%,#220819 100%); box-shadow:var(--shadow-m),inset 0 0 0 1px rgba(201,162,74,.55); padding:38px 64px 46px}
+.wg-panel[data-wg="theatre"] h3{color:#F3D99A}
+.wg-panel[data-wg="theatre"] .wg-st b{color:#F3D99A}
+.d-theatre{background:
+  radial-gradient(ellipse 50% 40% at 50% 0%,rgba(255,226,170,.16),transparent 70%),
+  radial-gradient(circle at 50% 100%,#fff3cf 0 2.5px,rgba(255,217,138,.55) 3.5px,transparent 9px) 0 100%/46px 13px repeat-x;
+  border-top:3px solid #C9A24A}
+.d-theatre::before,.d-theatre::after{content:""; position:absolute; top:0; bottom:0; width:34px;
+  background:repeating-linear-gradient(90deg,#2c0510 0,#6a1429 8px,#b8344f 15px,#6a1429 22px,#2c0510 34px); box-shadow:0 0 30px rgba(0,0,0,.6)}
+.d-theatre::before{left:0}.d-theatre::after{right:0}
+.wg-panel[data-wg="theatre"] .wg-pp{border:3px solid #C9A24A; border-radius:10px; box-shadow:0 18px 34px -14px rgba(0,0,0,.8),0 0 0 1px rgba(0,0,0,.4)}
+/* music: midnight blue, staff lines, an equaliser that moves while a song plays */
+.wg-panel[data-wg="music"]{background:linear-gradient(135deg,#0A1630 0%,#12345C 58%,#0B4A58 100%); box-shadow:var(--shadow-m),inset 0 0 0 1px rgba(95,211,194,.3); padding-top:74px; padding-bottom:84px}
+.wg-panel[data-wg="music"] h3{color:#9BF0E0}
+.d-music .st5{position:absolute; left:0; right:0; top:18px; height:37px; background:repeating-linear-gradient(180deg,rgba(150,235,222,.2) 0 1px,transparent 1px 12px)}
+.d-music .eq{position:absolute; left:0; right:0; bottom:0; height:62px; display:flex; align-items:flex-end; gap:6px; padding:0 18px; opacity:.55}
+.d-music .eq i{flex:1; height:16%; border-radius:3px 3px 0 0; background:linear-gradient(180deg,#6FE3D0,rgba(95,211,194,.08)); animation:eqb 1.5s ease-in-out infinite; animation-play-state:paused}
+.wg-panel.is-playing .d-music .eq i{animation-play-state:running}
+@keyframes eqb{0%,100%{height:14%}50%{height:var(--h,70%)}}
+.wg-panel[data-wg="music"] .mp{background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.03)); border:1px solid rgba(111,227,208,.4); box-shadow:0 22px 46px -22px rgba(0,0,0,.7); backdrop-filter:blur(6px)}
+.wg-panel[data-wg="music"] .mp-disc{background:conic-gradient(from 0deg,#07121f,#16304d,#07121f,#16304d,#07121f); box-shadow:0 10px 24px -10px #000,0 0 0 3px rgba(111,227,208,.25)}
+.wg-panel[data-wg="music"] .mp-ctl .mp-go{background:linear-gradient(135deg,#7BF0DC,#2DB3A3); box-shadow:0 10px 22px -8px rgba(45,179,163,.8)}
+.wg-panel[data-wg="music"] .mp-ctl .mp-go svg{fill:#05302B}
+.wg-panel[data-wg="music"] .mp-bar input,.wg-panel[data-wg="music"] .mp-bar{accent-color:#6FE3D0}
+.wg-panel[data-wg="music"] .mp-grp{background:linear-gradient(180deg,#0e2447 70%,rgba(14,36,71,0)); color:#6FE3D0}
+.wg-panel[data-wg="music"] .mp-row{background:rgba(255,255,255,.05); border-color:rgba(255,255,255,.12); color:#EAF8F5}
+.wg-panel[data-wg="music"] .mp-row:hover{border-color:#6FE3D0}
+.wg-panel[data-wg="music"] .mp-row.on{background:rgba(111,227,208,.16); border-color:rgba(111,227,208,.6)}
+.wg-panel[data-wg="music"] .mp-n{color:#6FE3D0}
+.wg-panel[data-wg="music"] .mp-row small{color:#B6D8D5}
+.wg-panel[data-wg="music"] .mp-list{scrollbar-color:rgba(111,227,208,.5) transparent}
+/* books: cream paper, a leather spine and a ribbon */
+.wg-panel[data-wg="books"]{background:linear-gradient(180deg,#FFF8E8,#F6E6C4); box-shadow:var(--shadow-m),inset 0 0 0 1px #D9B97A; color:#3A2410; padding-left:68px}
+.wg-panel[data-wg="books"] h3{color:#6A1B34}
+.wg-panel[data-wg="books"] .wg-t>p{color:#6B4A33}
+.wg-panel[data-wg="books"] .wg-st span{background:rgba(122,31,61,.07); border:1px solid rgba(122,31,61,.15)}
+.d-books{background:repeating-linear-gradient(180deg,transparent 0 31px,rgba(138,90,31,.10) 31px 32px)}
+.d-books::before{content:""; position:absolute; left:0; top:0; bottom:0; width:40px; background:linear-gradient(90deg,#3d0f1f,#7a2442 45%,#4a1226); box-shadow:inset -3px 0 6px rgba(0,0,0,.4),4px 0 10px -4px rgba(0,0,0,.4)}
+.d-books::after{content:""; position:absolute; left:11px; top:0; bottom:0; width:2px; background:linear-gradient(180deg,transparent,#E6C77A 12%,#E6C77A 88%,transparent); box-shadow:12px 0 0 #E6C77A}
+.wg-panel[data-wg="books"] .wg-bk div{background:#FFFDF6; border:1px solid #E2CBA0; border-radius:4px 10px 10px 4px; box-shadow:0 6px 12px -8px rgba(90,50,10,.5)}
+.wg-panel[data-wg="books"] .wg-bk i{width:16px; box-shadow:inset -3px 0 0 rgba(0,0,0,.15),inset 2px 0 0 rgba(255,255,255,.25)}
+/* cinema: dark hall, film perforations, a projector glow */
+.wg-panel[data-wg="cinema"]{background:radial-gradient(70% 90% at 88% 0%,rgba(255,168,64,.30),transparent 62%),radial-gradient(60% 80% at 8% 100%,rgba(160,40,70,.25),transparent 65%),#120D13; box-shadow:var(--shadow-m),inset 0 0 0 1px rgba(255,190,110,.28); padding-left:62px; padding-right:62px}
+.wg-panel[data-wg="cinema"] h3{color:#FFC86A}
+.wg-panel[data-wg="cinema"] .wg-st b{color:#FFC86A}
+.d-cinema::before,.d-cinema::after{content:""; position:absolute; top:0; bottom:0; width:30px; background:#050306;
+  background-image:repeating-linear-gradient(180deg,transparent 0 9px,#E9DCC3 9px 21px,transparent 21px 30px); background-size:12px 100%; background-repeat:repeat-y; background-position:9px 0}
+.d-cinema::before{left:0; border-right:1px solid rgba(255,255,255,.08)}
+.d-cinema::after{right:0; border-left:1px solid rgba(255,255,255,.08)}
+.wg-panel[data-wg="cinema"] .wg-film{border-color:rgba(255,190,110,.45); box-shadow:0 26px 50px -20px rgba(0,0,0,.9),0 0 60px -10px rgba(255,170,70,.35)}
+@media (max-width:860px){
+  .wg-panel[data-wg="theatre"]{padding:30px 40px 40px}
+  .wg-panel[data-wg="books"]{padding-left:50px}
+  .wg-panel[data-wg="cinema"]{padding-left:46px; padding-right:46px}
+  .d-theatre::before,.d-theatre::after{width:22px}
+  .d-books::before{width:28px}.d-books::after{left:7px;box-shadow:9px 0 0 #E6C77A}
+  .d-cinema::before,.d-cinema::after{width:24px; background-position:6px 0}
+  .wg-tab{padding:8px 16px 8px 8px; font-size:14.5px}
+  .wg-tab svg{width:28px;height:28px;padding:6px}
+}
+@media (prefers-reduced-motion:reduce){.d-music .eq i{animation:none; height:var(--h,50%)}}
 </style>
 </head>
 <body>
@@ -2409,6 +2492,9 @@ function paintWings(){
 function paintWingPanel(){
   const el = document.getElementById('wgPanel'); el.setAttribute('aria-labelledby', 'wgt-' + wgSel);
   el.innerHTML = ({theatre: wgTheatre, music: wgMusic, books: wgBooks, cinema: wgCinema}[wgSel] || wgTheatre)();
+  el.dataset.wg = wgSel;
+  const eq = wgSel === 'music' ? '<span class="st5"></span><span class="eq">' + Array.from({length: 34}, (_, k) => `<i style="--h:${30 + Math.round(Math.abs(Math.sin(k * 1.7)) * 62)}%;animation-delay:${-(k % 9) * .17}s"></i>`).join('') + '</span>' : '';
+  el.insertAdjacentHTML('afterbegin', `<div class="wg-deco d-${wgSel}" aria-hidden="true">${eq}</div>`);
   if (wgSel === 'music'){ bindMusic(); const on = el.querySelector('.mp-row.on'), ls = document.getElementById('mpList'); if (on && ls && on.offsetTop + on.offsetHeight > ls.scrollTop + ls.clientHeight || on && ls && on.offsetTop < ls.scrollTop) ls.scrollTop = Math.max(0, on.offsetTop - 60); }
 }
 const wgStat = (v, lab) => `<span><b>${v}</b><small>${esc(lab)}</small></span>`;
@@ -2466,6 +2552,7 @@ function mpLoad(i, go){
 function mpSync(){
   const mp = document.getElementById('mp'); if (!mp) return;
   mp.classList.toggle('playing', !AUD.paused && !AUD.ended);
+  const wp = document.getElementById('wgPanel'); if (wp) wp.classList.toggle('is-playing', !AUD.paused && !AUD.ended);
   const go = document.getElementById('mpGo');
   go.innerHTML = `<svg viewBox="0 0 24 24"><path d="${AUD.paused ? 'M8 5.2v13.6L19 12z' : 'M7 5h3.5v14H7zM13.5 5H17v14h-3.5z'}"/></svg>`;
   go.setAttribute('aria-label', t(AUD.paused ? 'wg.play' : 'wg.pause'));
