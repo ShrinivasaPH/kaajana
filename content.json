@@ -67,12 +67,12 @@
         "en": "Kaajaana"
       },
       "lead": {
-        "kn": "ಸಮಾಜದ ದನಿಯನ್ನು ವೇದಿಕೆಯ ಮೇಲೆ ರೂಪವಾಗಿಸುವುದು.",
-        "en": "Kaajaana shapes the pulse of society on stage."
+        "kn": "ಕಲೆ ಮತ್ತು ಸಾಹಿತ್ಯದ ಮೂಲಕ ಸಮಾಜದ ದನಿಗೆ ರೂಪ ಕೊಡುವುದು.",
+        "en": "Kaajaana gives society’s voice a form through the arts and literature."
       },
       "p1": {
-        "kn": "ಕಾಜಾಣ ಕೇವಲ ಒಂದು ಸಾಂಸ್ಕೃತಿಕ ಸಂಘಟನೆಯಲ್ಲ. ಅದು ಸಾಹಿತ್ಯ, ರಂಗಭೂಮಿ, ಸಿನಿಮಾ, ಪರಿಸರ ಮತ್ತು ಮಕ್ಕಳ ಸೃಜನಶೀಲತೆಯನ್ನು ಒಂದೇ ವೇದಿಕೆಯಲ್ಲಿ ಬೆಸೆಯುವ ಜೀವಂತ ಸಾಂಸ್ಕೃತಿಕ ಚಳವಳಿ. 2007ರಿಂದ ಹೊಸ ಪ್ರತಿಭೆಗಳನ್ನು ಗುರುತಿಸಿ, ಬೆಳೆಸಿ, ಸಮಾಜದ ಮುಂದೆ ಪರಿಚಯಿಸುತ್ತಾ ಬಂದಿದೆ.",
-        "en": "Kaajaana is not just a cultural organisation. It is a living cultural movement that brings literature, theatre, cinema, the environment and children’s creativity together on one stage. Since 2007 it has been finding new talent, nurturing it and introducing it to society."
+        "kn": "ಕಾಜಾಣ ಕೇವಲ ಒಂದು ಸಾಂಸ್ಕೃತಿಕ ಸಂಘಟನೆಯಲ್ಲ. ಅದು ಸಾಹಿತ್ಯ, ಪುಸ್ತಕ ಪ್ರಕಾಶನ, ರಂಗಭೂಮಿ, ಸಂಗೀತ, ಸಿನಿಮಾ, ಪರಿಸರ ಮತ್ತು ಮಕ್ಕಳ ಸೃಜನಶೀಲತೆಯನ್ನು ಒಂದೇ ವೇದಿಕೆಯಲ್ಲಿ ಬೆಸೆಯುವ ಜೀವಂತ ಸಾಂಸ್ಕೃತಿಕ ಚಳವಳಿ. 2007ರಿಂದ ಹೊಸ ಪ್ರತಿಭೆಗಳನ್ನು ಗುರುತಿಸಿ, ಬೆಳೆಸಿ, ಸಮಾಜದ ಮುಂದೆ ಪರಿಚಯಿಸುತ್ತಾ ಬಂದಿದೆ.",
+        "en": "Kaajaana is not just a cultural organisation. It is a living cultural movement that brings literature, publishing, theatre, music, cinema, the environment and children’s creativity together on one platform. Since 2007 it has been finding new talent, nurturing it and introducing it to society."
       },
       "p2": {
         "kn": "ಡಾ. ಬೇಲೂರು ರಘುನಂದನ್ ಅವರ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ 2007ರಲ್ಲಿ ಮೊದಲ ಹೆಜ್ಜೆ ಇಟ್ಟ ಕಾಜಾಣದ ಮೊದಲ ಸಭೆ, ರಾಷ್ಟ್ರಕವಿ ಕುವೆಂಪು ಅವರ ಹುಟ್ಟೂರಾದ ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ ನಡೆಯಿತು. ಕುವೆಂಪು ಅವರಿಗೆ ಅತ್ಯಂತ ಪ್ರಿಯವಾದ ಹಕ್ಕಿ ಕಾಜಾಣವನ್ನೇ ಲಾಂಛನವಾಗಿ ಸ್ವೀಕರಿಸಿ, 2017ರಲ್ಲಿ ಕಾಜಾಣ (ರಿ.) ಆಗಿ ನೋಂದಣಿ ಮಾಡಿಕೊಂಡಿತು.",
@@ -129,8 +129,8 @@
     },
     "foot": {
       "left": {
-        "kn": "© ೨೦೨೬ ಕಾಜಾಣ ರಂಗತಂಡ, ಬೆಂಗಳೂರು",
-        "en": "© 2026 Kaajaana Theatre, Bengaluru"
+        "kn": "© ೨೦೨೬ ಕಾಜಾಣ, ಬೆಂಗಳೂರು",
+        "en": "© 2026 Kaajaana, Bengaluru"
       },
       "right": {
         "kn": "ನಾಗರಭಾವಿ, ಬೆಂಗಳೂರು.",
@@ -139,20 +139,20 @@
     },
     "hero": {
       "badge": {
-        "kn": "೨೦೦೭ರಿಂದ ಕರ್ನಾಟಕದ ವೇದಿಕೆಗಳಲ್ಲಿ",
-        "en": "On Karnataka stages since 2007"
+        "kn": "೨೦೦೭ರಿಂದ",
+        "en": "Since 2007"
       },
       "quote": {
         "kn": "ಕಾಜಾಣ ಸಾಹಿತ್ಯ ಕಲೆಗಳ ತಾಣ",
         "en": "Kaajaana, a home for literature and the arts"
       },
       "titleLead": {
-        "kn": "ಕನ್ನಡ ರಂಗಭೂಮಿಯ",
-        "en": "A living voice for"
+        "kn": "ಕಲೆ, ರಂಗಭೂಮಿ, ಪುಸ್ತಕ, ಸಂಗೀತ ಮತ್ತು ಸಿನಿಮಾ",
+        "en": "Art, theatre, books, music and cinema"
       },
       "titleMark": {
-        "kn": "ದನಿ",
-        "en": "Kannada theatre"
+        "kn": "ಒಂದೇ ಸೂರಿನಡಿ",
+        "en": "under one roof"
       }
     },
     "invite": {
@@ -211,8 +211,8 @@
         "en": "The people who lead Kaajaana"
       },
       "sub": {
-        "kn": "ಕಾಜಾಣದ ಕನಸನ್ನು ರೂಪಿಸಿ, ನಿರ್ದೇಶನ ಮತ್ತು ನಿರ್ಮಾಣದ ಮೂಲಕ ವೇದಿಕೆಗೆ ತರುವ ಇಬ್ಬರು ಸಂಸ್ಥಾಪಕರು.",
-        "en": "The two founders who shaped the dream of Kaajaana and bring it to the stage through direction and production."
+        "kn": "ಕಾಜಾಣದ ಕನಸನ್ನು ರೂಪಿಸಿ, ನಿರ್ದೇಶನ ಮತ್ತು ನಿರ್ಮಾಣದ ಮೂಲಕ ಮುನ್ನಡೆಸುತ್ತಿರುವ ಇಬ್ಬರು ಸಂಸ್ಥಾಪಕರು.",
+        "en": "The two founders who shaped the dream of Kaajaana and carry it forward through direction and production."
       }
     },
     "voices": {
@@ -231,8 +231,8 @@
         "en": "What we do"
       },
       "h": {
-        "kn": "ವೇದಿಕೆಯ ಆಚೆಗೂ ಕಾಜಾಣ",
-        "en": "Kaajaana beyond the stage"
+        "kn": "ಕಲೆಯ ಎಲ್ಲ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಕಾಜಾಣ",
+        "en": "Kaajaana across the arts"
       },
       "sub": {
         "kn": "ಕಾವ್ಯ, ರಂಗಭೂಮಿ, ಸಿನಿಮಾ, ಜಾನಪದ, ಪರಿಸರ ಮತ್ತು ಮಕ್ಕಳ ಸೃಜನಶೀಲತೆ: ಎಲ್ಲವೂ ಇಲ್ಲಿ ಒಂದೇ ಕುಟುಂಬ.",
