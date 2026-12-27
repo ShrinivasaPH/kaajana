@@ -431,6 +431,39 @@
   ],
   "plays": [
     {
+      "img": "",
+      "y": "",
+      "tag": "",
+      "cast": "",
+      "time": "",
+      "shows": 0,
+      "first": true,
+      "t": {
+        "kn": "ಭೂಮಿ",
+        "en": "Bhoomi"
+      },
+      "collab": {
+        "kn": "ರಂಗಪಯಣ",
+        "en": "Rangapayana"
+      },
+      "line": {
+        "kn": "ಕಾಜಾಣದ ಮೊದಲ ನಾಟಕ, ರಂಗಪಯಣ ಸಹಯೋಗದೊಂದಿಗೆ.",
+        "en": "Kaajaana’s first play, made in collaboration with Rangapayana."
+      },
+      "story": {
+        "kn": "ಭೂಮಿ ಕಾಜಾಣದ ಮೊದಲ ನಾಟಕ. ಇದನ್ನು ರಂಗಪಯಣ ಸಹಯೋಗದೊಂದಿಗೆ ರೂಪಿಸಲಾಯಿತು.",
+        "en": "Bhoomi is the first play of Kaajaana, made in collaboration with Rangapayana."
+      },
+      "writer": {
+        "kn": "",
+        "en": ""
+      },
+      "dir": {
+        "kn": "",
+        "en": ""
+      }
+    },
+    {
       "img": "images/plays/chitte.jpg",
       "y": "2021",
       "tag": "",
@@ -633,12 +666,12 @@
         "en": "Mohana Tarangini"
       },
       "line": {
-        "kn": "ಕಾಜಾಣದ ರಂಗಯಾನ ಆರಂಭವಾದ ನಾಟಕ.",
-        "en": "The play that began Kaajaana’s theatre journey."
+        "kn": "ಥಿಯೇಟರ್ ಥೆರಪಿ ಸಹಯೋಗದೊಂದಿಗೆ ಕಾಜಾಣದ ನಾಟಕ.",
+        "en": "A Kaajaana play, made in collaboration with Theatre Therapy."
       },
       "story": {
-        "kn": "2019ರಲ್ಲಿ ಈ ನಾಟಕದ ಮೂಲಕ ಕಾಜಾಣ ತನ್ನ ರಂಗಯಾನವನ್ನು ಆರಂಭಿಸಿತು.",
-        "en": "Kaajaana began its theatre journey with this play in 2019."
+        "kn": "ಮೋಹನ ತರಂಗಿಣಿ ನಾಟಕವನ್ನು ೨೦೧೯ರಲ್ಲಿ ಥಿಯೇಟರ್ ಥೆರಪಿ ಸಹಯೋಗದೊಂದಿಗೆ ಪ್ರದರ್ಶಿಸಲಾಯಿತು.",
+        "en": "Mohana Tarangini was staged in 2019, in collaboration with Theatre Therapy."
       },
       "writer": {
         "kn": "",
@@ -648,7 +681,11 @@
         "kn": "",
         "en": ""
       },
-      "album": "mohana-tarangini"
+      "album": "mohana-tarangini",
+      "collab": {
+        "kn": "ಥಿಯೇಟರ್ ಥೆರಪಿ",
+        "en": "Theatre Therapy"
+      }
     },
     {
       "img": "images/plays/panchagavya.jpg",
@@ -916,19 +953,19 @@
         "en": "Mohana Tarangini on stage"
       },
       "p": {
-        "kn": "ಮೋಹನ ತರಂಗಿಣಿ ನಾಟಕ ಪ್ರದರ್ಶನ. ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ ಕುರಿತ ಕಾವ್ಯ ಕಮ್ಮಟ.",
-        "en": "Mohana Tarangini is staged. A poetry workshop on people’s culture and democracy is held."
+        "kn": "ಥಿಯೇಟರ್ ಥೆರಪಿ ಸಹಯೋಗದೊಂದಿಗೆ ಮೋಹನ ತರಂಗಿಣಿ ನಾಟಕ ಪ್ರದರ್ಶನ. ಜನಸಂಸ್ಕೃತಿ ಮತ್ತು ಪ್ರಜಾಪ್ರಭುತ್ವ ಕುರಿತ ಕಾವ್ಯ ಕಮ್ಮಟ.",
+        "en": "Mohana Tarangini is staged in collaboration with Theatre Therapy. A poetry workshop on people’s culture and democracy is held."
       }
     },
     {
       "y": 2021,
       "h": {
-        "kn": "ಚಿಟ್ಟೆ, ಮೊದಲ ನಿರ್ಮಾಣ",
-        "en": "Chitte, the first production"
+        "kn": "ಚಿಟ್ಟೆ, ಮಕ್ಕಳ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ",
+        "en": "Chitte, a children’s solo play"
       },
       "p": {
-        "kn": "ಮಕ್ಕಳ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ ಚಿಟ್ಟೆ ಕಾಜಾಣದ ಮೊದಲ ನಿರ್ಮಾಣವಾಯಿತು.",
-        "en": "Chitte, a children’s solo play, becomes Kaajaana’s first production."
+        "kn": "ಮಕ್ಕಳ ಏಕವ್ಯಕ್ತಿ ನಾಟಕ ಚಿಟ್ಟೆ ರಂಗಕ್ಕೆ ಬಂತು. ಮುಂದೆ ಇದು ಇಂಡಿಯಾ ಬುಕ್ ಆಫ್ ರೆಕಾರ್ಡ್ಸ್‌ನಲ್ಲಿ ದಾಖಲಾಯಿತು.",
+        "en": "Chitte, a solo play for children, reaches the stage and is later recorded in the India Book of Records."
       },
       "album": "children, records"
     },

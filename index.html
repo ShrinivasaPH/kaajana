@@ -1702,6 +1702,8 @@ html[data-lang="en"] .stg-quote{font-family:'Fraunces',serif; font-style:italic;
   .wg-posters{max-width:420px}
 }
 @media (max-width:520px){.mp-disc{width:84px; height:84px}.mp-disc img{width:38px; height:38px}}
+.collab{font-size:13px; font-weight:600; color:var(--violet)}
+.pill-first{background:linear-gradient(135deg,#FFE3A8,#FFC76B); color:#4A2C00}
 </style>
 </head>
 <body>
@@ -2198,6 +2200,8 @@ const UI = {
   'wg.next':       {kn:'ಮುಂದಿನ ಹಾಡು', en:'Next track'},
   'wg.seek':       {kn:'ಹಾಡಿನ ಸ್ಥಾನ', en:'Seek'},
   'rc.pics':       {kn:'ಚಿತ್ರ ನೋಡಿ', en:'View picture'},
+  'p.first':       {kn:'ಮೊದಲ ನಾಟಕ', en:'First play'},
+  'c.collab':      {kn:'ಸಹಯೋಗ', en:'In collaboration with'},
   'nav.plays':     {kn:'ನಾಟಕಗಳು', en:'Plays'},
   'nav.team':      {kn:'ತಂಡ', en:'Team'},
   'contact.follow':{kn:'ನಮ್ಮನ್ನು ಅನುಸರಿಸಿ', en:'Follow us'},
@@ -2496,6 +2500,7 @@ function dropPoster(img){                 // poster missing -> fall back to the 
   if (card) card.classList.remove('has-photo');
 }
 
+const collabTxt = p => { const c = L(p.collab); return c ? (lang === 'kn' ? c + ' ಸಹಯೋಗದೊಂದಿಗೆ' : 'In collaboration with ' + c) : ''; };
 function paintPlays(){
   const grid = document.getElementById('playGrid');
   grid.innerHTML = '';
@@ -2518,9 +2523,9 @@ function paintPlays(){
       </span>
       <span class="play-meta">
         <span class="play-title display">${esc(L(p.t))}${p.y ? ` <small>· ${n(p.y)}</small>` : ''}</span>
-        <span class="tagline">${esc(L(p.line))}</span>
+        <span class="tagline">${esc(L(p.line))}</span>${L(p.collab) ? `<span class="collab">${esc(collabTxt(p))}</span>` : ''}
         <span class="play-foot">
-          ${tag ? `<span class="pill">${esc(L(tag))}</span>` : ''}
+          ${p.first ? `<span class="pill pill-first">${esc(t('p.first'))}</span>` : ''}${tag ? `<span class="pill">${esc(L(tag))}</span>` : ''}
           <span class="more">${p.soon ? esc(t('plays.soon')) : `${p.shows ? n(p.shows) + ' ' + esc(t(p.shows === 1 ? 'c.show1' : 'c.shows')) : esc(t('c.details'))} →`}</span>
         </span>
       </span>`;
@@ -3146,7 +3151,7 @@ function openSheet(idx){
   document.getElementById('sheetHero').innerHTML = `
     <div class="sheet-cap" style="background:linear-gradient(150deg,${p.hue[0]},${p.hue[1]})">
       ${p.img ? `<img class="sheet-poster" src="${p.img}" alt="${esc(L(p.t))}" onerror="this.remove()">` : ''}
-      ${tag || p.y ? `<span class="pill" style="background:rgba(255,255,255,.7);color:var(--ink)">${[tag ? esc(L(tag)) : '', p.y ? n(p.y) : ''].filter(Boolean).join(' · ')}</span>` : ''}
+      ${tag || p.y || p.first ? `<span class="pill" style="background:rgba(255,255,255,.7);color:var(--ink)">${[p.first ? esc(t('p.first')) : '', tag ? esc(L(tag)) : '', p.y ? n(p.y) : ''].filter(Boolean).join(' · ')}</span>` : ''}
       <h2 class="display" id="sheetTitle">${esc(L(p.t))}</h2>
       <p style="margin:0;color:rgba(34,26,60,.72);font-size:18px">${esc(L(p.line))}</p>
     </div>`;
@@ -3154,6 +3159,7 @@ function openSheet(idx){
   const credits = [
     row('c.writer', esc(L(p.writer))),
     row('c.dir',    esc(L(p.dir))),
+    row('c.collab', esc(L(p.collab))),
     row('c.time',   p.time  ? `${n(p.time)} ${esc(t('u.min'))}`    : ''),
     row('c.cast',   p.cast  ? `${n(p.cast)} ${esc(t('u.people'))}` : ''),
     row('c.shows',  p.shows ? n(p.shows) : ''),

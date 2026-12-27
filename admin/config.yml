@@ -970,6 +970,14 @@ collections:
         - adaptation
         - children
         - street
+      - {label: 'Mark as the first play (adds a First play badge)', name: first, widget: boolean, required: false, default: false}
+      - label: ಸಹಯೋಗ · In collaboration with (optional)
+        name: collab
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+        - {label: English, name: en, widget: string, required: false}
       - label: Coming soon (grey placeholder card)
         name: soon
         widget: boolean
