@@ -338,6 +338,36 @@
         "en": "Honours that have come to Kaajaana and its plays."
       }
     },
+    "wings": {
+      "eyebrow": {
+        "kn": "ವಿಭಾಗಗಳು",
+        "en": "Wings"
+      },
+      "h": {
+        "kn": "ಕಾಜಾಣದ ವಿಭಾಗಗಳು",
+        "en": "The wings of Kaajaana"
+      },
+      "sub": {
+        "kn": "ಒಂದು ತಂಡ, ಹಲವು ಕಲೆಗಳು. ಒಂದು ವಿಭಾಗವನ್ನು ಆರಿಸಿ ನೋಡಿ.",
+        "en": "One company, many arts. Pick a wing to see what it does."
+      },
+      "theatreP": {
+        "kn": "ಮಕ್ಕಳು ಮತ್ತು ದೊಡ್ಡವರ ನಾಟಕಗಳು. ಪ್ರತಿ ಪ್ರದರ್ಶನದ ರಂಗ ದಿನಚರಿ ಇಲ್ಲಿದೆ.",
+        "en": "Plays for children and grown-ups, with a stage diary of every show."
+      },
+      "musicP": {
+        "kn": "ಕಾಜಾಣದ ಸಂಗೀತವನ್ನು ಇಲ್ಲೇ ಕೇಳಿ.",
+        "en": "Listen to the music of Kaajaana right here."
+      },
+      "booksP": {
+        "kn": "೨೦೦೯ರಲ್ಲಿ ಶ್ವೇತಪ್ರಿಯ ಪ್ರಕಾಶನವಾಗಿ ಆರಂಭ. ೨೦೧೧ರಿಂದ ಕಾಜಾಣ ಪ್ರಕಾಶನ. ಕಾವ್ಯ, ಅನುಭವ ಕಥನ ಮತ್ತು ಹೊಸ ಬರಹಗಾರರ ಪುಸ್ತಕಗಳು.",
+        "en": "Begun in 2009 as Shwethapriya Publications, and Kaajaana Publication since 2011. Poetry, memoir and books by new writers."
+      },
+      "cinemaP": {
+        "kn": "೨೦೧೩ರಿಂದ ಉಮಾಶ್ರೀ ಸಿನಿಮೋತ್ಸವ ಮತ್ತು ಸಿನಿ ಕಾಜಾಣ. ಈಗ ಕಾಜಾಣದ ಸ್ವಂತ ಸಿನಿಮಾ.",
+        "en": "Umashree Cinemotsava since 2013, and Cine Kaajaana. Now a film of its own."
+      }
+    }
   },
   "ledger": [
     {
@@ -7458,5 +7488,26 @@
         "en": "Avva Sabhangana, Bengaluru"
       }
     }
-  ]
+  ],
+  "cinema": {
+    "films": [
+      {
+        "t": {
+          "kn": "ಪಗರಣ",
+          "en": "Pagarana"
+        },
+        "line": {
+          "kn": "ಕಾಜಾಣದ ಸಿನಿಮಾ, ಬಿಡುಗಡೆಗೆ ಸಿದ್ಧವಾಗುತ್ತಿದೆ",
+          "en": "A Kaajaana film, getting ready for release"
+        },
+        "release": {
+          "kn": "",
+          "en": ""
+        },
+        "poster": "",
+        "trailer": ""
+      }
+    ]
+  },
+  "tracks": []
 }

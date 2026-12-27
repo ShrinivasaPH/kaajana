@@ -1630,6 +1630,78 @@ html[data-lang="en"] .stg-quote{font-family:'Fraunces',serif; font-style:italic;
   .rc-pic{width:80px; height:80px}
 }
 
+/* ── wings ── */
+.wg-tabs{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px}
+.wg-tab{display:inline-flex; align-items:center; gap:9px; padding:11px 20px; border-radius:99px; border:1px solid var(--line); background:var(--paper); color:var(--ink2); font:600 15.5px/1 inherit; font-family:inherit; cursor:pointer; transition:all .25s var(--ease)}
+.wg-tab svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.wg-tab:hover{border-color:var(--violet); color:var(--violet)}
+.wg-tab[aria-selected="true"]{background:linear-gradient(135deg,var(--violet),#7A55E0); color:#fff; border-color:transparent; box-shadow:0 14px 26px -14px rgba(91,60,196,.75)}
+.wg-panel{border:1px solid #DDD6F5; border-radius:var(--r); background:linear-gradient(180deg,#fff,#FBFAFF); box-shadow:var(--shadow-m); padding:30px; display:grid; grid-template-columns:1.05fr .95fr; gap:34px; align-items:center; min-height:320px; animation:wgIn .45s var(--ease)}
+@keyframes wgIn{from{opacity:0; transform:translateY(8px)}to{opacity:1; transform:none}}
+.wg-t h3{margin:0 0 8px; font-size:clamp(25px,3.2vw,34px)}
+.wg-t>p{margin:0 0 16px; color:var(--ink2); font-size:17.5px; line-height:1.75; max-width:52ch}
+.wg-st{display:flex; gap:12px; flex-wrap:wrap; margin:0 0 20px}
+.wg-st span{background:var(--violet-soft); border-radius:14px; padding:10px 16px; display:flex; flex-direction:column; gap:3px}
+.wg-st b{font-family:'Baloo Tamma 2',sans-serif; font-size:26px; line-height:1; color:var(--violet)}
+.wg-st small{font-size:13px; color:var(--ink2)}
+.wg-act{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+.wg-act .btn{padding:11px 22px; font-size:15px}
+.wg-v{min-width:0}
+.wg-posters{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+.wg-pp{position:relative; padding:0; border:0; border-radius:16px; overflow:hidden; aspect-ratio:3/4; cursor:pointer; background:#221A3C; box-shadow:0 16px 32px -18px rgba(30,16,90,.7); transition:transform .35s var(--ease)}
+.wg-pp:nth-child(1){transform:rotate(-2.5deg)}.wg-pp:nth-child(3){transform:rotate(2.5deg)}.wg-pp:nth-child(2){transform:translateY(-8px)}
+.wg-pp:hover{transform:translateY(-6px) rotate(0)}
+.wg-pp img{width:100%; height:100%; object-fit:cover; display:block}
+.wg-pp span{position:absolute; left:0; right:0; bottom:0; padding:28px 10px 10px; text-align:left; color:#fff; font:700 14px/1.25 'Baloo Tamma 2','Anek Kannada',sans-serif; background:linear-gradient(0deg,rgba(10,6,30,.9),transparent)}
+.wg-bk{display:flex; flex-direction:column; gap:10px}
+.wg-bk div{display:flex; align-items:stretch; border-radius:12px; overflow:hidden; background:var(--stage); border:1px solid var(--line)}
+.wg-bk i{width:12px; flex:none}
+.wg-bk em{font-style:normal; padding:11px 14px; display:flex; flex-direction:column; gap:2px}
+.wg-bk b{font-size:16.5px; line-height:1.3; font-family:'Baloo Tamma 2','Anek Kannada',sans-serif}
+.wg-bk small{font-size:13px; color:var(--ink2)}
+.wg-films{display:flex; gap:18px; justify-content:center; flex-wrap:wrap}
+.wg-film{position:relative; width:min(100%,270px); aspect-ratio:3/4; border-radius:14px; overflow:hidden; color:#fff; text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:26px 38px;
+  background:radial-gradient(90% 70% at 50% 28%,#4A2C86 0%,#241552 50%,#0F0A28 100%); border:1px solid rgba(255,214,150,.35); box-shadow:0 24px 48px -22px rgba(30,16,90,.8)}
+.wg-film::before,.wg-film::after{content:""; position:absolute; top:0; bottom:0; width:22px; background:#0A0620 repeating-linear-gradient(180deg,transparent 0 9px,rgba(255,238,205,.82) 9px 19px,transparent 19px 28px); background-size:100% 28px,100% 28px; -webkit-mask:radial-gradient(circle at 50% 14px,#000 5px,transparent 5.5px) 0 0/22px 28px repeat-y; mask:radial-gradient(circle at 50% 14px,#000 5px,transparent 5.5px) 0 0/22px 28px repeat-y; opacity:.9}
+.wg-film::before{left:0}.wg-film::after{right:0}
+.wg-film img.wg-fp{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+.wg-fk{font-size:11.5px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#FFD58A; margin-bottom:12px}
+.wg-ft{font:700 clamp(34px,5vw,48px)/1.1 'Baloo Tamma 2','Anek Kannada',sans-serif; text-shadow:0 0 28px rgba(255,190,110,.4)}
+.wg-fl{margin-top:12px; font-size:14.5px; line-height:1.55; color:#DCD5F5}
+.wg-fr{margin-top:12px; font-size:13px; font-weight:700; letter-spacing:.08em; color:#FFE6B8}
+.wg-film.has-p{padding:0}
+.wg-film.has-p::before,.wg-film.has-p::after{display:none}
+/* music player */
+.mp{background:radial-gradient(120% 120% at 0% 0%,#34247A,#160F3C 62%,#0E0928); border:1px solid rgba(255,214,150,.3); border-radius:20px; padding:22px; color:#fff; box-shadow:0 22px 46px -24px rgba(30,16,90,.8)}
+.mp-now{display:flex; gap:18px; align-items:center}
+.mp-disc{position:relative; flex:none; width:104px; height:104px; border-radius:50%; background:conic-gradient(from 0deg,#14102e,#2a2358,#14102e,#2a2358,#14102e); box-shadow:0 10px 24px -10px #000, inset 0 0 0 2px rgba(255,255,255,.06); display:grid; place-items:center}
+.mp-disc::before{content:""; position:absolute; inset:7px; border-radius:50%; background:repeating-radial-gradient(circle,transparent 0 3px,rgba(255,255,255,.05) 3px 4px)}
+.mp-disc img{position:relative; width:46px; height:46px; border-radius:50%; background:#fff; object-fit:cover}
+.mp.playing .mp-disc{animation:mpSpin 7s linear infinite}
+@keyframes mpSpin{to{transform:rotate(360deg)}}
+.mp-tt b{display:block; font:700 19px/1.3 'Baloo Tamma 2','Anek Kannada',sans-serif}
+.mp-tt small{display:block; color:#CFC6F0; font-size:14px; margin-top:2px}
+.mp-bar{display:flex; align-items:center; gap:10px; margin:18px 0 8px; font-size:12.5px; color:#CFC6F0; font-variant-numeric:tabular-nums}
+.mp-bar input{flex:1; accent-color:#FFC76B; height:4px; cursor:pointer}
+.mp-ctl{display:flex; justify-content:center; align-items:center; gap:16px}
+.mp-ctl button{width:42px; height:42px; border-radius:50%; border:1px solid rgba(255,255,255,.25); background:rgba(255,255,255,.08); color:#fff; display:grid; place-items:center; cursor:pointer; transition:transform .2s var(--ease),background .2s}
+.mp-ctl button:hover{background:rgba(255,255,255,.18); transform:scale(1.06)}
+.mp-ctl button svg{width:18px; height:18px; fill:#fff}
+.mp-ctl .mp-go{width:56px; height:56px; background:linear-gradient(135deg,#FFD58A,#F2A93B); border:0; box-shadow:0 10px 22px -8px rgba(242,169,59,.7)}
+.mp-ctl .mp-go svg{width:24px; height:24px; fill:#3B2300}
+.mp-list{display:flex; flex-direction:column; gap:6px; margin:6px 0 0}
+.mp-row{display:flex; align-items:center; gap:12px; text-align:left; padding:10px 14px; border-radius:12px; border:1px solid var(--line); background:var(--paper); cursor:pointer; font-family:inherit; transition:all .2s}
+.mp-row:hover{border-color:var(--violet)}
+.mp-row.on{background:var(--violet-soft); border-color:#CFC4F2}
+.mp-n{width:22px; flex:none; font-weight:700; font-size:13px; color:var(--violet); text-align:center}
+.mp-row b{display:block; font-size:16px; font-family:'Baloo Tamma 2','Anek Kannada',sans-serif; line-height:1.3}
+.mp-row small{display:block; font-size:13px; color:var(--ink2)}
+@media (max-width:860px){
+  .wg-panel{grid-template-columns:1fr; padding:22px 20px; gap:24px}
+  .wg-tab{padding:10px 15px; font-size:14.5px}
+  .wg-posters{max-width:420px}
+}
+@media (max-width:520px){.mp-disc{width:84px; height:84px}.mp-disc img{width:38px; height:38px}}
 </style>
 </head>
 <body>
@@ -1695,6 +1767,7 @@ html[data-lang="en"] .stg-quote{font-family:'Fraunces',serif; font-style:italic;
     <nav id="nav">
       <a href="#kammata" id="navK" class="navk" data-i18n="nav.kammata" hidden></a>
       <a href="#about" data-i18n="nav.about"></a>
+      <a href="#wings" data-i18n="nav.wings"></a>
       <a href="#plays" data-i18n="nav.plays"></a>
       <a href="#journey" data-i18n="nav.journey"></a>
       <a href="#team" data-i18n="nav.team"></a>
@@ -1818,6 +1891,16 @@ html[data-lang="en"] .stg-quote{font-family:'Fraunces',serif; font-style:italic;
     </div>
   </section>
 
+  <!-- WINGS -->
+  <section class="sect wrap" id="wings">
+    <div class="sect-head rise">
+      <div class="eyebrow" data-i18n="wings.eyebrow"></div>
+      <h2 class="display" data-i18n="wings.h"></h2>
+      <p data-i18n="wings.sub"></p>
+    </div>
+    <div class="wg rise">
+      <div class="wg-tabs" role="tablist" id="wgTabs"></div>
+      <div class="wg-panel" id="wgPanel" role="tabpanel"></div>
     </div>
   </section>
 
@@ -2098,6 +2181,22 @@ const UI = {
   'k.cover':       {kn:'ಮುಖಪುಟ', en:'Cover'},
   'nav.invite':    {kn:'ಆಹ್ವಾನ', en:'Invite us'},
   'nav.journey':   {kn:'ಪ್ರಯಾಣ', en:'Journey'},
+  'nav.wings':     {kn:'ವಿಭಾಗಗಳು', en:'Wings'},
+  'wg.theatre':    {kn:'ರಂಗಭೂಮಿ', en:'Theatre'},
+  'wg.music':      {kn:'ಸಂಗೀತ', en:'Music'},
+  'wg.books':      {kn:'ಪುಸ್ತಕ ಪ್ರಕಾಶನ', en:'Book publishing'},
+  'wg.cinema':     {kn:'ಸಿನಿಮಾ', en:'Cinema'},
+  'wg.bk':         {kn:'ಪ್ರಕಟಿತ ಪುಸ್ತಕಗಳು', en:'books published'},
+  'wg.allbooks':   {kn:'ಎಲ್ಲಾ ಪುಸ್ತಕಗಳು', en:'All the books'},
+  'wg.cine':       {kn:'ಸಿನಿಮಾ ಕಾರ್ಯಕ್ರಮಗಳು', en:'Cinema programmes'},
+  'wg.trailer':    {kn:'ಟ್ರೈಲರ್ ನೋಡಿ', en:'Watch the trailer'},
+  'wg.film':       {kn:'ಕಾಜಾಣದ ಸಿನಿಮಾ', en:'A Kaajaana film'},
+  'wg.release':    {kn:'ಬಿಡುಗಡೆ', en:'Release'},
+  'wg.play':       {kn:'ಪ್ಲೇ', en:'Play'},
+  'wg.pause':      {kn:'ನಿಲ್ಲಿಸಿ', en:'Pause'},
+  'wg.prev':       {kn:'ಹಿಂದಿನ ಹಾಡು', en:'Previous track'},
+  'wg.next':       {kn:'ಮುಂದಿನ ಹಾಡು', en:'Next track'},
+  'wg.seek':       {kn:'ಹಾಡಿನ ಸ್ಥಾನ', en:'Seek'},
   'rc.pics':       {kn:'ಚಿತ್ರ ನೋಡಿ', en:'View picture'},
   'nav.plays':     {kn:'ನಾಟಕಗಳು', en:'Plays'},
   'nav.team':      {kn:'ತಂಡ', en:'Team'},
@@ -2138,6 +2237,7 @@ const ICONS = {
   smile:      'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM8.5 14a4 4 0 0 0 7 0M9 9.5h.01M15 9.5h.01',
   drum:       'M4 9c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 9v6c0 1.7 3.6 3 8 3s8-1.3 8-3V9M8 14l-2 5M16 14l2 5',
   book:       'M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h6',
+  music:      'M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM21 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',
   heart:      'M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z',
   location:   'M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7ZM12 11.5A2.5 2.5 0 1 0 12 6.5a2.5 2.5 0 0 0 0 5Z',
   stage:      'M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6',
@@ -2175,7 +2275,7 @@ const monogram = p => L(p.mono) || initialOf(L(p.n));   // stored initials win
 
 let STR = Object.assign({}, UI);
 let LEDGER = [], UPCOMING = [], TAGS = [], PLAYS = [], JOURNEY = [],
-    LEADS = [], CREW = [], SVCS = [], VOICES = [], SOCIAL = [], REACH = [], PROGS = [], BOOKS = [], HONOURS = [], REGADDR = null, WINGS = [], RECEIVED = [], REVFORM = '', VIDS = [], VREVS = [];
+    LEADS = [], CREW = [], SVCS = [], VOICES = [], SOCIAL = [], REACH = [], PROGS = [], BOOKS = [], HONOURS = [], REGADDR = null, TRACKS = [], FILMS = [], RECEIVED = [], REVFORM = '', VIDS = [], VREVS = [];
 
 function applyContent(C){
   const flat = {};                                     // {about:{h:…}} -> {'about.h':…}
@@ -2198,7 +2298,8 @@ function applyContent(C){
   SHOWS    = (C.shows || []).slice().sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
   SHOWNAMES = C.shownames || [];
   BOOKS    = C.books      || [];
-  WINGS    = C.wings      || [];
+  TRACKS   = (C.tracks || []).filter(k => k && String(k.src || '').trim());
+  FILMS    = (C.cinema && C.cinema.films) || [];
   RECEIVED = C.received   || [];
   VIDS     = (C.videos || []).filter(v => v && ytId(v.u));
   VREVS    = (C.videoReviews || []).filter(v => v && ytId(v.u));
@@ -2256,10 +2357,105 @@ function paintLedger(){
   ).join('');
 }
 
+/* ── wings: theatre, music, book publishing, cinema ───────── */
+let wgSel = 'theatre', tI = 0;
+const AUD = new Audio(); AUD.preload = 'none';
+const wgList = () => [{k:'theatre', icon:'stage'}].concat(TRACKS.length ? [{k:'music', icon:'music'}] : [], [{k:'books', icon:'book'}, {k:'cinema', icon:'film'}]);
 function paintWings(){
-  const wrap = document.getElementById('wingsWrap'); wrap.hidden = !WINGS.length;
-  document.getElementById('wingsH').textContent = t('about.wingsH');
-  document.getElementById('wings').innerHTML = WINGS.map(w => `<a class="wing" href="${esc(w.href || '#')}"><svg viewBox="0 0 24 24"><path d="${icon(w.icon || 'stage')}"/></svg><b>${esc(L(w.t))}</b><span>${esc(L(w.d))}</span></a>`).join('');
+  const L2 = wgList(); if (!L2.some(x => x.k === wgSel)) wgSel = L2[0].k;
+  document.getElementById('wgTabs').innerHTML = L2.map(x =>
+    `<button type="button" class="wg-tab" role="tab" id="wgt-${x.k}" aria-selected="${x.k === wgSel}" tabindex="${x.k === wgSel ? 0 : -1}" data-wg="${x.k}"><svg viewBox="0 0 24 24"><path d="${icon(x.icon)}"/></svg>${esc(t('wg.' + x.k))}</button>`).join('');
+  paintWingPanel();
+}
+function paintWingPanel(){
+  const el = document.getElementById('wgPanel'); el.setAttribute('aria-labelledby', 'wgt-' + wgSel);
+  el.innerHTML = ({theatre: wgTheatre, music: wgMusic, books: wgBooks, cinema: wgCinema}[wgSel] || wgTheatre)();
+  if (wgSel === 'music') bindMusic();
+}
+const wgStat = (v, lab) => `<span><b>${v}</b><small>${esc(lab)}</small></span>`;
+function wgTheatre(){
+  const pl = PLAYS.map((p, i) => ({p, i})).filter(x => x.p.img && !x.p.soon).slice(0, 3);
+  const st = LEDGER.slice(0, 2).map(r => wgStat(n(r.n) + (r.suffix || ''), L(r))).join('');
+  return `<div class="wg-t"><h3 class="display">${esc(t('wg.theatre'))}</h3><p>${esc(t('wings.theatreP'))}</p>
+    ${st ? `<div class="wg-st">${st}</div>` : ''}
+    <div class="wg-act"><a class="btn btn-primary" href="#plays">${esc(t('cta.see'))}</a><button type="button" class="btn btn-ghost" data-diary="">${esc(t('d.sheet'))}</button></div></div>
+    <div class="wg-v">${pl.length ? `<div class="wg-posters">${pl.map(x => `<button type="button" class="wg-pp" data-wgplay="${x.i}"><img src="${esc(x.p.img)}" alt="" loading="lazy" onerror="this.parentNode.remove()"><span>${esc(L(x.p.t))}</span></button>`).join('')}</div>` : ''}</div>`;
+}
+function wgBooks(){
+  const bs = BOOKS.slice().sort((a, b) => (b.y || 0) - (a.y || 0)).slice(0, 4);
+  const yrs = BOOKS.map(b => +b.y).filter(Boolean), first = yrs.length ? Math.min(...yrs) : 0;
+  const st = [BOOKS.length ? wgStat(n(BOOKS.length), t('wg.bk')) : '', first ? wgStat(lang === 'kn' ? n(first) + 'ರಿಂದ' : 'Since ' + first, L(BOOKS.find(b => +b.y === first).imp) || t('shelf.booksH')) : ''].join('');
+  return `<div class="wg-t"><h3 class="display">${esc(t('wg.books'))}</h3><p>${esc(t('wings.booksP'))}</p>
+    ${st ? `<div class="wg-st">${st}</div>` : ''}
+    <div class="wg-act"><a class="btn btn-primary" href="#shelf">${esc(t('wg.allbooks'))}</a></div></div>
+    <div class="wg-v"><div class="wg-bk">${bs.map((b, i) => `<div><i style="background:${SWATCH[i % SWATCH.length]}"></i><em><b>${esc(L(b.t))}</b><small>${esc([L(b.by), n(b.y)].filter(Boolean).join(' · '))}</small></em></div>`).join('')}</div></div>`;
+}
+function wgCinema(){
+  const tr = FILMS.find(f => ytId(f.trailer));
+  const films = FILMS.map(f => `<div class="wg-film${f.poster ? ' has-p' : ''}">${f.poster ? `<img class="wg-fp" src="${esc(f.poster)}" alt="${esc(L(f.t))}" onerror="this.parentNode.classList.remove('has-p'); this.remove()">` : ''}
+      <span class="wg-fk">${esc(t('wg.film'))}</span><span class="wg-ft">${esc(L(f.t))}</span>
+      ${L(f.line) ? `<span class="wg-fl">${esc(L(f.line))}</span>` : ''}${L(f.release) ? `<span class="wg-fr">${esc(t('wg.release'))}: ${esc(L(f.release))}</span>` : ''}</div>`).join('');
+  return `<div class="wg-t"><h3 class="display">${esc(t('wg.cinema'))}</h3><p>${esc(t('wings.cinemaP'))}</p>
+    <div class="wg-act">${tr ? `<button type="button" class="btn btn-primary" data-wgtrailer="${FILMS.indexOf(tr)}">${esc(t('wg.trailer'))}</button>` : ''}<a class="btn ${tr ? 'btn-ghost' : 'btn-primary'}" href="#programmes">${esc(t('wg.cine'))}</a></div></div>
+    <div class="wg-v">${films ? `<div class="wg-films">${films}</div>` : ''}</div>`;
+}
+/* music player: one <audio> lives outside the panel, so switching language never stops the song */
+const mpFmt = s => { if (!isFinite(s) || s < 0) s = 0; return Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0'); };
+const pauseMusic = () => { try { AUD.pause(); } catch (e) {} };
+function wgMusic(){
+  const k = TRACKS[tI] || TRACKS[0];
+  return `<div class="wg-t"><h3 class="display">${esc(t('wg.music'))}</h3><p>${esc(t('wings.musicP'))}</p>
+    <div class="mp-list">${TRACKS.map((x, i) => `<button type="button" class="mp-row${i === tI ? ' on' : ''}" data-mt="${i}"><span class="mp-n">${n(i + 1)}</span><span><b>${esc(L(x.t))}</b>${L(x.by) ? `<small>${esc(L(x.by))}</small>` : ''}</span></button>`).join('')}</div></div>
+    <div class="wg-v"><div class="mp" id="mp">
+      <div class="mp-now"><span class="mp-disc"><img src="${esc(k.cover || 'images/kaajaana-mark.png')}" alt="" onerror="this.src='images/kaajaana-mark.png'"></span>
+        <span class="mp-tt"><b id="mpT">${esc(L(k.t))}</b><small id="mpB">${esc(L(k.by))}</small></span></div>
+      <div class="mp-bar"><span id="mpC">0:00</span><input type="range" id="mpR" min="0" max="1000" value="0" aria-label="${esc(t('wg.seek'))}"><span id="mpD">0:00</span></div>
+      <div class="mp-ctl">
+        <button type="button" id="mpPrev" aria-label="${esc(t('wg.prev'))}"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+        <button type="button" class="mp-go" id="mpGo" aria-label="${esc(t('wg.play'))}"><svg viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z"/></svg></button>
+        <button type="button" id="mpNext" aria-label="${esc(t('wg.next'))}"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+      </div></div></div>`;
+}
+function mpLoad(i, go){
+  if (!TRACKS.length) return;
+  i = (i + TRACKS.length) % TRACKS.length;
+  const src = new URL(String(TRACKS[i].src).trim(), location.href).href;
+  if (i !== tI || AUD.src !== src){ tI = i; AUD.src = src; }
+  if (go){ stopVids(); AUD.play().catch(() => {}); }
+  if (wgSel === 'music') paintWingPanel(); else mpSync();
+}
+function mpSync(){
+  const mp = document.getElementById('mp'); if (!mp) return;
+  mp.classList.toggle('playing', !AUD.paused && !AUD.ended);
+  const go = document.getElementById('mpGo');
+  go.innerHTML = `<svg viewBox="0 0 24 24"><path d="${AUD.paused ? 'M8 5.2v13.6L19 12z' : 'M7 5h3.5v14H7zM13.5 5H17v14h-3.5z'}"/></svg>`;
+  go.setAttribute('aria-label', t(AUD.paused ? 'wg.play' : 'wg.pause'));
+  const d = AUD.duration, r = document.getElementById('mpR');
+  document.getElementById('mpC').textContent = mpFmt(AUD.currentTime); document.getElementById('mpD').textContent = isFinite(d) ? mpFmt(d) : '0:00';
+  if (document.activeElement !== r) r.value = isFinite(d) && d ? Math.round(AUD.currentTime / d * 1000) : 0;
+}
+function bindMusic(){
+  document.getElementById('mpGo').onclick = () => { if (!AUD.src) mpLoad(tI, true); else if (AUD.paused){ stopVids(); AUD.play().catch(() => {}); } else AUD.pause(); };
+  document.getElementById('mpPrev').onclick = () => mpLoad(tI - 1, true);
+  document.getElementById('mpNext').onclick = () => mpLoad(tI + 1, true);
+  const r = document.getElementById('mpR');
+  r.oninput = () => { if (isFinite(AUD.duration)) AUD.currentTime = r.value / 1000 * AUD.duration; };
+  document.querySelectorAll('[data-mt]').forEach(b => b.onclick = () => mpLoad(+b.dataset.mt, true));
+  mpSync();
+}
+['timeupdate','play','pause','loadedmetadata','durationchange'].forEach(ev => AUD.addEventListener(ev, mpSync));
+AUD.addEventListener('ended', () => { if (TRACKS.length > 1) mpLoad(tI + 1, true); else mpSync(); });
+document.addEventListener('click', e => {
+  const tab = e.target.closest('[data-wg]'); if (tab){ wgSel = tab.dataset.wg; paintWings(); return; }
+  const pp = e.target.closest('[data-wgplay]'); if (pp){ openSheet(+pp.dataset.wgplay); return; }
+  const tb = e.target.closest('[data-wgtrailer]'); if (tb){ const f = FILMS[+tb.dataset.wgtrailer]; if (f){ pauseMusic(); openVid({u: f.trailer, t: f.t}, tb); } }
+});
+document.addEventListener('keydown', e => {
+  const tab = e.target.closest && e.target.closest('.wg-tab'); if (!tab || !/^Arrow(Left|Right)$/.test(e.key)) return;
+  const L2 = wgList(), i = L2.findIndex(x => x.k === wgSel), j = (i + (e.key === 'ArrowRight' ? 1 : -1) + L2.length) % L2.length;
+  wgSel = L2[j].k; paintWings(); const nt = document.getElementById('wgt-' + wgSel); if (nt) nt.focus();
+});
+
 /* ── awards and recognition ───────────────────────────────── */
 const SEAL = 'M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z';
 function paintRecog(){
@@ -2882,7 +3078,7 @@ document.body.appendChild(vmod);
 let vmodOpener = null;
 function openVid(v, opener){
   const id = ytId(v.u); if (!id) return;
-  stopVids(); vmodOpener = opener || null;
+  stopVids(); pauseMusic(); vmodOpener = opener || null;
   vmod.querySelector('.vmod-box').innerHTML = vidFrame(id);
   vmod.querySelector('.vmod-cap').textContent = v.t ? [L(v.t), L(v.who)].filter(Boolean).join(' · ') : [diaName(v.play), vidCap(v)].filter(Boolean).join(' · ');
   vmod.hidden = false; document.body.style.overflow = 'hidden';
@@ -2898,7 +3094,7 @@ window.addEventListener('popstate', () => closeVid());
 vmod.addEventListener('click', e => { if (e.target === vmod || e.target.closest('.vmod-x')) closeVid(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !vmod.hidden){ e.stopImmediatePropagation(); closeVid(); } }, true);
 document.addEventListener('click', e => {
-  const f = e.target.closest('.vfac'); if (f){ stopVids(); f.outerHTML = `<div class="vlive">${vidFrame(f.dataset.yt)}</div>`; return; }
+  const f = e.target.closest('.vfac'); if (f){ stopVids(); pauseMusic(); f.outerHTML = `<div class="vlive">${vidFrame(f.dataset.yt)}</div>`; return; }
   const w = e.target.closest('[data-vidw]'); if (w){ const v = VIDS[+w.dataset.vidw]; if (v) openVid(v, w); }
 });
 

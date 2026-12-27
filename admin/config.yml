@@ -724,6 +724,60 @@ collections:
           fields:
           - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
           - {label: English, name: en, widget: string, required: false}
+      - label: ವಿಭಾಗಗಳು · Wings section (Theatre, Music, Book publishing, Cinema)
+        name: wings
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small label
+          name: eyebrow
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Heading
+          name: h
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: One line under the heading
+          name: sub
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: Theatre text
+          name: theatreP
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
+          - {label: English, name: en, widget: text, required: false}
+        - label: Music text
+          name: musicP
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
+          - {label: English, name: en, widget: text, required: false}
+        - label: Book publishing text
+          name: booksP
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
+          - {label: English, name: en, widget: text, required: false}
+        - label: Cinema text
+          name: cinemaP
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
+          - {label: English, name: en, widget: text, required: false}
       - label: ಪುಸ್ತಕ ಮತ್ತು ಗೌರವ ವಿಭಾಗ · Books and honours section
         name: shelf
         widget: object
@@ -1548,35 +1602,76 @@ collections:
         fields:
         - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
         - {label: English, name: en, widget: string, required: false}
-      - label: ವಿವರ · Details
+      - label: ವಿವರ · Details (optional)
         name: d
         widget: object
         required: false
         fields:
         - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
         - {label: English, name: en, widget: text, required: false}
-    - label: ನಾಲ್ಕು ಕವಲುಗಳು · The four wings (About section)
-      name: wings
+      - {label: 'Year (optional)', name: y, widget: string, required: false}
+      - {label: 'Play title in English (optional, adds an About the play link)', name: play, widget: string, required: false}
+      - label: ಚಿತ್ರಗಳು ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ · Photos and certificate (up to 3 show)
+        name: pics
+        widget: list
+        required: false
+        collapsed: true
+        summary: '{{fields.src}}'
+        fields:
+        - {label: Picture, name: src, widget: image}
+    - label: 🎬 ಸಿನಿಮಾ ವಿಭಾಗ · Cinema wing (films)
+      name: cinema
+      widget: object
+      collapsed: true
+      fields:
+      - label: Films
+        name: films
+        widget: list
+        summary: '{{fields.t.en}}'
+        fields:
+        - label: ಸಿನಿಮಾದ ಹೆಸರು · Film title
+          name: t
+          widget: object
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string}
+          - {label: English, name: en, widget: string}
+        - label: ಒಂದು ಸಾಲು · One line under the title (for example Releasing on 12 January)
+          name: line
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - label: ಬಿಡುಗಡೆ ದಿನಾಂಕ · Release date (optional)
+          name: release
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
+        - {label: 'Poster (optional). When added, it replaces the title card', name: poster, widget: image, required: false}
+        - {label: 'Trailer link on YouTube (optional). Adds a Watch the trailer button', name: trailer, widget: string, required: false}
+    - label: 🎵 ಸಂಗೀತ ವಿಭಾಗ · Music wing (tracks). The Music tab appears once there is a track
+      name: tracks
       widget: list
       collapsed: true
       summary: '{{fields.t.en}}'
       fields:
-      - {label: Icon, name: icon, widget: select, options: [stage, workshop, street, class, pen, leaf, film, smile, drum, book, heart]}
-      - {label: 'Link to a section, e.g. #plays, #shelf, #programmes', name: href, widget: string}
-      - label: ಶೀರ್ಷಿಕೆ · Title
+      - label: ಹಾಡಿನ ಹೆಸರು · Track title
         name: t
         widget: object
-        required: false
         fields:
-        - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
-        - {label: English, name: en, widget: string, required: false}
-      - label: ವಿವರ · One line
-        name: d
+        - {label: ಕನ್ನಡ, name: kn, widget: string}
+        - {label: English, name: en, widget: string}
+      - label: ಯಾರು · Singer or composer (optional)
+        name: by
         widget: object
         required: false
         fields:
         - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
         - {label: English, name: en, widget: string, required: false}
+      - {label: 'Audio file (mp3). Upload it, or paste a direct link to the file', name: src, widget: file, media_folder: '/audio', public_folder: 'audio'}
+      - {label: 'Cover picture (optional). The Kaajaana mark shows when empty', name: cover, widget: image, required: false}
     - {label: 'ವಿಮರ್ಶೆ ಬರೆಯಲು ಲಿಂಕ್ · Review form link (a Google Form, must start with https://). Shows a Write a review button; leave empty to hide', name: reviewForm, widget: string, required: false}
     - label: ನೋಂದಾಯಿತ ವಿಳಾಸ · Registered address (contact panel)
       name: regaddr
