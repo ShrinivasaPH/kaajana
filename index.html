@@ -1566,16 +1566,30 @@ html[data-lang="kn"] .hero h1,html[data-lang="en"] .hero h1{margin-top:8px; font
 .stg-quote::after{transform:scaleX(-1)}
 html[data-lang="en"] .stg-quote{font-family:'Fraunces',serif; font-style:italic; font-weight:500; letter-spacing:.015em}
 .stg-h1{position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; border:0}
+/* milestone band, in brass */
+.st-band{position:relative; z-index:9; overflow:hidden; background:linear-gradient(180deg,#2e0a22,#1a0615); border-bottom:1px solid rgba(201,162,74,.55);
+  mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent); -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.st-band[hidden]{display:none}
+.st-bt{display:flex; width:max-content; animation:slide 70s linear infinite}
+.st-band:hover .st-bt{animation-play-state:paused}
+.st-bi{display:flex; align-items:center; padding:12px 0 12px 26px; font:600 15.5px/1.3 'Baloo Tamma 2','Anek Kannada',sans-serif; color:#F3D99A; white-space:nowrap}
+html[data-lang="en"] .st-bi{font-family:'Fraunces',serif; font-weight:500; letter-spacing:.02em}
+.st-bi::after{content:"\2726"; margin-left:26px; color:#C9A24A; font-size:12px}
 @media (max-width:760px){
-  .stg{min-height:0; padding:30px 0 38px}
-  .st-curt{width:11vw}
-  .st-pelmet{height:30px}
-  .stg-logo{width:min(78vw,380px)}
-  .stg-quote{font-size:19px; gap:10px; margin-top:16px}
+  .st-stage{min-height:0; padding:62px 0 70px}
+  .stg-logo{width:min(76vw,360px)}
+  .stg-quote{font-size:19px; gap:10px; margin-top:14px}
   .stg-quote::before,.stg-quote::after{width:20px}
-  .stg .cta-row{flex-direction:row; flex-wrap:wrap; margin-top:20px}
-  .stg .cta-row .btn{width:auto; flex:1 1 auto; justify-content:center}
-  .st-floor{height:16%}
+  .st-val{height:34px}
+  .st-floor{height:52px}
+  .st-curt{animation-name:curtOpenM}
+  @keyframes curtOpenM{from{transform:scaleX(1)}to{transform:scaleX(.2)}}
+  .st-bi{font-size:14px; padding-left:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  .st-curt{animation:none; transform:scaleX(.27)} .st-curt .fab{animation:none}
+  .st-cone,.st-pool,.stg-logo,.stg-quote{animation:none; opacity:1}
+  .st-bt{animation:none}
 }
 
 /* ── vision and mission ── */
@@ -1825,6 +1839,7 @@ html[data-lang="en"] .stg-quote{font-family:'Fraunces',serif; font-style:italic;
         <h1 class="display stg-h1" id="heroTitle"></h1>
       </div>
     </div>
+    <div class="st-band" id="stBandWrap" hidden aria-hidden="true"><div class="st-bt" id="stBand"></div></div>
     <div class="bell" hidden><div class="marquee"><div class="marquee-track" id="ticker"></div></div></div>
   </section>
 
@@ -2360,6 +2375,16 @@ function paintStatic(){
     esc(t('hero.titleLead')) + (mark ? ` <em>${esc(mark)}</em>` : '');
 }
 
+function paintBand(){
+  const w = document.getElementById('stBandWrap'), el = document.getElementById('stBand'); if (!w || !el) return;
+  const items = [];
+  LEDGER.slice(0, 1).forEach(r => items.push(n(r.n) + (r.suffix || '') + ' ' + L(r)));
+  RECEIVED.forEach(r => { const x = L(r.t); if (x) items.push(x); });
+  const clean = items.filter(Boolean);
+  if (clean.length < 3){ w.hidden = true; return; }
+  const row = clean.map(x => `<span class="st-bi">${esc(x)}</span>`).join('');
+  el.innerHTML = row + row + row + row; w.hidden = false;
+}
 function paintTicker(){
   const row = UPCOMING.map(u => `<span class="tick"><span class="dot"></span><b>${esc(L(u))}</b></span>`).join('');
   document.getElementById('ticker').innerHTML = row + row;
@@ -3593,7 +3618,7 @@ async function boot(){
 }
 
 function render(){
-  paintStatic(); paintTicker(); paintKammata(); paintLedger(); paintWings(); paintChips(); paintPlays();
+  paintStatic(); paintTicker(); paintBand(); paintKammata(); paintLedger(); paintWings(); paintChips(); paintPlays();
   paintSocial(); paintCall(); paintOffice();
   paintJourney(); paintTeam(); paintSvc(); paintProg(); paintShelf(); paintRecog(); paintAddr(); paintVoices(); paintHub(); paintAlbumLinks(); paintRevHome(); paintVR(); if (!document.getElementById('rev').hidden) paintRev(); paintDiaCta(); if (!document.getElementById('dia').hidden) paintDia(); if (curAlb) { curAlb = albById(curAlb.id) || curAlb; paintAlbum(); } paintReach();
   document.title = lang === 'kn' ? 'ಕಾಜಾಣ · ಸಾಹಿತ್ಯ ಕಲೆಗಳ ತಾಣ · ಬೆಂಗಳೂರು' : 'Kaajaana · Literature and the arts · Bengaluru';
