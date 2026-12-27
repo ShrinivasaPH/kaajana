@@ -7550,5 +7550,402 @@
       }
     ]
   },
-  "tracks": []
+  "tracks": [
+    {
+      "t": {
+        "kn": "Gombe Gombe",
+        "en": "Gombe Gombe"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/gombe-gombe.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Anna Anna",
+        "en": "Anna Anna"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/anna-anna.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Udho Udho (Bit)",
+        "en": "Udho Udho (Bit)"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/udho-udho-bit.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Udho Ellavva",
+        "en": "Udho Ellavva"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/udho-ellavva.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Ellara Noovanu",
+        "en": "Ellara Noovanu"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/ellara-noovanu.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Sakala Jeevadali",
+        "en": "Sakala Jeevadali"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/sakala-jeevadali.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Muttu Muttalla",
+        "en": "Muttu Muttalla"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/muttu-muttalla.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Devi Adalavo",
+        "en": "Devi Adalavo"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/devi-adalavo.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Ellama Taaye",
+        "en": "Ellama Taaye"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/ellama-taaye.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Maata Manjappa Jogati",
+        "en": "Maata Manjappa Jogati"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/maata-manjappa-jogati.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Manjamma Jogati",
+        "en": "Manjamma Jogati"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/manjamma-jogati.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Kannika Parameshwari",
+        "en": "Kannika Parameshwari"
+      },
+      "by": {
+        "kn": "ಮಾತಾ",
+        "en": "Maatha"
+      },
+      "src": "Audio/Maatha/kannika-parameshwari.mp3",
+      "cover": "images/plays/maatha.jpg"
+    },
+    {
+      "t": {
+        "kn": "Saalu Marada Thayi Thimmakka",
+        "en": "Saalu Marada Thayi Thimmakka"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/saalu-marada-thayi-thimmakka.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Tumkuru Jille",
+        "en": "Tumkuru Jille"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/tumkuru-jille.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Ha Ha (Alap)",
+        "en": "Ha Ha (Alap)"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/ha-ha-alap.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Bhumi Thayi Ivalu (Alap)",
+        "en": "Bhumi Thayi Ivalu (Alap)"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/bhumi-thayi-ivalu-alap.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Bhumi Ivalu",
+        "en": "Bhumi Ivalu"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/bhumi-ivalu.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Doori Doori",
+        "en": "Doori Doori"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/doori-doori.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Teru Hontaitavva",
+        "en": "Teru Hontaitavva"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/teru-hontaitavva.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Kanasonda",
+        "en": "Kanasonda"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/kanasonda.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Maduve Maadi",
+        "en": "Maduve Maadi"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/maduve-maadi.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Keshava Devane",
+        "en": "Keshava Devane"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/keshava-devane.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Maineradale",
+        "en": "Maineradale"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/maineradale.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Gangavana Paadava",
+        "en": "Gangavana Paadava"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/gangavana-paadava.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Hasi Maddu Naati Maddu",
+        "en": "Hasi Maddu Naati Maddu"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/hasi-maddu-naati-maddu.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Sadagarava Kane",
+        "en": "Sadagarava Kane"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/sadagarava-kane.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Savira Sarati Biddavalu",
+        "en": "Savira Sarati Biddavalu"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/savira-sarati-biddavalu.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Marali Maneya",
+        "en": "Marali Maneya"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/marali-maneya.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Parapanchadolagella",
+        "en": "Parapanchadolagella"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/parapanchadolagella.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Jyoti Harito",
+        "en": "Jyoti Harito"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/jyoti-harito.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "So Ennire",
+        "en": "So Ennire"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/so-ennire.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Nine Ninu Nane",
+        "en": "Nine Ninu Nane"
+      },
+      "by": {
+        "kn": "ಸಾಲುಮರಗಳ ತಾಯಿ ತಿಮ್ಮಕ್ಕ",
+        "en": "Saalu Maragala Taayi Timmakka"
+      },
+      "src": "Audio/Salu Marada Timmakka/nine-ninu-nane.mp3",
+      "cover": "images/plays/timmakka.jpg"
+    },
+    {
+      "t": {
+        "kn": "Kathe Ela Thayi",
+        "en": "Kathe Ela Thayi"
+      },
+      "by": {
+        "kn": "ಆದಿಶಕ್ತಿ",
+        "en": "Adishakti"
+      },
+      "src": "Audio/Adi Shakthi/kathe-ela-thayi.mp3",
+      "cover": "images/plays/adishakti.jpg"
+    }
+  ]
 }

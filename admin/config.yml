@@ -1666,14 +1666,14 @@ collections:
         fields:
         - {label: ಕನ್ನಡ, name: kn, widget: string}
         - {label: English, name: en, widget: string}
-      - label: ಯಾರು · Singer or composer (optional)
+      - label: ಯಾವ ನಾಟಕದ ಹಾಡು · Play or singer (tracks with the same name are grouped together)
         name: by
         widget: object
         required: false
         fields:
         - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
         - {label: English, name: en, widget: string, required: false}
-      - {label: 'Audio file (mp3). Upload it, or paste a direct link to the file', name: src, widget: file, media_folder: '/audio', public_folder: 'audio'}
+      - {label: 'Audio file (mp3, keep it under 5 MB). Upload it, or paste a direct link to the file', name: src, widget: file, media_folder: '/Audio', public_folder: 'Audio'}
       - {label: 'Cover picture (optional). The Kaajaana mark shows when empty', name: cover, widget: image, required: false}
     - {label: 'ವಿಮರ್ಶೆ ಬರೆಯಲು ಲಿಂಕ್ · Review form link (a Google Form, must start with https://). Shows a Write a review button; leave empty to hide', name: reviewForm, widget: string, required: false}
     - label: ನೋಂದಾಯಿತ ವಿಳಾಸ · Registered address (contact panel)
