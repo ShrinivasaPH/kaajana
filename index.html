@@ -1704,6 +1704,18 @@ html[data-lang="en"] .stg-quote{font-family:'Fraunces',serif; font-style:italic;
 @media (max-width:520px){.mp-disc{width:84px; height:84px}.mp-disc img{width:38px; height:38px}}
 .collab{font-size:13px; font-weight:600; color:var(--violet)}
 .pill-first{background:linear-gradient(135deg,#FFE3A8,#FFC76B); color:#4A2C00}
+
+/* the voice line above the plays (added) */
+.vline{display:flex; align-items:center; justify-content:center; gap:clamp(12px,2.6vw,30px); margin:0 0 34px; padding:20px 0 26px; position:relative}
+.vline::after{content:""; position:absolute; left:50%; bottom:0; width:min(420px,70%); height:1px; transform:translateX(-50%); background:linear-gradient(90deg,transparent,rgba(91,60,196,.35),rgba(232,92,138,.35),rgba(255,166,48,.5),transparent)}
+.vline b{font-size:clamp(25px,4.3vw,46px); line-height:1.25; text-align:center; font-weight:700; letter-spacing:.005em;
+  background:linear-gradient(100deg,var(--violet) 0%,#8A5CE0 38%,var(--rose) 70%,var(--marigold) 100%); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent}
+.vl-w{display:flex; align-items:center; gap:4px; height:44px; flex:none; -webkit-mask-image:linear-gradient(90deg,transparent,#000 55%); mask-image:linear-gradient(90deg,transparent,#000 55%)}
+.vl-r{transform:scaleX(-1)}
+.vl-w i{display:block; width:4px; height:calc(var(--h) * 100%); border-radius:4px; background:linear-gradient(180deg,var(--rose),var(--violet)); transform-origin:center; animation:vwave 1.9s ease-in-out var(--d) infinite}
+@keyframes vwave{0%,100%{transform:scaleY(.4)}50%{transform:scaleY(1)}}
+@media (max-width:640px){.vl-w{height:28px; gap:3px}.vl-w i{width:3px}.vl-w i:nth-child(-n+3){display:none}}
+@media (prefers-reduced-motion:reduce){.vl-w i{animation:none}}
 </style>
 </head>
 <body>
@@ -1904,6 +1916,11 @@ html[data-lang="en"] .stg-quote{font-family:'Fraunces',serif; font-style:italic;
 
   <!-- PLAYS -->
   <section class="sect wrap" id="plays">
+    <div class="vline rise">
+      <span class="vl-w" aria-hidden="true"><i style="--h:0.3;--d:0.0s"></i><i style="--h:0.5;--d:0.13s"></i><i style="--h:0.38;--d:0.26s"></i><i style="--h:0.78;--d:0.39s"></i><i style="--h:0.55;--d:0.52s"></i><i style="--h:1;--d:0.65s"></i><i style="--h:0.62;--d:0.78s"></i><i style="--h:0.85;--d:0.91s"></i><i style="--h:0.45;--d:1.04s"></i><i style="--h:0.6;--d:1.17s"></i><i style="--h:0.32;--d:1.3s"></i></span>
+      <b class="display" data-i18n="plays.voice"></b>
+      <span class="vl-w vl-r" aria-hidden="true"><i style="--h:0.3;--d:0.0s"></i><i style="--h:0.5;--d:0.13s"></i><i style="--h:0.38;--d:0.26s"></i><i style="--h:0.78;--d:0.39s"></i><i style="--h:0.55;--d:0.52s"></i><i style="--h:1;--d:0.65s"></i><i style="--h:0.62;--d:0.78s"></i><i style="--h:0.85;--d:0.91s"></i><i style="--h:0.45;--d:1.04s"></i><i style="--h:0.6;--d:1.17s"></i><i style="--h:0.32;--d:1.3s"></i></span>
+    </div>
     <div class="sect-head rise">
       <div class="eyebrow" data-i18n="plays.eyebrow"></div>
       <h2 class="display" data-i18n="plays.h"></h2>

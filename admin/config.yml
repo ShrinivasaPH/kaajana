@@ -431,6 +431,13 @@ collections:
         widget: object
         collapsed: true
         fields:
+        - label: ಸಾಲು ಮೇಲೆ · Voice line above the plays
+          name: voice
+          widget: object
+          required: false
+          fields:
+          - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
+          - {label: English, name: en, widget: string, required: false}
         - label: Small label
           name: eyebrow
           widget: object
