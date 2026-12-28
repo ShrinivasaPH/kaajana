@@ -1683,6 +1683,7 @@ collections:
         - {label: English, name: en, widget: string, required: false}
       - {label: 'Audio file (mp3, keep it under 5 MB). Upload it, or paste a direct link to the file', name: src, widget: file, media_folder: '/Audio', public_folder: 'Audio'}
       - {label: 'Cover picture (optional). The Kaajaana mark shows when empty', name: cover, widget: image, required: false}
+      - {label: 'Length in seconds (optional, e.g. 214). Saves the page from opening every file to find it', name: dur, widget: number, value_type: float, required: false}
     - {label: 'ವಿಮರ್ಶೆ ಬರೆಯಲು ಲಿಂಕ್ · Review form link (a Google Form, must start with https://). Shows a Write a review button; leave empty to hide', name: reviewForm, widget: string, required: false}
     - label: ನೋಂದಾಯಿತ ವಿಳಾಸ · Registered address (contact panel)
       name: regaddr
