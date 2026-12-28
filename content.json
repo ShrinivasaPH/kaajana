@@ -7621,7 +7621,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/gombe-gombe.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 48.0
     },
     {
       "t": {
@@ -7633,7 +7634,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/anna-anna.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 52.7
     },
     {
       "t": {
@@ -7645,7 +7647,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/udho-udho-bit.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 22.5
     },
     {
       "t": {
@@ -7657,7 +7660,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/udho-ellavva.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 6.4
     },
     {
       "t": {
@@ -7669,7 +7673,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/ellara-noovanu.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 52.7
     },
     {
       "t": {
@@ -7681,7 +7686,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/sakala-jeevadali.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 48.7
     },
     {
       "t": {
@@ -7693,7 +7699,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/muttu-muttalla.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 15.5
     },
     {
       "t": {
@@ -7705,7 +7712,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/devi-adalavo.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 23.3
     },
     {
       "t": {
@@ -7717,7 +7725,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/ellama-taaye.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 81.1
     },
     {
       "t": {
@@ -7729,7 +7738,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/maata-manjappa-jogati.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 9.1
     },
     {
       "t": {
@@ -7741,7 +7751,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/manjamma-jogati.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 17.3
     },
     {
       "t": {
@@ -7753,7 +7764,8 @@
         "en": "Maatha"
       },
       "src": "Audio/Maatha/kannika-parameshwari.mp3",
-      "cover": "images/plays/maatha.jpg"
+      "cover": "images/plays/maatha.jpg",
+      "dur": 30.4
     },
     {
       "t": {
@@ -7765,7 +7777,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/saalu-marada-thayi-thimmakka.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 14.9
     },
     {
       "t": {
@@ -7777,7 +7790,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/tumkuru-jille.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 13.0
     },
     {
       "t": {
@@ -7789,7 +7803,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/ha-ha-alap.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 7.3
     },
     {
       "t": {
@@ -7801,7 +7816,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/bhumi-thayi-ivalu-alap.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 10.9
     },
     {
       "t": {
@@ -7813,7 +7829,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/bhumi-ivalu.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 32.3
     },
     {
       "t": {
@@ -7825,7 +7842,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/doori-doori.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 15.0
     },
     {
       "t": {
@@ -7837,7 +7855,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/teru-hontaitavva.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 19.9
     },
     {
       "t": {
@@ -7849,7 +7868,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/kanasonda.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 30.5
     },
     {
       "t": {
@@ -7861,7 +7881,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/maduve-maadi.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 32.7
     },
     {
       "t": {
@@ -7873,7 +7894,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/keshava-devane.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 41.0
     },
     {
       "t": {
@@ -7885,7 +7907,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/maineradale.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 66.3
     },
     {
       "t": {
@@ -7897,7 +7920,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/gangavana-paadava.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 79.1
     },
     {
       "t": {
@@ -7909,7 +7933,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/hasi-maddu-naati-maddu.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 55.9
     },
     {
       "t": {
@@ -7921,7 +7946,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/sadagarava-kane.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 48.0
     },
     {
       "t": {
@@ -7933,7 +7959,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/savira-sarati-biddavalu.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 70.0
     },
     {
       "t": {
@@ -7945,7 +7972,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/marali-maneya.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 73.3
     },
     {
       "t": {
@@ -7957,7 +7985,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/parapanchadolagella.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 99.8
     },
     {
       "t": {
@@ -7969,7 +7998,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/jyoti-harito.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 163.8
     },
     {
       "t": {
@@ -7981,7 +8011,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/so-ennire.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 163.9
     },
     {
       "t": {
@@ -7993,7 +8024,8 @@
         "en": "Saalu Maragala Taayi Timmakka"
       },
       "src": "Audio/Salu Marada Timmakka/nine-ninu-nane.mp3",
-      "cover": "images/plays/timmakka.jpg"
+      "cover": "images/plays/timmakka.jpg",
+      "dur": 13.4
     },
     {
       "t": {
@@ -8005,7 +8037,8 @@
         "en": "Adishakti"
       },
       "src": "Audio/Adi Shakthi/kathe-ela-thayi.mp3",
-      "cover": "images/plays/adishakti.jpg"
+      "cover": "images/plays/adishakti.jpg",
+      "dur": 89.7
     }
   ]
 }
