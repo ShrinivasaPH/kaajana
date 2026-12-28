@@ -2559,8 +2559,7 @@ function applyContent(C){
    ═══════════════════════════════════════════════════════════ */
 let lang = 'kn';
 let filter = 'all';
-const KN_D = '೦೧೨೩೪೫೬೭೮೯';
-const n = v => lang === 'kn' ? String(v).replace(/[0-9]/g, d => KN_D[+d]) : String(v);
+const n = v => String(v);          // numbers stay in Roman digits in both languages
 const L = o => (o && typeof o === 'object' && !Array.isArray(o)) ? (o[lang] ?? o.en) : o;
 const t = k => L(STR[k]) || '';
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
