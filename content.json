@@ -7365,24 +7365,6 @@
   ],
   "received": [
     {
-      "feature": true,
-      "kind": {
-        "kn": "ಭಾರತ ಸರ್ಕಾರ",
-        "en": "Government of India"
-      },
-      "y": "",
-      "icon": "stage",
-      "t": {
-        "kn": "ಗುರುಶಿಷ್ಯ ಪರಂಪರೆಯ ಮನ್ನಣೆ",
-        "en": "Guru Shishya Parampara recognition"
-      },
-      "d": {
-        "kn": "ಕೇಂದ್ರ ಸರ್ಕಾರದ ಸಂಸ್ಕೃತಿ ಮಂತ್ರಾಲಯದಿಂದ ಕಾಜಾಣಕ್ಕೆ ದೊರೆತ ಗುರುಶಿಷ್ಯ ಪರಂಪರೆಯ ಮನ್ನಣೆ.",
-        "en": "Kaajaana has received the Guru Shishya Parampara recognition from the Ministry of Culture, Government of India."
-      },
-      "pics": []
-    },
-    {
       "kind": {
         "kn": "ಪ್ರಶಸ್ತಿ",
         "en": "Award"
