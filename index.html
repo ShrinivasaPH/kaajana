@@ -1779,6 +1779,35 @@ html[data-lang="en"] .st-bi{font-family:'Fraunces',serif; font-weight:500; lette
   .wg-tab svg{width:28px;height:28px;padding:6px}
 }
 @media (prefers-reduced-motion:reduce){.d-music .eq i{animation:none; height:var(--h,50%)}}
+/* ── wings v3: tabs become bold cards (added) ── */
+.wg-tabs{display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; margin-bottom:22px}
+.wg-tab{position:relative; overflow:hidden; display:flex; align-items:center; gap:16px; padding:24px 22px; border-radius:22px; border:1px solid var(--line); background:linear-gradient(160deg,#fff 40%,color-mix(in srgb,var(--ta) 9%,#fff)); text-align:left; color:var(--ink); box-shadow:0 14px 30px -20px rgba(34,26,60,.45); transform:translateY(0); transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease)}
+.wg-tab::before{content:""; position:absolute; left:0; right:0; top:0; height:4px; background:linear-gradient(90deg,var(--ta),var(--tb)); opacity:.85}
+.wg-tab svg{flex:none; width:64px; height:64px; padding:16px; border-radius:16px; background:linear-gradient(135deg,var(--ta),var(--tb)); color:#fff; stroke-width:1.7; box-shadow:0 12px 22px -12px var(--ta)}
+.wg-tx{display:flex; flex-direction:column; gap:5px; min-width:0}
+.wg-tx b{font:700 21px/1.15 inherit; font-family:inherit; letter-spacing:.01em}
+.wg-tx small{font-size:14px; line-height:1.35; color:var(--ink2); font-weight:500}
+.wg-go{flex:none; margin-left:auto; width:30px; height:30px; border-radius:50%; background:rgba(0,0,0,.05); position:relative; transition:all .3s var(--ease)}
+.wg-go::after{content:""; position:absolute; left:50%; top:50%; width:8px; height:8px; border-right:2px solid var(--ta); border-top:2px solid var(--ta); transform:translate(-65%,-50%) rotate(45deg)}
+.wg-tab:hover{transform:translateY(-4px); border-color:var(--ta); color:var(--ink); box-shadow:0 22px 34px -18px var(--ta)}
+.wg-tab:hover .wg-go{background:var(--ta)}
+.wg-tab:hover .wg-go::after{border-color:#fff}
+.wg-tab[aria-selected="true"]{background:linear-gradient(135deg,var(--ta),var(--tb)); color:#fff; border-color:transparent; transform:translateY(-4px); box-shadow:0 26px 38px -18px var(--ta)}
+.wg-tab[aria-selected="true"]::before{background:rgba(255,255,255,.55)}
+.wg-tab[aria-selected="true"] svg{background:rgba(255,255,255,.22); color:#fff; box-shadow:none}
+.wg-tab[aria-selected="true"] .wg-tx small{color:rgba(255,255,255,.86)}
+.wg-tab[aria-selected="true"] .wg-go{background:rgba(255,255,255,.25)}
+.wg-tab[aria-selected="true"] .wg-go::after{border-color:#fff; transform:translate(-50%,-35%) rotate(135deg)}
+.wg-tab:focus-visible{outline:3px solid var(--ta); outline-offset:3px}
+@media (max-width:640px){
+  .wg-tabs{grid-template-columns:1fr 1fr; gap:10px}
+  .wg-tab{flex-direction:column; align-items:flex-start; gap:10px; padding:16px 14px 14px}
+  .wg-tab svg{width:46px; height:46px; padding:11px; border-radius:13px}
+  .wg-tx b{font-size:16px}.wg-tx small{font-size:12px}
+  .wg-go{position:absolute; right:10px; top:16px; width:24px; height:24px}
+}
+@media (prefers-reduced-motion:reduce){.wg-tab,.wg-tab:hover,.wg-tab[aria-selected="true"]{transition:none; transform:none}}
+
 
 /* ── theme v3: Ankita's plum, pink, gold and mist, with the wine and brass kept for the stage (added) ── */
 .eyebrow{color:var(--violet)}
@@ -2392,6 +2421,10 @@ const UI = {
   'wg.music':      {kn:'ಸಂಗೀತ', en:'Music'},
   'wg.books':      {kn:'ಪುಸ್ತಕ ಪ್ರಕಾಶನ', en:'Book publishing'},
   'wg.cinema':     {kn:'ಸಿನಿಮಾ', en:'Cinema'},
+  'wg.theatreD':   {kn:'ನಾಟಕಗಳು, ತಂಡ ಮತ್ತು ವೇದಿಕೆ', en:'Plays, team and stage'},
+  'wg.musicD':     {kn:'ನಾಟಕಗಳ ಹಾಡುಗಳು ಮತ್ತು ಸಂಗೀತ', en:'Songs and music from our plays'},
+  'wg.booksD':     {kn:'ನಮ್ಮ ಪ್ರಕಟಣೆಗಳು', en:'Our publications'},
+  'wg.cinemaD':    {kn:'ಕಿರುಚಿತ್ರ ಮತ್ತು ಸಿನಿಮಾ', en:'Short films and cinema'},
   'wg.bk':         {kn:'ಪ್ರಕಟಿತ ಪುಸ್ತಕಗಳು', en:'books published'},
   'wg.allbooks':   {kn:'ಎಲ್ಲಾ ಪುಸ್ತಕಗಳು', en:'All the books'},
   'wg.cine':       {kn:'ಸಿನಿಮಾ ಕಾರ್ಯಕ್ರಮಗಳು', en:'Cinema programmes'},
@@ -2589,7 +2622,7 @@ const wgList = () => [{k:'theatre', icon:'stage'}].concat(TRACKS.length ? [{k:'m
 function paintWings(){
   const L2 = wgList(); if (!L2.some(x => x.k === wgSel)) wgSel = L2[0].k;
   document.getElementById('wgTabs').innerHTML = L2.map(x =>
-    `<button type="button" class="wg-tab" role="tab" id="wgt-${x.k}" aria-selected="${x.k === wgSel}" tabindex="${x.k === wgSel ? 0 : -1}" data-wg="${x.k}"><svg viewBox="0 0 24 24"><path d="${icon(x.icon)}"/></svg>${esc(t('wg.' + x.k))}</button>`).join('');
+    `<button type="button" class="wg-tab" role="tab" id="wgt-${x.k}" aria-selected="${x.k === wgSel}" tabindex="${x.k === wgSel ? 0 : -1}" data-wg="${x.k}"><svg viewBox="0 0 24 24"><path d="${icon(x.icon)}"/></svg><span class="wg-tx"><b>${esc(t('wg.' + x.k))}</b><small>${esc(t('wg.' + x.k + 'D'))}</small></span><i class="wg-go" aria-hidden="true"></i></button>`).join('');
   paintWingPanel();
 }
 function paintWingPanel(){
