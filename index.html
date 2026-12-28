@@ -1368,6 +1368,8 @@ body::before{
 .person:hover::before{opacity:.9}
 .ledger{background:linear-gradient(180deg,#fff,#F9F9FD); border-color:#DDD6F5}
 @media (min-width:901px){.about-grid .ledger{position:sticky; top:110px}}
+/* long reading text is justified */
+.about-body p:not(.lead),.vm-c p{text-align:justify; text-justify:inter-word; hyphens:auto; -webkit-hyphens:auto; overflow-wrap:break-word}
 .ledger-n{background:linear-gradient(135deg,var(--violet),#7A55E0 60%,var(--rose)); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent}
 .wing svg{padding:9px; box-sizing:content-box; margin:-2px 0 6px -2px; width:24px; height:24px; border-radius:14px; background:linear-gradient(135deg,var(--violet-soft),#EAE7F9)}
 .chip:hover{border-color:rgba(91,60,196,.4); color:var(--violet)}
