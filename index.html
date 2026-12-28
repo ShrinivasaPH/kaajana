@@ -1807,6 +1807,83 @@ html[data-lang="en"] .st-bi{font-family:'Fraunces',serif; font-weight:500; lette
   .wg-go{position:absolute; right:10px; top:16px; width:24px; height:24px}
 }
 @media (prefers-reduced-motion:reduce){.wg-tab,.wg-tab:hover,.wg-tab[aria-selected="true"]{transition:none; transform:none}}
+/* ── library: books face-out on a maroon bookcase, with an open-book drawer (added) ── */
+.shelf{grid-template-columns:minmax(0,1fr); gap:30px}
+.lib{position:relative; overflow:hidden; text-align:center; color:#f1e8d8; border:3px solid #B38A3C; border-radius:999px 999px 18px 18px/120px 120px 18px 18px; padding:84px clamp(16px,4vw,46px) 30px; margin:10px 10px 0;
+  background:radial-gradient(ellipse at 50% 0,rgba(255,217,138,.27),transparent 58%),repeating-linear-gradient(90deg,#3a1220 0 18px,#431529 18px 36px);
+  box-shadow:0 0 0 8px var(--mist),0 0 0 10px #B38A3C,0 28px 52px -22px rgba(29,20,38,.7)}
+.lib-k{display:block; font:700 12px/1 inherit; font-family:inherit; letter-spacing:.24em; color:#f3d99a}
+html[data-lang="kn"] .lib-k{letter-spacing:.06em; font-size:14px}
+.lib-h{margin:12px 0 10px; color:#f3d99a; font-size:clamp(28px,4vw,40px); display:inline-block}
+.lib-h::after{content:""; display:block; width:56px; height:2px; background:#B38A3C; margin:10px auto 0}
+.lib-sub{margin:0 auto; max-width:62ch; color:#d9cde2; font-size:15px}
+.bshelf{display:grid; grid-template-columns:repeat(auto-fill,minmax(168px,1fr)); gap:46px 22px; margin-top:38px; text-align:left; align-items:start}
+.bk{position:relative; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto 16px auto auto; justify-items:center; background:none; border:0; padding:0; cursor:pointer; color:inherit; font:inherit; min-width:0; align-self:start}
+.bk-cv{grid-row:1; position:relative; display:block; height:clamp(190px,19vw,244px); aspect-ratio:.7; max-width:100%; align-self:end; border-radius:3px 6px 6px 3px; overflow:hidden; background:#2a1018; z-index:2;
+  box-shadow:12px 6px 16px rgba(0,0,0,.62); transform:perspective(700px) rotateY(-9deg); transform-origin:left center; transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.bk-cv img{display:block; width:100%; height:100%; object-fit:cover}
+.bk-cv::after{content:""; position:absolute; inset:0; pointer-events:none; border-radius:inherit; background:linear-gradient(90deg,rgba(0,0,0,.4) 0,rgba(255,255,255,.14) 3%,transparent 9%,transparent 92%,rgba(0,0,0,.26) 100%)}
+.bk::after{content:""; grid-row:2; grid-column:1; justify-self:stretch; height:16px; margin:0 -11px; z-index:1;
+  background:repeating-linear-gradient(90deg,transparent 0 70px,rgba(0,0,0,.06) 70px 71px),linear-gradient(#9a6c40 0,#7a5230 30%,#432c1c 100%); border-top:2px solid #c99a4a; box-shadow:0 10px 14px rgba(0,0,0,.65)}
+.bk.bor::after{margin-left:-100vw}.bk.eor::after{margin-right:-100vw}
+.bk:hover .bk-cv,.bk:focus-visible .bk-cv{transform:perspective(700px) rotateY(-2deg) translateY(-9px) scale(1.03); box-shadow:16px 14px 22px rgba(0,0,0,.72)}
+.bk[aria-expanded="true"] .bk-cv{transform:perspective(700px) rotateY(0) translateY(-12px) scale(1.04); outline:2px solid #f3d99a; outline-offset:3px}
+.bk:focus-visible{outline:none}
+.bk-t{grid-row:3; margin-top:14px; font-size:16px; line-height:1.3; color:#f3d99a; text-align:center; font-weight:700}
+.bk-more{grid-row:4; display:inline-flex; align-items:center; gap:4px; margin-top:4px; font-size:13px; color:#d9cde2}
+.bk-more svg{width:14px; height:14px; transition:transform .25s}
+.bk[aria-expanded="true"] .bk-more svg{transform:rotate(180deg)}
+.bk-fb{position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:16px 12px; text-align:center; color:#f3d99a; border:1.5px solid #B38A3C; border-radius:inherit; background:radial-gradient(ellipse at 50% 0,rgba(255,217,138,.22),transparent 60%),linear-gradient(160deg,#7A2442,#3D0F1F)}
+.bk-fb i{width:34px; height:2px; background:#B38A3C}
+.bk-fb b{font-size:17px; line-height:1.3}
+.bk-fb em{font-style:normal; font-size:12px; color:#e9d9ee}
+.bk-panel{grid-column:1/-1; display:none; scroll-margin-top:110px}
+.bk-panel.show{display:grid; grid-template-rows:0fr; transition:grid-template-rows .35s ease}
+.bk-panel.show.open{grid-template-rows:1fr}
+.bk-pin{overflow:hidden; min-height:0; padding:0 26px}
+.spread{position:relative; display:grid; grid-template-columns:1fr 1fr; max-width:900px; margin:16px auto 22px; text-align:left; color:#2a2233; border:1px solid #B38A3C; border-top:4px solid #B38A3C; border-radius:4px; box-shadow:0 12px 24px -6px rgba(0,0,0,.65);
+  background:repeating-linear-gradient(#0000 0 34px,rgba(205,191,156,.5) 34px 35px),#F4ECD8}
+.spread::before{content:""; position:absolute; left:50%; top:0; bottom:0; width:14px; transform:translateX(-50%); background:linear-gradient(90deg,rgba(0,0,0,0),rgba(90,60,30,.32) 45%,rgba(90,60,30,.4) 55%,rgba(0,0,0,0)); pointer-events:none}
+.pg{padding:30px 34px 32px; position:relative}
+.pg-l{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; text-align:center}
+.bk-big{position:relative; width:min(150px,56%); aspect-ratio:.7; border:1.5px solid #B38A3C; border-radius:2px 4px 4px 2px; overflow:hidden; box-shadow:0 10px 20px rgba(60,30,10,.4); background:#2a1018; margin-bottom:6px}
+.bk-big>img{width:100%; height:100%; object-fit:cover; display:block}
+.bk-big .bk-fb{padding:10px 8px}.bk-big .bk-fb b{font-size:13px}.bk-big .bk-fb em{display:none}
+.pg-l small{font:700 12px/1 inherit; font-family:inherit; letter-spacing:.2em; color:#7D5A17; text-transform:uppercase}
+html[data-lang="kn"] .pg-l small{letter-spacing:.04em; text-transform:none; font-size:13.5px}
+.pg-l h4{margin:0; font-size:clamp(22px,3vw,28px); line-height:1.25; color:#6A1B34}
+.pg-l p{margin:0; color:#6d6358; font-size:15px}
+.pg-r h5{margin:2px 0 14px; font:700 12px/1 inherit; font-family:inherit; letter-spacing:.2em; color:#7D5A17; text-transform:uppercase}
+html[data-lang="kn"] .pg-r h5{letter-spacing:.04em; text-transform:none; font-size:14px}
+.pg-r dl{display:grid; grid-template-columns:max-content minmax(0,1fr); gap:10px 22px; margin:0; font-size:15.5px}
+.pg-r dt{color:#6d6358}.pg-r dd{margin:0; font-weight:600}
+.bk-about{margin:18px 0 0; font-size:15px; line-height:1.6}
+.bk-about i{display:block; font-style:normal; font-size:12px; color:#6d6358; margin-bottom:3px}
+.bk-rib{position:absolute; top:0; right:30px; width:20px; height:48px; background:#7A2442; clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.bk-x{position:absolute; top:10px; right:62px; width:36px; height:36px; border-radius:50%; border:1px solid #B38A3C; background:#FBF6E8; color:#3D0F1F; display:grid; place-items:center; cursor:pointer; padding:0}
+.bk-x svg{width:16px; height:16px}
+.lib-act:empty{display:none}
+.lib-act{padding:26px 0 0; display:flex; justify-content:center}
+.lib .alb-links{justify-content:center}
+.lib .alb-link{background:rgba(255,255,255,.08); border:1px solid #B38A3C; color:#f3d99a}
+.lib .alb-link:hover{background:rgba(243,217,154,.18); color:#fff}
+@media (max-width:900px){.bshelf{grid-template-columns:repeat(auto-fill,minmax(142px,1fr)); gap:40px 16px}}
+@media (max-width:640px){
+  .lib{border-radius:999px 999px 14px 14px/64px 64px 14px 14px; padding-top:58px; margin:6px 4px 0; box-shadow:0 0 0 6px var(--mist),0 0 0 8px #B38A3C,0 22px 40px -20px rgba(29,20,38,.7)}
+  .bshelf{grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 12px}
+  .bk-cv{height:200px}
+  .bk::after{margin:0 -7px}
+  .spread{grid-template-columns:1fr}
+  .spread::before{display:none}
+  .pg{padding:22px 20px}
+  .bk-pin{padding:0 6px}
+  .pg-l{display:grid; grid-template-columns:96px minmax(0,1fr); grid-template-rows:auto auto auto; column-gap:16px; row-gap:4px; align-content:center; text-align:left}
+  .bk-big{grid-row:1/4; width:96px; margin:0; align-self:center}
+  .pg-l>small{align-self:end}.pg-l>p{align-self:start}
+  .bk-rib{right:18px}.bk-x{right:46px}
+}
+@media (prefers-reduced-motion:reduce){.bk-cv,.bk-panel.show{transition:none}.bk:hover .bk-cv{transform:perspective(700px) rotateY(-9deg)}}
+
 
 
 /* ── theme v3: Ankita's plum, pink, gold and mist, with the wine and brass kept for the stage (added) ── */
@@ -2200,6 +2277,15 @@ svg.sp-ln{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:
       <p data-i18n="shelf.sub"></p>
     </div>
     <div class="shelf rise">
+      <div class="lib" id="lib">
+        <div class="lib-in">
+          <span class="lib-k" data-i18n="bk.k"></span>
+          <h3 class="display lib-h" data-i18n="shelf.booksH"></h3>
+          <p class="lib-sub" data-i18n="shelf.booksNote"></p>
+          <div class="bshelf" id="bookList"></div>
+          <div class="shelf-act lib-act" data-alb-slot="books"></div>
+        </div>
+      </div>
       <div class="shelf-col">
         <h3 class="display" data-i18n="shelf.booksH"></h3>
         <p class="shelf-note" data-i18n="shelf.booksNote"></p>
@@ -2421,6 +2507,17 @@ const UI = {
   'wg.music':      {kn:'ಸಂಗೀತ', en:'Music'},
   'wg.books':      {kn:'ಪುಸ್ತಕ ಪ್ರಕಾಶನ', en:'Book publishing'},
   'wg.cinema':     {kn:'ಸಿನಿಮಾ', en:'Cinema'},
+  'bk.k':          {kn:'ಕಾಜಾಣ ಪ್ರಕಾಶನ', en:'KAAJAANA PUBLICATION'},
+  'bk.det':        {kn:'ವಿವರ', en:'Details'},
+  'bk.dh':         {kn:'ವಿವರಗಳು', en:'Details'},
+  'bk.book':       {kn:'ಕೃತಿ', en:'Book'},
+  'bk.kind':       {kn:'ಪ್ರಕಾರ', en:'Kind'},
+  'bk.year':       {kn:'ವರ್ಷ', en:'Year'},
+  'bk.by':         {kn:'ಲೇಖಕರು', en:'Author'},
+  'bk.imp':        {kn:'ಪ್ರಕಾಶನ', en:'Publisher'},
+  'bk.def':        {kn:'ಕಾಜಾಣ ಪ್ರಕಾಶನ', en:'Kaajaana Publication'},
+  'bk.about':      {kn:'ಪರಿಚಯ', en:'About'},
+  'bk.close':      {kn:'ಮುಚ್ಚಿ', en:'Close'},
   'wg.theatreD':   {kn:'ನಾಟಕಗಳು, ತಂಡ ಮತ್ತು ವೇದಿಕೆ', en:'Plays, team and stage'},
   'wg.musicD':     {kn:'ನಾಟಕಗಳ ಹಾಡುಗಳು ಮತ್ತು ಸಂಗೀತ', en:'Songs and music from our plays'},
   'wg.booksD':     {kn:'ನಮ್ಮ ಪ್ರಕಟಣೆಗಳು', en:'Our publications'},
@@ -2917,11 +3014,74 @@ function paintProg(){
     </div>`).join('');
 }
 
+const BK_CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+let bkOpen = -1, bkTimer = null, bkBound = false;
+const bkImg = b => String(b.img || '').trim();
+function bkCover(b, big){
+  const src = bkImg(b), ttl = esc(L(b.t));
+  return src
+    ? `<img src="${esc(src)}" alt="" loading="lazy" decoding="async" onload="if(this.naturalHeight){var r=this.naturalWidth/this.naturalHeight;this.parentNode.style.aspectRatio=Math.min(1,Math.max(.58,r))}" onerror="this.remove()">`
+    : `<span class="bk-fb"><i></i><b class="display">${ttl}</b><em>${esc(L(b.by) || '')}</em></span>`;
+}
+function bkPanelHTML(b){
+  const rows = [[t('bk.kind'), L(b.k)], [t('bk.year'), b.y ? n(b.y) : ''], [t('bk.by'), L(b.by)], [t('bk.imp'), L(b.imp) || t('bk.def')]].filter(r => r[1]);
+  return `<div class="bk-pin"><div class="spread" role="group" aria-label="${esc(L(b.t))}">
+    <div class="pg pg-l"><div class="bk-big">${bkCover(b, true)}</div><small>${esc(t('bk.book'))}</small><h4 class="display">${esc(L(b.t))}</h4>${L(b.by) ? `<p>${esc(L(b.by))}</p>` : ''}</div>
+    <div class="pg pg-r"><h5>${esc(t('bk.dh'))}</h5><dl>${rows.map(r => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>${L(b.d) ? `<p class="bk-about"><i>${esc(t('bk.about'))}</i>${esc(L(b.d))}</p>` : ''}</div>
+    <span class="bk-rib" aria-hidden="true"></span>
+    <button type="button" class="bk-x" aria-label="${esc(t('bk.close'))}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div></div>`;
+}
+function bkPlace(){
+  const list = document.getElementById('bookList'), pn = document.getElementById('bkPanel');
+  if (!list || !pn || bkOpen < 0) return;
+  const cs = [...list.querySelectorAll('.bk')], c = cs[bkOpen]; if (!c) return;
+  const top = c.offsetTop; let last = c;
+  cs.forEach(k => { if (Math.abs(k.offsetTop - top) < 40) last = k; });
+  last.after(pn);
+}
+function bkMark(){
+  const cs = [...document.querySelectorAll('#bookList .bk')];
+  cs.forEach((c, i) => { const p = cs[i-1], q = cs[i+1];
+    c.classList.toggle('bor', !p || Math.abs(p.offsetTop - c.offsetTop) > 40);
+    c.classList.toggle('eor', !q || Math.abs(q.offsetTop - c.offsetTop) > 40); });
+}
+function bkSync(){ document.querySelectorAll('#bookList .bk').forEach((k, i) => k.setAttribute('aria-expanded', String(i === bkOpen))); }
+function bkSet(i){
+  const pn = document.getElementById('bkPanel'); if (!pn) return;
+  clearTimeout(bkTimer);
+  if (i < 0 || i === bkOpen){
+    const was = bkOpen; bkOpen = -1; bkSync(); pn.classList.remove('open');
+    bkTimer = setTimeout(() => pn.classList.remove('show'), 360);
+    const c = document.querySelectorAll('#bookList .bk')[was]; if (c && was >= 0) c.focus({preventScroll:true});
+    return;
+  }
+  const wasShown = pn.classList.contains('show');
+  bkOpen = i; pn.innerHTML = bkPanelHTML(BOOKS[i]); bkPlace(); bkSync();
+  if (!wasShown){ pn.classList.add('show'); requestAnimationFrame(() => requestAnimationFrame(() => pn.classList.add('open'))); }
+  else pn.classList.add('open');
+  setTimeout(() => { const r = pn.getBoundingClientRect(); if (r.bottom > innerHeight || r.top < 90) pn.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block:'nearest'}); }, 380);
+}
 function paintShelf(){
   document.getElementById('shelf').style.display = (BOOKS.length || HONOURS.length) ? '' : 'none';
-  document.getElementById('bookList').innerHTML = BOOKS.map(b => `
-    <div class="dl-row"><span class="dl-y">${n(b.y)}</span>
-      <div><div class="dl-t">${esc(L(b.t))}</div><div class="dl-s">${esc([L(b.by), L(b.k), L(b.imp)].filter(Boolean).join(' · '))}</div></div></div>`).join('');
+  document.getElementById('lib').style.display = BOOKS.length ? '' : 'none';
+  const list = document.getElementById('bookList');
+  if (bkOpen >= BOOKS.length) bkOpen = -1;
+  list.innerHTML = BOOKS.map((b, i) => `<button type="button" class="bk" data-i="${i}" aria-expanded="${i === bkOpen}" aria-controls="bkPanel">
+      <span class="bk-cv">${bkCover(b)}</span><b class="bk-t display">${esc(L(b.t))}</b><span class="bk-more">${esc(t('bk.det'))} ${BK_CHEV}</span></button>`).join('') + '<div class="bk-panel" id="bkPanel" role="region"></div>';
+  const pn = document.getElementById('bkPanel');
+  if (bkOpen >= 0){ pn.innerHTML = bkPanelHTML(BOOKS[bkOpen]); pn.classList.add('show','open'); bkPlace(); }
+  bkMark();
+  if (!bkBound){
+    bkBound = true;
+    list.addEventListener('click', e => {
+      if (e.target.closest('.bk-x')) { bkSet(-1); return; }
+      const c = e.target.closest('.bk'); if (c) bkSet(+c.dataset.i);
+    });
+    list.addEventListener('keydown', e => { if (e.key === 'Escape' && bkOpen >= 0) bkSet(-1); });
+    let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { bkPlace(); bkMark(); }, 120); });
+    if (window.ResizeObserver) new ResizeObserver(() => { bkMark(); }).observe(list);
+  }
   document.getElementById('honourList').innerHTML = HONOURS.map(h => `
     <div class="dl-row"><span class="dl-y">${n(h.y)}</span>
       <div><div class="dl-t">${esc(L(h.who))}</div>${L(h.a) ? `<div class="dl-s">${esc(L(h.a))}</div>` : ''}</div></div>`).join('');

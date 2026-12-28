@@ -1512,6 +1512,14 @@ collections:
           name: en
           widget: string
           required: false
+      - {label: 'Front cover image (optional; portrait works best, front cover only)', name: img, widget: image, required: false}
+      - label: ಪರಿಚಯ · About the book (optional, shown inside the book)
+        name: d
+        widget: object
+        required: false
+        fields:
+        - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
+        - {label: English, name: en, widget: text, required: false}
       summary: '{{fields.y}} {{fields.t.en}}'
     - label: ಯುವ ಪುರಸ್ಕಾರ · Yuva Puraskara recipients
       name: honours
