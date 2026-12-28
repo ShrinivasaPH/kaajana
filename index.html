@@ -2615,7 +2615,12 @@ let STR = Object.assign({}, UI);
 let LEDGER = [], UPCOMING = [], TAGS = [], PLAYS = [], JOURNEY = [],
     LEADS = [], CREW = [], SVCS = [], VOICES = [], SOCIAL = [], REACH = [], PROGS = [], BOOKS = [], HONOURS = [], REGADDR = null, TRACKS = [], FILMS = [], RECEIVED = [], REVFORM = '', VIDS = [], VREVS = [];
 
+/* Kannada digits are never shown: anything typed in the CMS is turned into Roman digits on load */
+const romanDigits = v => typeof v === 'string' ? v.replace(/[\u0CE6-\u0CEF]/g, d => String(d.charCodeAt(0) - 0x0CE6))
+  : Array.isArray(v) ? v.map(romanDigits)
+  : (v && typeof v === 'object') ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, romanDigits(x)])) : v;
 function applyContent(C){
+  C = romanDigits(C);
   const flat = {};                                     // {about:{h:…}} -> {'about.h':…}
   Object.entries(C.strings || {}).forEach(([g,obj]) =>
     Object.entries(obj || {}).forEach(([k,v]) => { flat[g + '.' + k] = v; }));
