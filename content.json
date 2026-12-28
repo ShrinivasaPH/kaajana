@@ -2563,6 +2563,19 @@
           }
         },
         {
+          "src": "images/gallery/g137.jpg",
+          "th": "images/gallery/t137.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಚಿಟ್ಟೆ",
+            "en": "Chitte"
+          },
+          "c": {
+            "kn": "ಕರ್ನಾಟಕ ಮಲ್ಲ, ಜೂನ್ ೪, ೨೦೨೩",
+            "en": "Karnataka Malla, June 4, 2023"
+          }
+        },
+        {
           "src": "images/gallery/g19.jpg",
           "th": "images/gallery/t19.jpg",
           "k": "invite",
@@ -2580,6 +2593,37 @@
       "short": {
         "kn": "ಮಕ್ಕಳ ರಂಗ",
         "en": "Children’s theatre"
+      }
+    },
+    {
+      "id": "annana",
+      "t": {
+        "kn": "ಅಣ್ಣನ ನೆನಪು",
+        "en": "Annana Nenapu"
+      },
+      "sub": {
+        "kn": "ಗೌರಿಬಿದನೂರಿನ ಕಲಾಭವನದಲ್ಲಿ ನಡೆದ ‘ಅಣ್ಣನ ನೆನಪು’ ನಾಟಕ ಪ್ರದರ್ಶನದ ಪ್ರಜಾವಾಣಿ ವರದಿ.",
+        "en": "Prajavani’s report on the staging of Annana Nenapu at the Kalabhavana in Gauribidanur."
+      },
+      "items": [
+        {
+          "src": "images/gallery/g136.jpg",
+          "th": "images/gallery/t136.jpg",
+          "k": "press",
+          "g": {
+            "kn": "ಅಣ್ಣನ ನೆನಪು",
+            "en": "Annana Nenapu"
+          },
+          "c": {
+            "kn": "ಪ್ರಜಾವಾಣಿ",
+            "en": "Prajavani"
+          }
+        }
+      ],
+      "cover": "images/gallery/t136.jpg",
+      "short": {
+        "kn": "ಅಣ್ಣನ ನೆನಪು",
+        "en": "Annana Nenapu"
       }
     },
     {
@@ -3331,6 +3375,31 @@
       "t": {
         "kn": "\"ಚಿಟ್ಟೆ\" ನಾಟಕ ಪ್ರದರ್ಶನ\nನೋಡಿ ಎದೆ ಕಲಕಿತು ... ಅಪಾರದೊಳಗಿನ ವಿಸ್ತಾರ, ಸಹೃದಯಿ ಗೋಕುಲನ ಏಕ ವ್ಯಕ್ತಿ ಅಭಿನಯದ ಅಭಿವ್ಯಕ್ತಿ ಅಪಾರದೊಳಗಿನ ವಿಸ್ತಾರದಿ ಬೆಳ್ಳಕ್ಕಿಯಂತೆ ಕಾಡಿ ಕಾಡುತ್ತಿರುವುದು.\nನೆಲದೊಡಲ ಹಾಡುಗಾರ್ತಿ ಸವಿತವ್ವಳ ಹಾಡು, ಸಂಗೀತ ಅನನ್ಯ.\nನಾಟಕದಲ್ಲಿ ಗೋಕುಲ ಸಹೃದಯನ ಅದ್ಭುತ ಅಭಿನಯ ನೋಡ ನೋಡುತ್ತಾ ನನ್ನ ಬಾಲ್ಯದ ಬದುಕು ಬಡತನದ ಹಸಿವು, ಸಂಕಟ ನೋವು ತಾಪ ಎಲ್ಲಾ ನೆನಪಾಗಿ ಕಣ್ಣುಗಳು ಒದ್ದೆಯಾದವು...\nಚಿಟ್ಟೆಯ 75 ನೂರಾರು ಜೀವನದಿಯಾಗಿ ಹರಿಯಲು ದಯಮಾಡಿ ಎಲ್ಲರೂ ಈ ನಾಟಕ ನೋಡಿ ಪ್ರೋತ್ಸಾಹ ,ಒತ್ತಾಸೆ ನೀಡಿ.",
         "en": "The play \"Chitte\" (written by Dr. Beluru Raghunandana; direction and music by Krishnamurthy Kavatar).\nIt stirred my heart. Sahrudaya Gokula's solo expression haunts me like a white egret in the vastness within the infinite. The songs and music of Savitavva, the singer of the earth's womb, are unique.\nWatching Gokula Sahrudaya's wonderful acting in the play, I remembered my own childhood, the hunger of poverty, the anguish and the pain, and my eyes became wet.\nSo that Chitte's 75 shows may flow on like hundreds of life rivers, please everyone watch this play and give it encouragement and support."
+      }
+    },
+    {
+      "id": "r40",
+      "play": "Chitte",
+      "who": {
+        "kn": "ಸೂರಿ ಮಾರ್ನಾಡ್",
+        "en": "Suri Marnad"
+      },
+      "role": {
+        "kn": "ಕರ್ನಾಟಕ ಮಲ್ಲ",
+        "en": "Karnataka Malla"
+      },
+      "date": "2023-06-04",
+      "h": {
+        "kn": "ಓ ನನ್ನ ಭಾವನೆಗಳ ಚಿಟ್ಟೆ… ನಿನಗೆ ಮರುಳಾಗಿಬಿಟ್ಟೆ…!",
+        "en": "O butterfly of my feelings… I have fallen for you!"
+      },
+      "q": {
+        "kn": "ಮಕ್ಕಳ ರಂಗಭೂಮಿಯಲ್ಲಿ ಇದೊಂದು ಹೊಸ ಪ್ರಯೋಗ, ಇಂಥದ್ದು ತುಂಬಾ ವಿರಳ.",
+        "en": "In children’s theatre this is a fresh experiment, and one that is very rare."
+      },
+      "t": {
+        "kn": "ಮನಸಿನ ಭಾವನೆಗಳನ್ನು ಕಟ್ಟಿಕೊಡುವಲ್ಲಿ ಇದೊಂದು ಯಶಸ್ವಿ ಪ್ರಯೋಗ. ನಿರ್ದೇಶಕರು ಇಲ್ಲಿ ತಮ್ಮದೇ ಛಾಪನ್ನು ಮೂಡಿಸಿಬಿಟ್ಟಿದ್ದಾರೆ. ಕಥೆಯ ಮಧ್ಯೆ ಬರುವ ಹಾಡುಗಳು, ಆಲಾಪಗಳು, ಮ್ಯೂಸಿಕ್‌ನ ತುಣುಕುಗಳು ನಾಟಕವನ್ನು ಇನ್ನಷ್ಟು ರಿಚ್ ಆಗಿಸಿವೆ. ಕನಸು, ಮನಸು, ಋಣ, ಶಿಕ್ಷಣ, ಆಸೆ ಆಕಾಂಕ್ಷೆ, ಪ್ರೀತಿ ನೀತಿ, ಸಂಸಾರ, ಹಸಿವು, ಕಲೆ, ಬೆಲೆ ಇವೆಲ್ಲವನ್ನು ಚಿಟ್ಟೆ ಸ್ಟೇಜ್ ಮೇಲೆ ತಂದು ನಮಗೆ ಅದರ ರುಚಿಯನ್ನು ಉಣಬಡಿಸಿದೆ. ಮಕ್ಕಳ ರಂಗಭೂಮಿಯಲ್ಲಿ ಇದೊಂದು ಹೊಸ ಪ್ರಯೋಗ, ಇಂಥದ್ದು ತುಂಬಾ ವಿರಳ.",
+        "en": "It is a successful experiment in giving shape to the feelings of the mind, and the director has left a stamp of his own on it. The songs, alaapanas and snatches of music that come in between the scenes make the play richer still. Dreams, the mind, debts, education, hopes and ambitions, love and values, family, hunger, art and worth: Chitte brings all of this on to the stage and lets us taste it. In children’s theatre this is a fresh experiment, and one that is very rare."
       }
     }
   ],
