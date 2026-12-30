@@ -1100,6 +1100,14 @@ collections:
           name: en
           widget: string
           required: false
+      - label: ವೆಬ್‌ಸೈಟ್ ಲಿಂಕ್ · Personal website link (optional, opens in a new tab)
+        name: url
+        widget: string
+        required: false
+        hint: Full address starting with https://
+        pattern:
+        - ^https?://\S+$|^$
+        - Start with https://
       summary: '{{fields.n.en}}'
       hint: The first person here also fronts the homepage hero
     - label: ರಂಗದ ಹಿಂದೆ · Crew
