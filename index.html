@@ -1512,7 +1512,7 @@ html[data-lang="kn"] .hero h1,html[data-lang="en"] .hero h1{margin-top:8px; font
 
 .off,.off::before,.off::after{animation-play-state:paused !important}
 /* sections far from the viewport are not laid out or painted until needed (the banded ones keep their full-width backdrops, so they are left out) */
-#about,#plays,#programmes,#team,#gallery,#contact{content-visibility:auto; contain-intrinsic-size:auto 820px}
+#about,#plays,#reviews,#team,#gallery,#contact{content-visibility:auto; contain-intrinsic-size:auto 820px}
 /* ── hero v6: a rendered stage (velvet, brass, haze, footlights), with the logo lit in the centre (added) ── */
 .stg{position:relative; background:#05061a; color:#fff; text-align:center}
 .st-stage{position:relative; isolation:isolate; overflow:hidden; min-height:clamp(480px,64vh,560px); display:flex; align-items:center; justify-content:center; padding:104px 0 92px; background:#05061a}
@@ -1898,7 +1898,7 @@ html[data-lang="kn"] .pg-r h5{letter-spacing:.04em; text-transform:none; font-si
 .eyebrow{color:var(--violet)}
 .eyebrow::before{background:var(--gold)}
 .cp-l .eyebrow{color:#FFD08A}
-#wings,#reviews,#journey,#shelf,#voices{background:var(--mist); box-shadow:0 0 0 100vmax var(--mist); clip-path:inset(0 -100vmax)}
+#wings,#programmes,#journey,#shelf,#voices{background:var(--mist); box-shadow:0 0 0 100vmax var(--mist); clip-path:inset(0 -100vmax)}
 .st-band{background:var(--gold); border:0; mask-image:none; -webkit-mask-image:none}
 .st-bi{padding:13px 0 13px 28px; font:700 19px/1.2 'Baloo Tamma 2','Anek Kannada',sans-serif; color:#221A3C}
 html[data-lang="en"] .st-bi{font:700 19px/1.2 'Fraunces',serif; letter-spacing:0}
@@ -2195,6 +2195,16 @@ svg.sp-ln{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:
     <div class="dia-cta rise" id="diaCta"></div>
   </section>
 
+  <!-- PROGRAMMES -->
+  <section class="sect wrap" id="programmes">
+    <div class="sect-head rise">
+      <div class="eyebrow" data-i18n="programmes.eyebrow"></div>
+      <h2 class="display" data-i18n="programmes.h"></h2>
+      <p data-i18n="programmes.sub"></p>
+    </div>
+    <div class="svc prog rise" id="progGrid"></div>
+  </section>
+
   <!-- PUBLIC REVIEWS -->
   <section class="sect wrap" id="reviews">
     <div class="sect-head rise">
@@ -2211,16 +2221,6 @@ svg.sp-ln{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:
       <div class="vr-grid" id="vrGrid"></div>
       <div class="vr-more" id="vrMore"></div>
     </div>
-  </section>
-
-  <!-- PROGRAMMES -->
-  <section class="sect wrap" id="programmes">
-    <div class="sect-head rise">
-      <div class="eyebrow" data-i18n="programmes.eyebrow"></div>
-      <h2 class="display" data-i18n="programmes.h"></h2>
-      <p data-i18n="programmes.sub"></p>
-    </div>
-    <div class="svc prog rise" id="progGrid"></div>
   </section>
 
   <!-- JOURNEY -->
