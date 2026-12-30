@@ -571,7 +571,8 @@
       "story": {
         "kn": "ಹಾಡ್ಲಹಳ್ಳಿ ನಾಗರಾಜ್ ಅವರ ಜೀವನ ಮತ್ತು ಕೃತಿಯನ್ನು ಆಧರಿಸಿದ ನಾಟಕ. ಚಲಂ ಹಾಡ್ಲಹಳ್ಳಿ ಅವರ ರಚನೆಗೆ ಡಾ. ಬೇಲೂರು ರಘುನಂದನ್ ಅವರು ರಂಗರೂಪ, ವಿನ್ಯಾಸ ಮತ್ತು ನಿರ್ದೇಶನ ನೀಡಿದ್ದಾರೆ. ಅರುಣ್ ಕುಮಾರ್ ಅಭಿನಯಿಸಿದ್ದಾರೆ. ಬೆಳಕು ಮತ್ತು ಪ್ರಸಾದನ: ರವಿಶಂಕರ್ ಬೆಳಕು. ಸಂಗೀತ ಮತ್ತು ರಂಗಸಜ್ಜಿಕೆ: ಶ್ರೀನಿ ಸಂಪತ್ ಲಕ್ಷ್ಮೀ. ನೇಪಥ್ಯ: ಶಿವಮೊಗ್ಗ ಪವನ್, ರವಿತೇಜ ಡಿ. ವಿ. ಮೊದಲ ಪ್ರದರ್ಶನ 2024ರ ಡಿಸೆಂಬರ್ 1ರಂದು ರವೀಂದ್ರ ಕಲಾಕ್ಷೇತ್ರದ ಅಭಿನಂದನಾ ವೇದಿಕೆಯಲ್ಲಿ.",
         "en": "A play based on the life and work of Haadlahalli Nagaraj. Written by Chalam Hadlahalli, with stage adaptation, design and direction by Dr. Beluru Raghunandan, and performed by Arun Kumar. Lights and make-up: Ravishankar Belaku. Music and set: Srini Sampath Lakshmi. Backstage: Shivamogga Pavan and Raviteja D. V. First staged on 1 December 2024 on the Abhinandana stage of Ravindra Kalakshetra."
-      }
+      },
+      "album": "benkiroutu"
     },
     {
       "img": "images/plays/akkai.jpg",
@@ -2845,6 +2846,65 @@
         "kn": "ಎಲ್ಲರಿಗಾಗಿ ರಂಗ",
         "en": "Theatre for all"
       }
+    },
+    {
+      "id": "benkiroutu",
+      "hidden": true,
+      "t": {
+        "kn": "ಬೆಂಕಿರೂಟು",
+        "en": "Benkiroutu"
+      },
+      "sub": {
+        "kn": "ಹಾಡ್ಲಹಳ್ಳಿ ನಾಗರಾಜ್ ಅವರ ಜೀವನ ಮತ್ತು ಕೃತಿ ಆಧಾರಿತ ನಾಟಕದ ಪೋಸ್ಟರ್ ಮತ್ತು ಚಿತ್ರಗಳು.",
+        "en": "The poster and photographs from the play based on the life and work of Haadlahalli Nagaraj."
+      },
+      "short": {
+        "kn": "ಬೆಂಕಿರೂಟು",
+        "en": "Benkiroutu"
+      },
+      "cover": "images/benkiroutu/t3.jpg",
+      "items": [
+        {
+          "src": "images/gallery/g54.jpg",
+          "th": "images/gallery/t54.jpg",
+          "k": "poster"
+        },
+        {
+          "src": "images/benkiroutu/b1.jpg",
+          "th": "images/benkiroutu/t1.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/benkiroutu/b2.jpg",
+          "th": "images/benkiroutu/t2.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/benkiroutu/b3.jpg",
+          "th": "images/benkiroutu/t3.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/benkiroutu/b4.jpg",
+          "th": "images/benkiroutu/t4.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/benkiroutu/b5.jpg",
+          "th": "images/benkiroutu/t5.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/benkiroutu/b6.jpg",
+          "th": "images/benkiroutu/t6.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/benkiroutu/b7.jpg",
+          "th": "images/benkiroutu/t7.jpg",
+          "k": "photo"
+        }
+      ]
     }
   ],
   "reviews": [
