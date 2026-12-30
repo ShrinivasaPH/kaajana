@@ -2763,6 +2763,7 @@ const UI = {
   'nav.wings':     {kn:'ವಿಭಾಗಗಳು', en:'Wings'},
   'wg.theatre':    {kn:'ರಂಗಭೂಮಿ', en:'Theatre'},
   'wp.back':       {kn:'ಹಿಂದೆ', en:'Back'},
+  'p.site':        {kn:'ವೈಯಕ್ತಿಕ ವೆಬ್‌ಸೈಟ್ ನೋಡಿ', en:'Visit his website'},
   'wc.open':       {kn:'ತೆರೆಯಿರಿ', en:'Open'},
   'wg.songs':      {kn:'ಹಾಡುಗಳು', en:'songs'},
   'wg.min':        {kn:'ನಿಮಿಷ', en:'min'},
@@ -3289,6 +3290,7 @@ function personCard(p, i){
       </span>
     </div>
     <p>${esc(L(p.b))}</p>
+    ${/^https?:\/\//i.test(p.url || '') ? `<div class="alb-links p-site"><a class="alb-link" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><path d="M3 12h18M12 3c2.6 2.6 4 5.6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.6-4-9s1.4-6.4 4-9z"/><circle cx="12" cy="12" r="9"/></svg>${esc(t('p.site'))}</a></div>` : ''}
   </div>`;
 }
 
