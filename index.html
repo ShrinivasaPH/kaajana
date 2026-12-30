@@ -1512,7 +1512,7 @@ html[data-lang="kn"] .hero h1,html[data-lang="en"] .hero h1{margin-top:8px; font
 
 .off,.off::before,.off::after{animation-play-state:paused !important}
 /* sections far from the viewport are not laid out or painted until needed (the banded ones keep their full-width backdrops, so they are left out) */
-#about,#plays,#team,#gallery,#contact{content-visibility:auto; contain-intrinsic-size:auto 820px}
+#about,#plays,#journey,#gallery,#contact{content-visibility:auto; contain-intrinsic-size:auto 820px}
 /* ── hero v6: a rendered stage (velvet, brass, haze, footlights), with the logo lit in the centre (added) ── */
 .stg{position:relative; background:#05061a; color:#fff; text-align:center}
 .st-stage{position:relative; isolation:isolate; overflow:hidden; min-height:clamp(480px,64vh,560px); display:flex; align-items:center; justify-content:center; padding:104px 0 92px; background:#05061a}
@@ -1898,7 +1898,7 @@ html[data-lang="kn"] .pg-r h5{letter-spacing:.04em; text-transform:none; font-si
 .eyebrow{color:var(--violet)}
 .eyebrow::before{background:var(--gold)}
 .cp-l .eyebrow{color:#FFD08A}
-#wings,#reviews,#journey,#shelf,#voices{background:var(--mist); box-shadow:0 0 0 100vmax var(--mist); clip-path:inset(0 -100vmax)}
+#wings,#reviews,#team,#voices{background:var(--mist); box-shadow:0 0 0 100vmax var(--mist); clip-path:inset(0 -100vmax)}
 .st-band{background:var(--gold); border:0; mask-image:none; -webkit-mask-image:none}
 .st-bi{padding:13px 0 13px 28px; font:700 19px/1.2 'Baloo Tamma 2','Anek Kannada',sans-serif; color:#221A3C}
 html[data-lang="en"] .st-bi{font:700 19px/1.2 'Fraunces',serif; letter-spacing:0}
@@ -2056,6 +2056,19 @@ svg.sp-ln{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:
 .shs-seek{display:flex; align-items:center; gap:8px; font:500 12px/1 'Inter',sans-serif; color:rgba(234,248,245,.7); font-variant-numeric:tabular-nums}
 .shs-seek input{flex:1; min-width:0; accent-color:#6FE3D0}
 @media (max-width:560px){.shs-bar{grid-template-columns:1fr auto; row-gap:6px}.shs-seek{grid-column:1/-1}}
+/* shelf lives inside the Book publishing wing */
+.wg-panel[data-wg="books"]{display:block}
+.wg-panel[data-wg="books"] .wg-t{max-width:none}
+.shelfbox{margin-top:30px}
+.shelf-head{margin:0 0 20px; padding-top:22px; border-top:1px solid rgba(138,90,31,.28)}
+.shelf-head .eyebrow{color:#8A5A1F}
+.shelf-head h3{margin:8px 0 6px; font-size:clamp(22px,2.8vw,30px); color:#6A1B34}
+.shelf-head p{margin:0; color:#6B4A33; max-width:70ch}
+.shelfbox .lib{margin-left:0; margin-right:0}
+.shelfbox .shelf-col{margin-top:0}
+.wg-panel[data-wg="books"] .lib .lib-h{color:#f3d99a}
+.wg-panel[data-wg="books"] .lib .lib-sub{color:#d9cde2}
+.wg-panel[data-wg="books"] .shelf-col h3{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -2281,36 +2294,6 @@ svg.sp-ln{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:
   </section>
 
   <!-- BOOKS + HONOURS -->
-  <section class="sect wrap" id="shelf">
-    <div class="sect-head rise">
-      <div class="eyebrow" data-i18n="shelf.eyebrow"></div>
-      <h2 class="display" data-i18n="shelf.h"></h2>
-      <p data-i18n="shelf.sub"></p>
-    </div>
-    <div class="shelf rise">
-      <div class="lib" id="lib">
-        <div class="lib-in">
-          <span class="lib-k" data-i18n="bk.k"></span>
-          <h3 class="display lib-h" data-i18n="shelf.booksH"></h3>
-          <p class="lib-sub" data-i18n="shelf.booksNote"></p>
-          <div class="bshelf" id="bookList"></div>
-          <div class="shelf-act lib-act" data-alb-slot="books"></div>
-        </div>
-      </div>
-      <div class="shelf-col">
-        <h3 class="display" data-i18n="shelf.booksH"></h3>
-        <p class="shelf-note" data-i18n="shelf.booksNote"></p>
-        <div class="dl" id="bookList"></div>
-        <div class="shelf-act" data-alb-slot="books"></div>
-      </div>
-      <div class="shelf-col">
-        <h3 class="display" data-i18n="shelf.honoursH"></h3>
-        <p class="shelf-note" data-i18n="shelf.honoursNote"></p>
-        <div class="dl" id="honourList"></div>
-        <div class="shelf-act" data-alb-slot="honours"></div>
-      </div>
-    </div>
-  </section>
 
   <!-- GALLERY HUB -->
   <section class="sect wrap" id="gallery">
@@ -2347,6 +2330,32 @@ svg.sp-ln{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:
     </div>
   </section>
 </main>
+<div id="shelfHold" hidden>
+  <div class="shelfbox" id="shelfBox">
+    <div class="shelf-head">
+      <div class="eyebrow" data-i18n="shelf.eyebrow"></div>
+      <h3 class="display" data-i18n="shelf.h"></h3>
+      <p data-i18n="shelf.sub"></p>
+    </div>
+    <div class="shelf">
+      <div class="lib" id="lib">
+        <div class="lib-in">
+          <span class="lib-k" data-i18n="bk.k"></span>
+          <h3 class="display lib-h" data-i18n="shelf.booksH"></h3>
+          <p class="lib-sub" data-i18n="shelf.booksNote"></p>
+          <div class="bshelf" id="bookList"></div>
+          <div class="shelf-act lib-act" data-alb-slot="books"></div>
+        </div>
+      </div>
+      <div class="shelf-col">
+        <h3 class="display" data-i18n="shelf.honoursH"></h3>
+        <p class="shelf-note" data-i18n="shelf.honoursNote"></p>
+        <div class="dl" id="honourList"></div>
+        <div class="shelf-act" data-alb-slot="honours"></div>
+      </div>
+    </div>
+  </div>
+</div>
 
 <footer>
   <div class="wrap foot">
@@ -2732,7 +2741,7 @@ function paintLedger(){
 
 /* ── wings: theatre, book publishing, cinema (songs now live inside Plays) ───────── */
 let wgSel = 'theatre', tI = 0;
-if (location.hash === '#programmes'){ wgSel = 'programmes'; history.replaceState(null, '', '#wings'); setTimeout(() => { const w = document.getElementById('wings'); if (w) w.scrollIntoView(); }, 700); }
+if (location.hash === '#programmes' || location.hash === '#shelf'){ wgSel = location.hash === '#shelf' ? 'books' : 'programmes'; history.replaceState(null, '', '#wings'); setTimeout(() => { const w = document.getElementById('wings'); if (w) w.scrollIntoView(); }, 700); }
 const AUD = new Audio(); AUD.preload = 'none';
 const wgList = () => [{k:'theatre', icon:'stage'}, {k:'books', icon:'book'}, {k:'cinema', icon:'film'}].concat(PROGS.length ? [{k:'programmes', icon:'pen'}] : []);
 function paintWings(){
@@ -2743,10 +2752,13 @@ function paintWings(){
 }
 function paintWingPanel(){
   const el = document.getElementById('wgPanel'); el.setAttribute('aria-labelledby', 'wgt-' + wgSel);
+  const hold = document.getElementById('shelfHold'), box = document.getElementById('shelfBox');
+  if (box && hold && box.parentNode !== hold) hold.appendChild(box);      // park the shelf before the panel is rebuilt
   el.innerHTML = ({theatre: wgTheatre, books: wgBooks, cinema: wgCinema, programmes: wgProgrammes}[wgSel] || wgTheatre)();
   el.dataset.wg = wgSel;
   const eq = '';
   el.insertAdjacentHTML('afterbegin', `<div class="wg-deco d-${wgSel}" aria-hidden="true">${eq}</div>`);
+  if (wgSel === 'books' && box){ el.appendChild(box); bkPlace(); bkMark(); }
 }
 const wgStat = (v, lab) => `<span><b>${v}</b><small>${esc(lab)}</small></span>`;
 function wgTheatre(){
@@ -2758,13 +2770,10 @@ function wgTheatre(){
     <div class="wg-v">${pl.length ? `<div class="wg-posters">${pl.map(x => `<button type="button" class="wg-pp" data-wgplay="${x.i}"><img src="${esc(x.p.img)}" alt="" loading="lazy" onerror="this.parentNode.remove()"><span>${esc(L(x.p.t))}</span></button>`).join('')}</div>` : ''}</div>`;
 }
 function wgBooks(){
-  const bs = BOOKS.slice().sort((a, b) => (b.y || 0) - (a.y || 0)).slice(0, 4);
   const yrs = BOOKS.map(b => +b.y).filter(Boolean), first = yrs.length ? Math.min(...yrs) : 0;
   const st = [BOOKS.length ? wgStat(n(BOOKS.length), t('wg.bk')) : '', first ? wgStat(lang === 'kn' ? n(first) + 'ರಿಂದ' : 'Since ' + first, L(BOOKS.find(b => +b.y === first).imp) || t('shelf.booksH')) : ''].join('');
   return `<div class="wg-t"><h3 class="display">${esc(t('wg.books'))}</h3><p>${esc(t('wings.booksP'))}</p>
-    ${st ? `<div class="wg-st">${st}</div>` : ''}
-    <div class="wg-act"><a class="btn btn-primary" href="#shelf">${esc(t('wg.allbooks'))}</a></div></div>
-    <div class="wg-v"><div class="wg-bk">${bs.map((b, i) => `<div><i style="background:${SWATCH[i % SWATCH.length]}"></i><em><b>${esc(L(b.t))}</b><small>${esc([L(b.by), n(b.y)].filter(Boolean).join(' · '))}</small></em></div>`).join('')}</div></div>`;
+    ${st ? `<div class="wg-st">${st}</div>` : ''}</div>`;
 }
 function wgCinema(){
   const tr = FILMS.find(f => ytId(f.trailer));
@@ -3065,7 +3074,7 @@ function bkSet(i){
   setTimeout(() => { const r = pn.getBoundingClientRect(); if (r.bottom > innerHeight || r.top < 90) pn.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block:'nearest'}); }, 380);
 }
 function paintShelf(){
-  document.getElementById('shelf').style.display = (BOOKS.length || HONOURS.length) ? '' : 'none';
+  document.getElementById('shelfBox').style.display = (BOOKS.length || HONOURS.length) ? '' : 'none';
   document.getElementById('lib').style.display = BOOKS.length ? '' : 'none';
   const list = document.getElementById('bookList');
   if (bkOpen >= BOOKS.length) bkOpen = -1;
