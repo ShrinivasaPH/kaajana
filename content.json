@@ -7586,7 +7586,8 @@
     {
       "play": "Benkiroutu",
       "date": "2024-12-01",
-      "u": "https://youtu.be/uebPac-qVCg"
+      "u": "https://youtu.be/uebPac-qVCg",
+      "k": "promo"
     },
     {
       "play": "Panchagavya",
@@ -7606,12 +7607,14 @@
     {
       "play": "Doll House",
       "date": "2026-06-18",
-      "u": "https://youtu.be/J-1JLhXC-Ew"
+      "u": "https://youtu.be/J-1JLhXC-Ew",
+      "k": "promo"
     },
     {
       "play": "Darpana Sundari",
       "date": "2026-06-18",
-      "u": "https://youtu.be/xNybgGYdD2Q"
+      "u": "https://youtu.be/xNybgGYdD2Q",
+      "k": "promo"
     },
     {
       "play": "Chitte",
