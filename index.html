@@ -2010,6 +2010,15 @@ svg.sp-ln{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:
   .sp-nv{display:none}
   .sp-nl img{width:44px; height:44px}
 }
+
+/* songs live inside Plays */
+.songs{margin-top:46px}
+.songs .wg-panel{margin:0}
+.sheet-songs{display:flex; align-items:center; gap:12px; width:100%; margin:0 0 22px; padding:14px 18px; border:0; border-radius:14px; cursor:pointer; text-align:left; color:#EAF8F5; background:linear-gradient(135deg,#0A1630,#12345C 60%,#0B4A58); box-shadow:0 14px 28px -16px rgba(10,22,48,.8)}
+.sheet-songs:hover{transform:translateY(-1px)}
+.sheet-songs .ss-i{flex:none; width:26px; height:26px; fill:none; stroke:#6FE3D0; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round}
+.sheet-songs b{font:700 17px/1.2 'Baloo Tamma 2','Anek Kannada',sans-serif}
+.sheet-songs small{margin-left:auto; color:#9fd3cb; font:600 13.5px/1 'Inter',sans-serif; white-space:nowrap}
 </style>
 </head>
 <body>
@@ -2192,6 +2201,9 @@ svg.sp-ln{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:
     <div class="chips rise" id="chips" role="group"></div>
     <div class="plays" id="playGrid"></div>
     <p class="plays-more rise" data-i18n="plays.more"></p>
+    <div class="songs rise" id="songs" hidden>
+      <div class="wg-panel" id="songPanel" data-wg="music" role="region" aria-label="Songs"></div>
+    </div>
     <div class="dia-cta rise" id="diaCta"></div>
   </section>
 
@@ -2480,6 +2492,9 @@ const UI = {
   'wg.playall':    {kn:'ಎಲ್ಲವನ್ನೂ ಕೇಳಿ', en:'Play all'},
   'wg.title':      {kn:'ಹಾಡು', en:'Title'},
   'wg.music':      {kn:'ಸಂಗೀತ', en:'Music'},
+  'songs.h':       {kn:'ನಾಟಕಗಳ ಹಾಡುಗಳು', en:'Songs from our plays'},
+  'songs.k':       {kn:'ನಾಟಕ ಸಂಗೀತ', en:'Play music'},
+  'songs.btn':     {kn:'ಹಾಡುಗಳನ್ನು ಕೇಳಿ', en:'Listen to the songs'},
   'wg.books':      {kn:'ಪುಸ್ತಕ ಪ್ರಕಾಶನ', en:'Book publishing'},
   'wg.cinema':     {kn:'ಸಿನಿಮಾ', en:'Cinema'},
   'bk.k':          {kn:'ಕಾಜಾಣ ಪ್ರಕಾಶನ', en:'KAAJAANA PUBLICATION'},
@@ -2493,7 +2508,7 @@ const UI = {
   'bk.def':        {kn:'ಕಾಜಾಣ ಪ್ರಕಾಶನ', en:'Kaajaana Publication'},
   'bk.about':      {kn:'ಪರಿಚಯ', en:'About'},
   'bk.close':      {kn:'ಮುಚ್ಚಿ', en:'Close'},
-  'wg.theatreD':   {kn:'ನಾಟಕಗಳು, ತಂಡ ಮತ್ತು ವೇದಿಕೆ', en:'Plays, team and stage'},
+  'wg.theatreD':   {kn:'ನಾಟಕಗಳು, ಹಾಡುಗಳು ಮತ್ತು ವೇದಿಕೆ', en:'Plays, songs and stage'},
   'wg.musicD':     {kn:'ನಾಟಕಗಳ ಹಾಡುಗಳು ಮತ್ತು ಸಂಗೀತ', en:'Songs and music from our plays'},
   'wg.booksD':     {kn:'ನಮ್ಮ ಪ್ರಕಟಣೆಗಳು', en:'Our publications'},
   'wg.cinemaD':    {kn:'ಕಿರುಚಿತ್ರ ಮತ್ತು ಸಿನಿಮಾ', en:'Short films and cinema'},
@@ -2640,7 +2655,7 @@ const n = v => String(v);          // numbers stay in Roman digits in both langu
 const L = o => (o && typeof o === 'object' && !Array.isArray(o)) ? (o[lang] ?? o.en) : o;
 const t = k => L(STR[k]) || '';
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
-const esc = s => String(s).replace(/[<>&]/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
+const esc = s => String(s ?? '').replace(/[<>&]/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[c]));
 
 function paintStatic(){
   document.documentElement.lang = lang;
@@ -2691,10 +2706,10 @@ function paintLedger(){
   ).join('');
 }
 
-/* ── wings: theatre, music, book publishing, cinema ───────── */
+/* ── wings: theatre, book publishing, cinema (songs now live inside Plays) ───────── */
 let wgSel = 'theatre', tI = 0;
 const AUD = new Audio(); AUD.preload = 'none';
-const wgList = () => [{k:'theatre', icon:'stage'}].concat(TRACKS.length ? [{k:'music', icon:'music'}] : [], [{k:'books', icon:'book'}, {k:'cinema', icon:'film'}]);
+const wgList = () => [{k:'theatre', icon:'stage'}, {k:'books', icon:'book'}, {k:'cinema', icon:'film'}];
 function paintWings(){
   const L2 = wgList(); if (!L2.some(x => x.k === wgSel)) wgSel = L2[0].k;
   document.getElementById('wgTabs').innerHTML = L2.map(x =>
@@ -2703,11 +2718,10 @@ function paintWings(){
 }
 function paintWingPanel(){
   const el = document.getElementById('wgPanel'); el.setAttribute('aria-labelledby', 'wgt-' + wgSel);
-  el.innerHTML = ({theatre: wgTheatre, music: wgMusic, books: wgBooks, cinema: wgCinema}[wgSel] || wgTheatre)();
+  el.innerHTML = ({theatre: wgTheatre, books: wgBooks, cinema: wgCinema}[wgSel] || wgTheatre)();
   el.dataset.wg = wgSel;
   const eq = '';
   el.insertAdjacentHTML('afterbegin', `<div class="wg-deco d-${wgSel}" aria-hidden="true">${eq}</div>`);
-  if (wgSel === 'music'){ bindMusic(); const on = el.querySelector('.sp-row.on'), ls = document.getElementById('mpList'); if (on && ls && on.offsetTop + on.offsetHeight > ls.scrollTop + ls.clientHeight || on && ls && on.offsetTop < ls.scrollTop) ls.scrollTop = Math.max(0, on.offsetTop - 60); }
 }
 const wgStat = (v, lab) => `<span><b>${v}</b><small>${esc(lab)}</small></span>`;
 function wgTheatre(){
@@ -2745,7 +2759,8 @@ const SPS = {shuf:'M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5', rep:'M17 2
 const mpSrc = x => new URL(String(x.src).trim(), location.href).href;
 const mpSeed = () => TRACKS.forEach(x => { const d = +x.dur; if (d > 0 && !mpDur[mpSrc(x)]) mpDur[mpSrc(x)] = d; });   // lengths saved in content.json: no need to open every file
 const mpCov = x => x.cover || 'images/kaajaana-mark.png';
-const mpQueue = () => TRACKS.map((x, i) => i).filter(i => !mpFilt || L(TRACKS[i].by) === mpFilt);
+const mpBy = x => (x && x.by && typeof x.by === 'object' ? (x.by.kn || x.by.en) : x && x.by) || '';
+const mpQueue = () => TRACKS.map((x, i) => i).filter(i => !mpFilt || mpBy(TRACKS[i]) === mpFilt);
 function mpMeta(){
   let s = 0, all = true; TRACKS.forEach(x => { const d = mpDur[mpSrc(x)]; if (d) s += d; else all = false; });
   return n(TRACKS.length) + ' ' + t('wg.songs') + (all && s ? ' · ' + n(Math.max(1, Math.round(s / 60))) + ' ' + t('wg.min') : '');
@@ -2758,12 +2773,12 @@ function wgMusic(){
   const covers = [...new Set(TRACKS.map(mpCov))].slice(0, 4);
   const im = c => `<img src="${esc(c)}" alt="" onerror="this.onerror=null;this.src='images/kaajaana-mark.png'">`;
   const art = covers.length > 1 ? `<div class="sp-art q">${[0, 1, 2, 3].map(i => im(covers[i % covers.length])).join('')}</div>` : `<div class="sp-art">${im(covers[0])}</div>`;
-  const plays = [...new Set(TRACKS.map(x => L(x.by)).filter(Boolean))];
-  const chips = plays.length > 1 ? `<div class="sp-chips">${['', ...plays].map(p => `<button type="button" class="sp-chip${p === mpFilt ? ' on' : ''}" data-mf="${esc(p)}">${esc(p || t('wg.all'))}</button>`).join('')}</div>` : '';
+  const plays = [...new Set(TRACKS.map(mpBy).filter(Boolean))];
+  const chips = plays.length > 1 ? `<div class="sp-chips">${['', ...plays].map(p => `<button type="button" class="sp-chip${p === mpFilt ? ' on' : ''}" data-mf="${esc(p)}">${esc(p ? L((TRACKS.find(x => mpBy(x) === p) || {}).by) : t('wg.all'))}</button>`).join('')}</div>` : '';
   const rows = q.map((i, j) => { const x = TRACKS[i], s = mpSrc(x);
     return `<button type="button" class="sp-row${i === tI ? ' on' : ''}" data-mt="${i}"><span class="sp-n"><em>${n(j + 1)}</em>${spSvg(SPI.play, 'sp-pi')}<span class="sp-eqi"><i></i><i></i><i></i><i></i></span></span><img src="${esc(mpCov(x))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/kaajaana-mark.png'"><span class="sp-tt"><b>${esc(L(x.t))}</b><small>${esc(L(x.by))}</small></span><span class="sp-t" data-s="${esc(s)}">${mpDur[s] ? mpFmt(mpDur[s]) : ''}</span></button>`; }).join('');
   return `<div class="sp">
-    <div class="sp-hero">${art}<div class="sp-info"><small class="sp-k">${esc(t('wg.playlist'))}</small><h3 class="display sp-h">${esc(t('wg.music'))}</h3><p>${esc(t('wings.musicP'))}</p><div class="sp-meta" id="spMeta">${esc(mpMeta())}</div>
+    <div class="sp-hero">${art}<div class="sp-info"><small class="sp-k">${esc(t('songs.k'))}</small><h3 class="display sp-h">${esc(t('songs.h'))}</h3><p>${esc(t('wings.musicP'))}</p><div class="sp-meta" id="spMeta">${esc(mpMeta())}</div>
       <div class="sp-act"><button type="button" class="sp-big" id="spAll" aria-label="${esc(t('wg.playall'))}">${spSvg(SPI.play)}</button><button type="button" class="sp-ic${mpShuf ? ' on' : ''}" data-mshuf aria-label="${esc(t('wg.shuf'))}" aria-pressed="${mpShuf}">${spLn(SPS.shuf)}</button></div></div></div>
     ${chips}
     <div class="sp-th"><span>#</span><span></span><span>${esc(t('wg.title'))}</span><span>${spLn('M12 7v5l3 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z')}</span></div>
@@ -2826,7 +2841,7 @@ function mpStep(d, auto){
 function mpToggle(){ if (!AUD.src){ const q = mpQueue(); mpLoad(q.includes(tI) ? tI : q[0], true); } else if (AUD.paused){ stopVids(); AUD.play().catch(() => {}); } else AUD.pause(); }
 function mpSync(){
   const playing = !AUD.paused && !AUD.ended;
-  const wp = document.getElementById('wgPanel'); if (wp) wp.classList.toggle('is-playing', playing);
+  const wp = document.getElementById('songPanel'); if (wp) wp.classList.toggle('is-playing', playing);
   const mp = document.getElementById('mp'); if (!mp) return;
   mp.classList.toggle('playing', playing);
   const go = document.getElementById('mpGo'); go.innerHTML = spSvg(playing ? SPI.pause : SPI.play); go.setAttribute('aria-label', t(playing ? 'wg.pause' : 'wg.play'));
@@ -2837,6 +2852,21 @@ function mpSync(){
   document.getElementById('mpD').textContent = isFinite(d) && d ? mpFmt(d) : (mpDur[mpSrc(TRACKS[tI])] ? mpFmt(mpDur[mpSrc(TRACKS[tI])]) : '0:00');
   const p = isFinite(d) && d ? AUD.currentTime / d * 100 : 0;
   r.style.setProperty('--p', p + '%'); if (document.activeElement !== r) r.value = Math.round(p * 10);
+}
+function paintSongs(){
+  const box = document.getElementById('songs'), el = document.getElementById('songPanel'); if (!box || !el) return;
+  box.hidden = !TRACKS.length;
+  if (!TRACKS.length){ el.innerHTML = ''; return; }
+  el.innerHTML = wgMusic(); bindMusic();
+  if (AUD.src){ const on = el.querySelector('.sp-row.on'), ls = document.getElementById('mpList');
+    if (on && ls && (on.offsetTop < ls.scrollTop || on.offsetTop + on.offsetHeight > ls.scrollTop + ls.clientHeight)) ls.scrollTop = Math.max(0, on.offsetTop - 8); }
+  mpSync();
+}
+/* from a play's sheet: jump to that play's songs and start them */
+function playSongsOf(kn){
+  mpFilt = kn; paintSongs();
+  const q = mpQueue(); if (q.length) mpLoad(q[0], true);
+  const b = document.getElementById('songs'); if (b) b.scrollIntoView({behavior: 'smooth', block: 'start'});
 }
 function bindMusic(){
   document.getElementById('mpGo').onclick = mpToggle;
@@ -2850,7 +2880,7 @@ function bindMusic(){
   const v = document.getElementById('mpV'); const vp = () => v.style.setProperty('--p', v.value + '%'); vp();
   v.oninput = () => { AUD.volume = v.value / 100; vp(); };
   document.querySelectorAll('[data-mt]').forEach(b => b.onclick = () => { const i = +b.dataset.mt; if (i === tI && AUD.src){ mpToggle(); } else mpLoad(i, true); });
-  document.querySelectorAll('[data-mf]').forEach(b => b.onclick = () => { mpFilt = b.dataset.mf; paintWingPanel(); });
+  document.querySelectorAll('[data-mf]').forEach(b => b.onclick = () => { mpFilt = b.dataset.mf; paintSongs(); });
   if ('mediaSession' in navigator){
     const ms = navigator.mediaSession;
     try { ms.setActionHandler('play', () => mpToggle()); ms.setActionHandler('pause', () => AUD.pause()); ms.setActionHandler('previoustrack', () => mpStep(-1)); ms.setActionHandler('nexttrack', () => mpStep(1)); } catch (e) {}
@@ -2860,8 +2890,9 @@ function bindMusic(){
 ['timeupdate','play','pause','loadedmetadata','durationchange'].forEach(ev => AUD.addEventListener(ev, mpSync));
 AUD.addEventListener('ended', () => mpStep(1, true));
 document.addEventListener('click', e => {
-  const tab = e.target.closest('[data-wg]'); if (tab){ wgSel = tab.dataset.wg; paintWings(); return; }
+  const tab = e.target.closest('.wg-tab[data-wg]'); if (tab){ wgSel = tab.dataset.wg; paintWings(); return; }
   const pp = e.target.closest('[data-wgplay]'); if (pp){ openSheet(+pp.dataset.wgplay); return; }
+  const sg = e.target.closest('[data-songs]'); if (sg){ const kn = sg.dataset.songs; closeSheet(); playSongsOf(kn); return; }
   const tb = e.target.closest('[data-wgtrailer]'); if (tb){ const f = FILMS[+tb.dataset.wgtrailer]; if (f){ pauseMusic(); openVid({u: f.trailer, t: f.t}, tb); } }
 });
 document.addEventListener('keydown', e => {
@@ -3623,6 +3654,10 @@ document.addEventListener('click', e => {
 const sheet = document.getElementById('sheet');
 let lastFocus = null;
 
+function sheetSongs(p){
+  const kn = p.t && (p.t.kn || p.t.en), c = TRACKS.filter(x => mpBy(x) === kn).length; if (!c) return '';
+  return `<button type="button" class="sheet-songs" data-songs="${esc(kn)}">${spSvg('M9 18V5l12-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM21 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z', 'ss-i')}<b>${esc(t('songs.btn'))}</b><small>${n(c)} ${esc(t('wg.songs'))}</small></button>`;
+}
 function openSheet(idx){
   const p = PLAYS[idx];
   const tag = TAGS.find(x => x.id === p.tag);
@@ -3648,6 +3683,7 @@ function openSheet(idx){
   const venues = L(p.venues) || [];
   document.getElementById('sheetBody').innerHTML = `
     ${credits ? `<dl class="credits">${credits}</dl>` : ''}
+    ${sheetSongs(p)}
     ${sheetVids(p)}
     ${sheetVR(p)}
     ${story ? `<h3 class="display" style="font-size:21px;margin:0 0 8px">${esc(t('sheet.story'))}</h3>
@@ -4062,7 +4098,7 @@ async function boot(){
 }
 
 function render(){
-  paintStatic(); paintTicker(); paintBand(); paintReel(); paintKammata(); paintLedger(); paintWings(); paintChips(); paintPlays();
+  paintStatic(); paintTicker(); paintBand(); paintReel(); paintKammata(); paintLedger(); paintWings(); paintChips(); paintPlays(); paintSongs();
   paintSocial(); paintCall(); paintOffice();
   paintJourney(); paintTeam(); paintSvc(); paintProg(); paintShelf(); paintRecog(); paintAddr(); paintVoices(); paintHub(); paintAlbumLinks(); paintRevHome(); paintVR(); if (!document.getElementById('rev').hidden) paintRev(); paintDiaCta(); if (!document.getElementById('dia').hidden) paintDia(); if (curAlb) { curAlb = albById(curAlb.id) || curAlb; paintAlbum(); } paintReach();
   document.title = lang === 'kn' ? 'ಕಾಜಾಣ · ಸಾಹಿತ್ಯ ಕಲೆಗಳ ತಾಣ · ಬೆಂಗಳೂರು' : 'Kaajaana · Literature and the arts · Bengaluru';

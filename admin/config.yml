@@ -1662,7 +1662,7 @@ collections:
           - {label: English, name: en, widget: string, required: false}
         - {label: 'Poster (optional). When added, it replaces the title card', name: poster, widget: image, required: false}
         - {label: 'Trailer link on YouTube (optional). Adds a Watch the trailer button', name: trailer, widget: string, required: false}
-    - label: 🎵 ಸಂಗೀತ ವಿಭಾಗ · Music wing (tracks). The Music tab appears once there is a track
+    - label: 🎵 ನಾಟಕಗಳ ಹಾಡುಗಳು · Songs from the plays (shown inside the Plays section). Each play's sheet gets a Listen button once it has songs
       name: tracks
       widget: list
       collapsed: true
@@ -1674,7 +1674,7 @@ collections:
         fields:
         - {label: ಕನ್ನಡ, name: kn, widget: string}
         - {label: English, name: en, widget: string}
-      - label: ಯಾವ ನಾಟಕದ ಹಾಡು · Play or singer (tracks with the same name are grouped together)
+      - label: ಯಾವ ನಾಟಕದ ಹಾಡು · Play name (type it exactly as the play's Kannada title, so the song links to that play)
         name: by
         widget: object
         required: false
