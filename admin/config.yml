@@ -652,7 +652,7 @@ collections:
           fields:
           - {label: ಕನ್ನಡ, name: kn, widget: string, required: false}
           - {label: English, name: en, widget: string, required: false}
-      - label: ಕಾರ್ಯಕ್ರಮ ವಿಭಾಗ · Programmes section
+      - label: ಕಾರ್ಯಕ್ರಮ ವಿಭಾಗ · Programmes wing (the 4th wing, heading and intro text)
         name: programmes
         widget: object
         collapsed: true
@@ -747,13 +747,6 @@ collections:
           - {label: English, name: en, widget: string, required: false}
         - label: Theatre text
           name: theatreP
-          widget: object
-          required: false
-          fields:
-          - {label: ಕನ್ನಡ, name: kn, widget: text, required: false}
-          - {label: English, name: en, widget: text, required: false}
-        - label: Music text
-          name: musicP
           widget: object
           required: false
           fields:
@@ -1408,7 +1401,7 @@ collections:
           - {label: English, name: en, widget: string, required: false}
         summary: '{{fields.k}} {{fields.c.en}}'
       summary: '{{fields.t.en}}'
-    - label: ಕಾರ್ಯಕ್ರಮಗಳು · Programmes
+    - label: ಕಾರ್ಯಕ್ರಮಗಳು · Programmes (cards inside the 4th wing)
       name: programmes
       widget: list
       collapsed: true
@@ -1662,7 +1655,7 @@ collections:
           - {label: English, name: en, widget: string, required: false}
         - {label: 'Poster (optional). When added, it replaces the title card', name: poster, widget: image, required: false}
         - {label: 'Trailer link on YouTube (optional). Adds a Watch the trailer button', name: trailer, widget: string, required: false}
-    - label: 🎵 ನಾಟಕಗಳ ಹಾಡುಗಳು · Songs from the plays (shown inside the Plays section). Each play's sheet gets a Listen button once it has songs
+    - label: 🎵 ನಾಟಕಗಳ ಹಾಡುಗಳು · Songs from the plays (each song appears inside its own play's card)
       name: tracks
       widget: list
       collapsed: true
