@@ -1738,6 +1738,41 @@ body.inwing main>*:not(#wingPage){display:none!important}
 .wp-back:hover{background:var(--violet); color:#fff; transform:translateX(-3px); box-shadow:0 12px 22px -12px var(--violet)}
 #plays{padding-top:30px}
 body.inwing #wingPage .rise{opacity:1; transform:none}
+/* ── each wing page has its own world (colour, backdrop, light) ── */
+body.inwing{transition:background-color .5s}
+body.inwing #wingPage{position:relative}
+body.inwing[data-wing]{background-attachment:fixed}
+/* theatre: night house, a spotlight from above, gold */
+body[data-wing="theatre"].inwing{background:radial-gradient(70% 55% at 50% -5%,rgba(255,226,170,.22),transparent 70%),radial-gradient(circle at 12% 30%,rgba(120,100,255,.14),transparent 40%),#0B0B26}
+/* books: warm paper and wood */
+body[data-wing="books"].inwing{background:radial-gradient(80% 60% at 50% 0,#FFF6E4,transparent 75%),repeating-linear-gradient(90deg,rgba(138,90,31,.035) 0 2px,transparent 2px 7px),#F1E2C4}
+/* cinema: black house, amber light, film strips at the edges */
+body[data-wing="cinema"].inwing{background:radial-gradient(60% 45% at 50% 0,rgba(255,170,70,.22),transparent 70%),#0D0B10}
+/* programmes: deep teal water */
+body[data-wing="programmes"].inwing{background:radial-gradient(70% 50% at 80% 0,rgba(80,230,205,.22),transparent 70%),linear-gradient(180deg,#073C4B,#0A5266 60%,#083746)}
+/* dark worlds: light type for headings placed directly on the page */
+body[data-wing="theatre"] #wingPage,body[data-wing="cinema"] #wingPage,body[data-wing="programmes"] #wingPage{color:#F1ECFF}
+body[data-wing="theatre"] .wg-tab:not([aria-selected="true"]) b,body[data-wing="cinema"] .wg-tab:not([aria-selected="true"]) b,body[data-wing="programmes"] .wg-tab:not([aria-selected="true"]) b{color:#fff}
+body[data-wing="theatre"] .wg-tab:not([aria-selected="true"]) small,body[data-wing="cinema"] .wg-tab:not([aria-selected="true"]) small,body[data-wing="programmes"] .wg-tab:not([aria-selected="true"]) small{color:rgba(237,232,255,.78)}
+body[data-wing="theatre"] .wg-go,body[data-wing="cinema"] .wg-go,body[data-wing="programmes"] .wg-go{opacity:.9}
+body[data-wing="theatre"] #wingPage .sect-head h2,body[data-wing="cinema"] #wingPage .sect-head h2,body[data-wing="programmes"] #wingPage .sect-head h2{color:#fff}
+body[data-wing="theatre"] #wingPage .sect-head p,body[data-wing="cinema"] #wingPage .sect-head p,body[data-wing="programmes"] #wingPage .sect-head p,body[data-wing="theatre"] #wingPage .plays-more{color:rgba(241,236,255,.82)}
+body[data-wing="theatre"] #wingPage .eyebrow,body[data-wing="cinema"] #wingPage .eyebrow{color:#F3D99A}
+body[data-wing="theatre"] #wingPage .vline .display{filter:brightness(1.35) saturate(1.1)}
+body[data-wing="theatre"] #wingPage .chips button:not([aria-pressed="true"]):not(.on){background:rgba(255,255,255,.08); color:#E8E1FF; border-color:rgba(255,255,255,.22)}
+/* back button and wing pills per world */
+body[data-wing="theatre"] .wp-back,body[data-wing="cinema"] .wp-back,body[data-wing="programmes"] .wp-back{background:rgba(255,255,255,.1); color:#fff; border-color:rgba(255,255,255,.35)}
+body[data-wing="theatre"] .wp-back:hover,body[data-wing="cinema"] .wp-back:hover,body[data-wing="programmes"] .wp-back:hover{background:#fff; color:#1b1648}
+body[data-wing="books"] .wp-back{border-color:rgba(122,74,20,.4); color:#7A4A14; background:#FFF8EA}
+body[data-wing="books"] .wp-back:hover{background:#7A4A14; color:#fff}
+body[data-wing="theatre"] .wg-tab:not([aria-selected="true"]),body[data-wing="cinema"] .wg-tab:not([aria-selected="true"]),body[data-wing="programmes"] .wg-tab:not([aria-selected="true"]){background:rgba(255,255,255,.09); border-color:rgba(255,255,255,.22); color:#EDE8FF}
+body[data-wing="theatre"] .wg-tab svg,body[data-wing="cinema"] .wg-tab svg,body[data-wing="programmes"] .wg-tab svg{color:#fff; background:rgba(255,255,255,.14)}
+body[data-wing="theatre"] .wg-tab:hover,body[data-wing="cinema"] .wg-tab:hover,body[data-wing="programmes"] .wg-tab:hover{color:#fff; border-color:rgba(255,255,255,.6)}
+body[data-wing="books"] .wg-tab:not([aria-selected="true"]){background:#FFF8EA; border-color:rgba(122,74,20,.25)}
+/* wing title strip above the panel */
+.wp-kick{display:flex; align-items:center; gap:12px; margin:0 0 14px; font:700 12.5px/1 inherit; letter-spacing:.22em; text-transform:uppercase; opacity:.85}
+.wp-kick::before{content:""; width:30px; height:2px; background:currentColor}
+
 @keyframes wpIn{from{opacity:0; transform:translateY(16px)}to{opacity:1; transform:none}}
 body.inwing #wingPage{animation:wpIn .5s var(--ease)}
 
@@ -2957,14 +2992,14 @@ function openWing(k, fromNav){
   if (k === 'programmes' && !PROGS.length) k = 'theatre';
   const was = wpOpen; if (!was) homeY = window.scrollY;
   wpOpen = true; wgSel = k;
-  document.body.classList.add('inwing'); document.getElementById('wingPage').hidden = false;
+  document.body.classList.add('inwing'); document.body.dataset.wing = k; document.getElementById('wingPage').hidden = false;
   paintWings();
   if (!was || fromNav) window.scrollTo({top: 0, behavior: 'instant'});
   document.title = t('wg.' + k) + ' · ' + (lang === 'kn' ? 'ಕಾಜಾಣ' : 'Kaajaana');
 }
 function closeWing(h){
   if (!wpOpen) return; wpOpen = false;
-  document.body.classList.remove('inwing'); document.getElementById('wingPage').hidden = true;
+  document.body.classList.remove('inwing'); delete document.body.dataset.wing; document.getElementById('wingPage').hidden = true;
   pauseMusic();
   document.title = lang === 'kn' ? 'ಕಾಜಾಣ · ಸಾಹಿತ್ಯ ಕಲೆಗಳ ತಾಣ · ಬೆಂಗಳೂರು' : 'Kaajaana · Literature and the arts · Bengaluru';
   const tg = h && h.length > 1 ? document.getElementById(decodeURIComponent(h.slice(1))) : document.getElementById('wings');
