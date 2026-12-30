@@ -461,7 +461,9 @@
       "dir": {
         "kn": "",
         "en": ""
-      }
+      },
+      "album": "bhoomi",
+      "cover": "images/bhoomi/b2.jpg"
     },
     {
       "img": "images/plays/chitte.jpg",
@@ -2902,6 +2904,65 @@
         {
           "src": "images/benkiroutu/b7.jpg",
           "th": "images/benkiroutu/t7.jpg",
+          "k": "photo"
+        }
+      ]
+    },
+    {
+      "id": "bhoomi",
+      "hidden": true,
+      "t": {
+        "kn": "ಭೂಮಿ",
+        "en": "Bhoomi"
+      },
+      "sub": {
+        "kn": "ಕಾಜಾಣದ ಮೊದಲ ನಾಟಕ ಭೂಮಿಯ ಚಿತ್ರಗಳು.",
+        "en": "Photographs from Bhoomi, Kaajaana's first play."
+      },
+      "short": {
+        "kn": "ಭೂಮಿ",
+        "en": "Bhoomi"
+      },
+      "cover": "images/bhoomi/t2.jpg",
+      "items": [
+        {
+          "src": "images/bhoomi/b1.jpg",
+          "th": "images/bhoomi/t1.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/bhoomi/b2.jpg",
+          "th": "images/bhoomi/t2.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/bhoomi/b3.jpg",
+          "th": "images/bhoomi/t3.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/bhoomi/b4.jpg",
+          "th": "images/bhoomi/t4.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/bhoomi/b5.jpg",
+          "th": "images/bhoomi/t5.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/bhoomi/b6.jpg",
+          "th": "images/bhoomi/t6.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/bhoomi/b7.jpg",
+          "th": "images/bhoomi/t7.jpg",
+          "k": "photo"
+        },
+        {
+          "src": "images/bhoomi/b8.jpg",
+          "th": "images/bhoomi/t8.jpg",
           "k": "photo"
         }
       ]

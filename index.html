@@ -2194,6 +2194,121 @@ svg.sp-ln{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:
 .wg-panel[data-wg="books"] .lib .lib-h{color:#f3d99a}
 .wg-panel[data-wg="books"] .lib .lib-sub{color:#d9cde2}
 .wg-panel[data-wg="books"] .shelf-col h3{color:var(--ink)}
+
+/* ══ lighter surfaces: the navy panels are now soft lilac, cream and peach ══ */
+/* albums, diary and reviews viewers */
+.alb{color:#2B2147; background:#F4F0FF}
+.alb::before{background:radial-gradient(60% 50% at 88% -8%,rgba(255,196,130,.5),transparent 62%),radial-gradient(55% 45% at 6% 12%,rgba(176,156,255,.38),transparent 65%),radial-gradient(70% 50% at 50% 118%,rgba(255,176,196,.32),transparent 62%),linear-gradient(180deg,#FCFAFF 0%,#F2EDFF 55%,#FFF2EA 100%)}
+.alb:not([data-album="plays"])::after{display:none}
+.alb-top{background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(250,246,255,.92))}
+.alb-top .alb-bg{opacity:.22}
+.alb-eb{color:#A5651A}
+.alb-eb::before{background:#E0A34A}
+.alb-hd h2{color:#2B2147; text-shadow:none}
+.alb-hd p{color:#5B5278}
+.alb-x{border-color:rgba(43,33,71,.22); background:#fff; color:#2B2147; box-shadow:0 6px 14px -8px rgba(43,33,71,.4)}
+@media (hover:hover){.alb-x:hover{background:#2B2147; color:#fff}}
+.alb-chips button{border-color:rgba(91,60,196,.25); background:#fff; color:#4A3A8C}
+@media (hover:hover){.alb-chips button:hover{background:#5B3CC4; color:#fff; border-color:#5B3CC4}}
+.alb-x:focus-visible,.alb-th:focus-visible,.alb-chips button:focus-visible,.alb-mc:focus-visible{outline-color:#5B3CC4}
+.alb-g{color:#7A4A14}
+.alb-g::after{background:rgba(43,33,71,.14)}
+.alb-th{border:1px solid rgba(43,33,71,.1); background:#fff; box-shadow:0 16px 30px -18px rgba(43,33,71,.45),0 0 0 1px rgba(255,255,255,.6)}
+@media (hover:hover){.alb-th:hover{box-shadow:0 24px 36px -18px rgba(91,60,196,.5)}}
+.alb-more{border-top-color:rgba(43,33,71,.14)}
+.alb-more h3{color:#7A4A14}
+.alb-mc{border-color:rgba(91,60,196,.2); background:#fff; color:#2B2147}
+@media (hover:hover){.alb-mc:hover{background:#EBE5FF}}
+/* the poster foyer stays a dark, warm room: restore its own light-on-dark controls */
+#alb[data-album="plays"] .alb-x{border-color:rgba(255,255,255,.3); background:rgba(255,255,255,.1); color:#fff}
+@media (hover:hover){#alb[data-album="plays"] .alb-x:hover{background:#fff; color:#2B1030}}
+#alb[data-album="plays"] .alb-mc{border-color:rgba(255,255,255,.2); background:rgba(255,255,255,.08); color:#fff}
+@media (hover:hover){#alb[data-album="plays"] .alb-mc:hover{background:rgba(255,255,255,.2)}}
+#alb[data-album="plays"] .alb-x:focus-visible,#alb[data-album="plays"] .alb-mc:focus-visible{outline-color:#FFD36E}
+/* home: review cards */
+.rvc{background:radial-gradient(120% 90% at 100% 0%,rgba(255,196,130,.4),transparent 60%),linear-gradient(160deg,#FFFFFF,#F1EBFF); border:1px solid rgba(91,60,196,.16); color:#2B2147; box-shadow:0 20px 36px -22px rgba(91,60,196,.45)}
+.rvc-q{stroke:#D08A1F}
+.rvc-w{border-top-color:rgba(43,33,71,.14)}
+.rvc-w i{color:#6A6288}
+.rvc:focus-visible{outline-color:#5B3CC4}
+/* contact panel */
+.cpanel{color:#2B2147; background:radial-gradient(120% 90% at 0% 0%,#FFF4E4 0%,#F3ECFF 55%,#E5DCFF 100%); box-shadow:0 34px 60px -34px rgba(91,60,196,.45),0 0 0 1px rgba(91,60,196,.12) inset}
+.cpanel::before{background:radial-gradient(closest-side,rgba(255,190,110,.4),transparent)}
+.cpanel .cp-l .eyebrow{color:#A5651A}
+.cpanel .cp-l .eyebrow::before{background:#E0A34A}
+.cp-l h2{color:#2B2147}
+.cp-sub{color:#5B5278}
+.cpanel .callbox{background:#fff; border:1px solid rgba(91,60,196,.18); box-shadow:0 12px 24px -16px rgba(91,60,196,.4); backdrop-filter:none}
+.cpanel .callbox .cl{color:#6A6288}
+.cpanel .callbox .cn{color:#2B2147}
+.cpanel .callbox .btn-c{border-color:rgba(43,33,71,.3); color:#2B2147}
+.cp-cap{color:#6A6288}
+.cp-addr{color:#4A4268}
+.cp-addr b{color:#6A6288}
+.cp-r{background:#E4DBFF}
+.cp-r .oi{background:rgba(255,255,255,.9); border:1px solid rgba(91,60,196,.16)}
+.cp-r .ol{color:#6A6288}
+.cp-r .ol svg{stroke:#B7721A}
+.cp-r .on{color:#2B2147}
+/* Theatre banner: ivory and apricot, with burgundy velvet */
+.wg-panel[data-wg="theatre"]{color:#3A2A22; background:radial-gradient(90% 120% at 50% 0%,#FFFBF2 0%,#FFEFDB 55%,#FBD9BF 100%); box-shadow:var(--shadow-m),inset 0 0 0 1px rgba(201,162,74,.7)}
+.wg-panel[data-wg="theatre"] h3{color:#7A3E0C}
+.wg-panel[data-wg="theatre"] .wg-t>p{color:#4F3C32}
+.wg-panel[data-wg="theatre"] .wg-st span{background:rgba(122,62,12,.07); border:1px solid rgba(122,62,12,.18)}
+.wg-panel[data-wg="theatre"] .wg-st b{color:#8A4F12}
+.wg-panel[data-wg="theatre"] .wg-st small{color:#5B4A40}
+.wg-panel[data-wg="theatre"] .btn-ghost{background:#fff; border-color:rgba(122,62,12,.3); color:#7A3E0C}
+.d-theatre{background:radial-gradient(ellipse 50% 40% at 50% 0%,rgba(255,210,140,.55),transparent 70%),radial-gradient(circle at 50% 100%,#F0AE3E 0 2.5px,rgba(240,170,60,.5) 3.5px,transparent 9px) 0 100%/46px 13px repeat-x; border-top:3px solid #C9A24A}
+.d-theatre::before,.d-theatre::after{background:repeating-linear-gradient(90deg,#4A1230 0,#8A2A55 8px,#B24572 15px,#8A2A55 22px,#4A1230 34px); box-shadow:0 0 24px rgba(74,18,48,.35)}
+/* recognition feature */
+.rcf{color:#3A2A22; background:radial-gradient(120% 150% at 0% 0%,#FFF8E8 0%,#FBE7C8 55%,#F4D3A0 100%); border:1px solid rgba(201,162,74,.6); box-shadow:0 24px 50px -30px rgba(160,100,20,.5)}
+.rcf::before{background:radial-gradient(60% 100% at 100% 0%,rgba(255,255,255,.6),transparent 62%)}
+.rcf-k{color:#A5651A}
+.rcf h3{color:#4A2C00}
+.rcf p{color:#5B4A3A}
+/* songs inside a play */
+.shs{color:#2B2147; background:linear-gradient(135deg,#FFF7EA 0%,#F4EDFF 100%); border:1px solid rgba(91,60,196,.16); box-shadow:0 18px 34px -24px rgba(91,60,196,.5)}
+.shs-h small{color:#A5651A}
+.shs-h h3{color:#2B2147}
+.shs-all{background:linear-gradient(135deg,#7A55E0,#5B3CC4); color:#fff}
+.shs-all svg{fill:#fff}
+.shs-list{scrollbar-color:rgba(91,60,196,.4) transparent}
+.shs-row:hover{background:rgba(91,60,196,.08)}
+.shs-row.on{background:rgba(91,60,196,.12)}
+.shs-row.on b{color:#5B3CC4}
+.shs-t{color:#6A6288}
+.shs-n{color:#6A6288}
+.shs-pi{fill:#2B2147}
+.shs-row.on .shs-n{color:#5B3CC4}
+.shs-eq i{background:#5B3CC4}
+.shs-bar{border-top-color:rgba(43,33,71,.14)}
+.shs-bar b{color:#2B2147}
+.shs-ctl button{color:#2B2147}
+.shs-ctl button:hover{background:rgba(91,60,196,.1)}
+.shs-ctl .shs-go{background:#5B3CC4; color:#fff}
+.shs-seek{color:#6A6288}
+.shs-seek input{accent-color:#5B3CC4}
+
+/* stage diary on the light page */
+.dia-stats{color:#4A4268}
+.dia-stats b{color:#B7721A}
+.dia-y{color:#7A4A14}
+.dia-y span{color:#6A6288}
+.dia-y::after{background:linear-gradient(90deg,rgba(183,114,26,.45),transparent)}
+.dia-card{background:#fff; border:1px solid rgba(91,60,196,.14); box-shadow:0 16px 30px -22px rgba(91,60,196,.5)}
+.dia-m h4{color:#2B2147}
+.dia-m p{color:#5B5278}
+.dia-bd i{background:rgba(91,60,196,.1); color:#4A3A8C}
+.dia-bd .b1{background:#FFD08A; color:#2E1A06}
+.dia-bd .bp{background:rgba(120,100,220,.2); color:#3C2E7E}
+.dia-bd .bd{background:none; color:#6A6288}
+.dia-years::before{color:#A5651A}
+.dia-years button{border-color:rgba(91,60,196,.25)}
+.dia-years button i,.rv .alb-chips button i{background:rgba(91,60,196,.12)}
+.dia-yp button{border-color:rgba(91,60,196,.2); background:rgba(255,255,255,.7); color:#4A3A8C}
+.dia-yp button:focus-visible,.dia-links button:focus-visible{outline-color:#5B3CC4}
+.dia-links button{border-color:rgba(91,60,196,.35); background:rgba(91,60,196,.07); color:#4A3A8C}
+.rv .alb-chips button.on i{background:rgba(46,26,6,.14)}
 </style>
 </head>
 <body>
@@ -3129,14 +3244,15 @@ function paintPlays(){
     if (!p.hue) p.hue = HUE[PLAYS.indexOf(p) % HUE.length];   // new plays get a colour automatically
     const card = el(p.soon ? 'div' : 'button', p.soon ? 'play soon' : 'play');
     if (!p.soon) card.type = 'button';
-    if (p.img) card.classList.add('has-photo');
+    const pimg = p.img || p.cover;
+    if (pimg) card.classList.add('has-photo');
     card.innerHTML = `
       <span class="poster" style="background:linear-gradient(150deg,${p.hue[0]},${p.hue[1]})">
         <span class="poster-yr">${n(p.y)}</span>
         <span class="poster-t display">${esc(L(p.t))}</span>
-        ${p.img ? `<span class="poster-photo">
-          <img class="fill" src="${p.img}" alt="" aria-hidden="true">
-          <img class="front" src="${p.img}" alt="${esc(L(p.t))}" onerror="dropPoster(this)">
+        ${pimg ? `<span class="poster-photo">
+          <img class="fill" src="${pimg}" alt="" aria-hidden="true">
+          <img class="front" src="${pimg}" alt="${esc(L(p.t))}" onerror="dropPoster(this)">
         </span>` : ''}
       </span>
       <span class="play-meta">
