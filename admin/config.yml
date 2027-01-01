@@ -27,11 +27,11 @@ auth:
 logo_url: https://decapbridge.com/decapcms-with-bridge.svg
 
 # "View site" link inside the CMS: DecapBridge defaults this to github.com
-site_url: https://shrinivasaph.github.io/kaajana/
+site_url: https://kaajaanaa.com/
 
 # ── media ───────────────────────────────────────────────────────────
-# No leading slash: the site lives at /kaajana/, so "/images" would
-# resolve to the domain root and every uploaded image would 404.
+# Keep these relative (no leading slash) so uploaded images resolve
+# from the page they are used on.
 media_folder: "images"
 public_folder: "images"
 

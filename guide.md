@@ -9,12 +9,12 @@
 1. ಇ-ಮೇಲ್‌ನಲ್ಲಿ ಬಂದ ಆಹ್ವಾನದ ಲಿಂಕ್ ಒತ್ತಿ. (ಕಾಣಿಸದಿದ್ದರೆ spam ನೋಡಿ.)
 2. Google ಖಾತೆಯಿಂದ ಲಾಗಿನ್ ಮಾಡಿ, ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಇಟ್ಟುಕೊಳ್ಳಿ.
 3. ಮುಂದಿನ ಬಾರಿ ನೇರವಾಗಿ ಇಲ್ಲಿ ಹೋಗಿ:
-   **shrinivasaph.github.io/kaajana/admin/**
+   **kaajaanaa.com/admin/**
 
 **English**
 1. Open the invitation link from your email (check spam if it's missing).
 2. Sign in with Google, or set a password.
-3. Next time, go straight to **shrinivasaph.github.io/kaajana/admin/**
+3. Next time, go straight to **kaajaanaa.com/admin/**
 
 ---
 
