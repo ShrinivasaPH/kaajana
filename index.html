@@ -38,6 +38,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Kannada:wght@300..700&family=Baloo+Tamma+2:wght@500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/hero/n-beam.webp" type="image/webp">
+<link rel="preload" as="image" href="images/hero/n-drape.webp" type="image/webp">
+<link rel="preload" as="image" href="images/hero/n-floor.webp" type="image/webp">
 <style>
 /* ── tokens ─────────────────────────────────────────────── */
 :root{
@@ -2381,37 +2384,33 @@ html[data-lang="kn"] .eyebrow{font-size:13.5px}
 .hs-truss::before{content:""; position:absolute; left:0; right:0; top:0; height:6px; background:linear-gradient(180deg,#5A544A,#1A1713 60%,#0A0907)}
 .hs-fxw{position:absolute; top:5px; width:56px; height:60px; margin-left:-28px}
 .hs-fxw svg{display:block; width:100%; height:100%; overflow:visible; filter:drop-shadow(0 6px 5px rgba(0,0,0,.6))}
-.hs-fxw::after{content:""; position:absolute; left:50%; top:78%; width:120px; height:120px; margin:-60px 0 0 -60px; border-radius:50%; background:radial-gradient(circle,rgba(255,240,215,.95) 0,rgba(255,226,180,.35) 22%,transparent 62%); mix-blend-mode:screen; opacity:0; animation:hsLamp 2.4s steps(1,end) var(--d) forwards}
-.hs-beam{top:100px; left:var(--x); width:clamp(250px,31vw,480px); height:calc(100% - 100px); margin-left:calc(clamp(250px,31vw,480px) / -2); z-index:2; pointer-events:none; transform-origin:50% 0; transform:rotate(var(--a)); opacity:0; mix-blend-mode:screen;
-  background:linear-gradient(180deg,rgba(255,238,210,.78) 0%,rgba(255,232,198,.34) 36%,rgba(255,226,190,0) 94%);
-  -webkit-clip-path:polygon(44% 0,56% 0,100% 100%,0 100%); clip-path:polygon(44% 0,56% 0,100% 100%,0 100%); filter:blur(15px);
-  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%,#000 66%,transparent 100%); mask-image:linear-gradient(90deg,transparent 0,#000 34%,#000 66%,transparent 100%);
-  animation:hsBeamOn 2.4s steps(1,end) var(--d) forwards, hsSway var(--sw) ease-in-out calc(var(--d) + 2.4s) infinite alternate}
-.hs-haze{inset:0; z-index:3; pointer-events:none; opacity:.085; mix-blend-mode:screen; background:url(images/hero/n-haze.webp) 0 0/560px 560px; animation:hsHaze 120s linear infinite;
+.hs-fxw::after{content:""; position:absolute; left:50%; top:78%; width:120px; height:120px; margin:-60px 0 0 -60px; border-radius:50%; background:radial-gradient(circle,rgba(255,240,215,.95) 0,rgba(255,226,180,.35) 22%,transparent 62%); opacity:0; animation:hsLamp .8s linear calc(var(--d) * .4) forwards}
+.hs-beam{top:100px; left:var(--x); width:clamp(250px,31vw,480px); height:calc(100% - 100px); margin-left:calc(clamp(250px,31vw,480px) / -2); z-index:2; pointer-events:none; transform-origin:50% 0; transform:rotate(var(--a)); opacity:0; will-change:transform,opacity;
+  background:url(images/hero/n-beam.webp) 0 0/100% 100% no-repeat;
+  animation:hsBeamOn .8s linear calc(var(--d) * .4) forwards, hsSway var(--sw) ease-in-out calc(var(--sw) / -2) infinite alternate}
+.hs-haze{inset:0; z-index:3; pointer-events:none; opacity:.085; background:url(images/hero/n-haze.webp) 0 0/560px 560px;
   -webkit-mask-image:radial-gradient(ellipse 70% 78% at 50% 44%,#000 20%,transparent 78%); mask-image:radial-gradient(ellipse 70% 78% at 50% 44%,#000 20%,transparent 78%)}
-@keyframes hsHaze{to{background-position:560px 280px}}
 .hs-floor{left:0; right:0; bottom:0; height:27%; z-index:1; overflow:hidden; background:#0A0806; border-top:1px solid rgba(255,235,200,.10)}
 .hs-boards{position:absolute; left:-30%; right:-30%; top:0; height:300%; transform-origin:50% 0; transform:perspective(420px) rotateX(64deg); background:url(images/hero/n-floor.webp) 50% 0/1500px auto repeat; filter:brightness(.62) saturate(.85)}
 .hs-floor::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(6,5,4,.55) 0%,rgba(6,5,4,.0) 22%,rgba(6,5,4,.0) 50%,rgba(6,5,4,.78) 100%), linear-gradient(90deg,rgba(6,5,4,.75),transparent 22%,transparent 78%,rgba(6,5,4,.75))}
-.hs-lp{position:absolute; top:6%; width:24%; height:70%; margin-left:-12%; left:var(--lx); border-radius:50%; background:radial-gradient(ellipse at 50% 42%,rgba(255,226,180,.62),rgba(255,206,150,.20) 46%,transparent 72%); mix-blend-mode:screen; filter:blur(5px); opacity:0; animation:hlFade 1.6s ease var(--d) forwards}
+.hs-lp{position:absolute; top:6%; width:24%; height:70%; margin-left:-12%; left:var(--lx); border-radius:50%; background:radial-gradient(ellipse at 50% 42%,rgba(255,226,180,.62),rgba(255,206,150,.20) 46%,transparent 72%); mix-blend-mode:screen; opacity:0; animation:hlFade .9s ease calc(var(--d) * .45) forwards}
 .hs-lp.c{width:40%; margin-left:-20%; background:radial-gradient(ellipse at 50% 40%,rgba(255,226,180,.78),rgba(255,206,150,.26) 46%,transparent 72%)}
 .hs-drape{top:0; bottom:0; width:clamp(78px,15vw,250px); z-index:5; pointer-events:none; background:url(images/hero/n-drape.webp) 50% 0/100% 100% no-repeat;
-  -webkit-mask-image:linear-gradient(90deg,#000 58%,transparent); mask-image:linear-gradient(90deg,#000 58%,transparent); animation:hsDrape 14s ease-in-out infinite alternate}
+  -webkit-mask-image:linear-gradient(90deg,#000 58%,transparent); mask-image:linear-gradient(90deg,#000 58%,transparent); }
 .hs-drape::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.7),transparent 26%,transparent 72%,rgba(0,0,0,.55))}
 .hs-drape.l{left:0}
 .hs-drape.r{right:0; transform:scaleX(-1)}
-@keyframes hsDrape{from{filter:brightness(.92)}to{filter:brightness(1.2)}}
-.hs-halo{left:50%; top:47%; width:min(720px,94vw); aspect-ratio:1.5; transform:translate(-50%,-50%); z-index:3; pointer-events:none; border-radius:50%; background:radial-gradient(ellipse,rgba(255,225,180,.24),rgba(255,190,120,.07) 52%,transparent 72%); opacity:0; animation:hlFade 1.8s ease 1.2s forwards}
-@keyframes hsLamp{0%{opacity:0}8%{opacity:1}14%{opacity:.15}24%{opacity:.9}32%{opacity:.3}46%,100%{opacity:1}}
-@keyframes hsBeamOn{0%{opacity:0}8%{opacity:.6}14%{opacity:.08}24%{opacity:.55}32%{opacity:.2}46%,100%{opacity:.5}}
+.hs-halo{left:50%; top:47%; width:min(720px,94vw); aspect-ratio:1.5; transform:translate(-50%,-50%); z-index:3; pointer-events:none; border-radius:50%; background:radial-gradient(ellipse,rgba(255,225,180,.24),rgba(255,190,120,.07) 52%,transparent 72%); opacity:0; animation:hlFade 1s ease .45s forwards}
+@keyframes hsLamp{0%{opacity:0}16%{opacity:1}32%{opacity:.4}50%{opacity:1}68%{opacity:.78}100%{opacity:1}}
+@keyframes hsBeamOn{0%{opacity:0}16%{opacity:.56}32%{opacity:.2}50%{opacity:.56}68%{opacity:.42}100%{opacity:.5}}
 @keyframes hsSway{from{transform:rotate(calc(var(--a) - 1.6deg))}to{transform:rotate(calc(var(--a) + 1.6deg))}}
 .stg .st-dust{z-index:4}
 .stg .stg-in{z-index:7}
 .stg .stg-logo{width:clamp(270px,34vw,450px); opacity:0; filter:drop-shadow(0 0 30px rgba(255,190,115,.42)) drop-shadow(0 12px 24px rgba(0,0,0,.6)); animation:hsLogo 1.3s var(--ease) 1.5s forwards}
 @keyframes hsLogo{from{opacity:0; transform:translateY(14px) scale(.985); filter:blur(5px) drop-shadow(0 0 30px rgba(255,190,115,.42))}to{opacity:1; transform:none; filter:blur(0) drop-shadow(0 0 30px rgba(255,190,115,.42)) drop-shadow(0 12px 24px rgba(0,0,0,.6))}}
-.stg .stg-quote{margin-top:26px; color:#FFE9C4; opacity:0; animation:hlRise .9s var(--ease) 2.1s forwards}
+.stg .stg-quote{margin-top:26px; color:#FFE9C4; opacity:0; animation:hlRise .7s var(--ease) .95s forwards}
 .stg .stg-quote::before,.stg .stg-quote::after{background:linear-gradient(90deg,transparent,rgba(255,214,150,.85))}
-.hs-arts{margin:26px 0 0; padding-top:16px; border-top:1px solid rgba(255,214,150,.22); font-size:14.5px; font-weight:600; color:rgba(255,233,196,.82); opacity:0; animation:hlRise .9s var(--ease) 2.4s forwards; max-width:min(640px,92vw)}
+.hs-arts{margin:26px 0 0; padding-top:16px; border-top:1px solid rgba(255,214,150,.22); font-size:14.5px; font-weight:600; color:rgba(255,233,196,.82); opacity:0; animation:hlRise .7s var(--ease) 1.15s forwards; max-width:min(640px,92vw)}
 html[data-lang="en"] .hs-arts{font-size:12.5px; letter-spacing:.16em; text-transform:uppercase}
 @keyframes hlRise{from{opacity:0; transform:translateY(14px)}to{opacity:1; transform:none}}
 @keyframes hlFade{to{opacity:1}}
@@ -2426,14 +2425,14 @@ html[data-lang="en"] .hs-arts{font-size:12.5px; letter-spacing:.16em; text-trans
   .hs-arts{font-size:13px; margin-top:20px}
   html[data-lang="en"] .hs-arts{font-size:11px; letter-spacing:.12em}
 }
-@media (prefers-reduced-motion:reduce){.hs-beam,.hs-fxw::after,.hs-lp,.hs-halo,.stg .stg-logo,.stg .stg-quote,.hs-arts{animation:none; opacity:1; transform:none; filter:none}.hs-beam{opacity:.46}.hs-drape,.hs-haze{animation:none}}
+@media (prefers-reduced-motion:reduce){.hs-beam,.hs-fxw::after,.hs-lp,.hs-halo,.stg .stg-logo,.stg .stg-quote,.hs-arts{animation:none; opacity:1; transform:none; filter:none}.hs-beam{opacity:.46}}
 
 
 /* ══ Lit medallion: the logo sits on a bright disc so the bird and its tail read clearly ══ */
 .hs-medal{position:relative; width:clamp(280px,30vw,390px); aspect-ratio:1; border-radius:50%; display:grid; place-items:center; margin:0 auto;
   background:radial-gradient(circle at 50% 34%,#FFFFFA 0%,#FFF6E2 48%,#F3E0B8 100%);
   box-shadow:0 0 0 3px rgba(201,162,74,.9),0 0 0 11px rgba(201,162,74,.14),0 0 100px 26px rgba(255,205,140,.30),0 34px 64px -22px rgba(0,0,0,.75);
-  opacity:0; transform:scale(.94); animation:hsMedal 1.3s var(--ease) 1.4s forwards}
+  opacity:0; transform:scale(.94); animation:hsMedal .9s var(--ease) .5s forwards}
 .hs-medal::after{content:""; position:absolute; inset:0; border-radius:50%; pointer-events:none; background:linear-gradient(140deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 36%), radial-gradient(circle at 50% 100%,rgba(190,140,60,.16),transparent 60%)}
 .stg .hs-medal .stg-logo{width:82%; height:auto; opacity:1; animation:none; filter:none; transform:none; position:relative; z-index:1}
 @keyframes hsMedal{to{opacity:1; transform:none}}
