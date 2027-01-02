@@ -2428,6 +2428,19 @@ html[data-lang="en"] .hs-arts{font-size:12.5px; letter-spacing:.16em; text-trans
 }
 @media (prefers-reduced-motion:reduce){.hs-beam,.hs-fxw::after,.hs-lp,.hs-halo,.stg .stg-logo,.stg .stg-quote,.hs-arts{animation:none; opacity:1; transform:none; filter:none}.hs-beam{opacity:.46}.hs-drape,.hs-haze{animation:none}}
 
+
+/* ══ Lit medallion: the logo sits on a bright disc so the bird and its tail read clearly ══ */
+.hs-medal{position:relative; width:clamp(280px,30vw,390px); aspect-ratio:1; border-radius:50%; display:grid; place-items:center; margin:0 auto;
+  background:radial-gradient(circle at 50% 34%,#FFFFFA 0%,#FFF6E2 48%,#F3E0B8 100%);
+  box-shadow:0 0 0 3px rgba(201,162,74,.9),0 0 0 11px rgba(201,162,74,.14),0 0 100px 26px rgba(255,205,140,.30),0 34px 64px -22px rgba(0,0,0,.75);
+  opacity:0; transform:scale(.94); animation:hsMedal 1.3s var(--ease) 1.4s forwards}
+.hs-medal::after{content:""; position:absolute; inset:0; border-radius:50%; pointer-events:none; background:linear-gradient(140deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 36%), radial-gradient(circle at 50% 100%,rgba(190,140,60,.16),transparent 60%)}
+.stg .hs-medal .stg-logo{width:82%; height:auto; opacity:1; animation:none; filter:none; transform:none; position:relative; z-index:1}
+@keyframes hsMedal{to{opacity:1; transform:none}}
+.stg .stg-quote{margin-top:28px}
+.stg .st-stage{padding:92px 0 112px}
+@media (max-width:760px){.hs-medal{width:min(76vw,330px)} .stg .stg-quote{margin-top:24px}}
+@media (prefers-reduced-motion:reduce){.hs-medal{animation:none; opacity:1; transform:none}}
 </style>
 </head>
 <body>
@@ -2508,7 +2521,7 @@ html[data-lang="en"] .hs-arts{font-size:12.5px; letter-spacing:.16em; text-trans
       <div class="hs-arch" aria-hidden="true"></div>
       <div class="hs-truss" aria-hidden="true"><i class="hs-fxw hs-w1" style="left:12%;--d:0.15s"><svg viewBox="0 0 56 60"><use href="#fx"/></svg></i><i class="hs-fxw hs-w2" style="left:31%;--d:0.35s"><svg viewBox="0 0 56 60"><use href="#fx"/></svg></i><i class="hs-fxw hs-w3" style="left:50%;--d:0.55s"><svg viewBox="0 0 56 60"><use href="#fx"/></svg></i><i class="hs-fxw hs-w4" style="left:69%;--d:0.75s"><svg viewBox="0 0 56 60"><use href="#fx"/></svg></i><i class="hs-fxw hs-w5" style="left:88%;--d:0.95s"><svg viewBox="0 0 56 60"><use href="#fx"/></svg></i></div>
       <div class="wrap stg-in">
-        <img class="stg-logo" src="images/kaajaana-logo-stage.png" alt="Kaajaana" width="1100" height="723" fetchpriority="high" decoding="async">
+        <div class="hs-medal"><img class="stg-logo" src="images/kaajaana-logo.png" alt="Kaajaana" width="1100" height="723" fetchpriority="high" decoding="async"></div>
         <p class="stg-quote" data-i18n="hero.quote"></p>
         <p class="hs-arts" data-i18n="hero.arts"></p>
         <h1 class="display stg-h1" id="heroTitle"></h1>
